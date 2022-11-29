@@ -47,4 +47,4 @@ su level01
 
 **Differnet dcode ciphers:** [link1](https://www.dcode.fr/cipher-identifier) [link2](https://www.dcode.fr/cipher-disk) [link3](https://www.dcode.fr/shift-cipher) [link4](https://www.dcode.fr/caesar-cipher) [link5](https://www.dcode.fr/rot-cipher)
 
-**How to shift characters with tr:** [link](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6)
+**How to shift characters with tr:** [link1](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6) [link2](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)

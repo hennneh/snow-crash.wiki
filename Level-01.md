@@ -23,16 +23,50 @@ Optional:
 
 
 # Steps
+Password information (together with other ones) of all users are stored in the passwd and shadows file and can be read with the respective permissions. [[1]](https://www.linode.com/docs/guides/linux-users-and-groups/)
+
+In our case shadows read permissions are not granted, but we can go through the passwd file. For user flag01 the encrypted password is directly stored in that file.
+
+```shell
+level01@SnowCrash:~$ cat /etc/passwd
+[...]
+flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
+[...]
+```
+
+The encryption used can then be found on the man page of shadow [[3]](https://man7.org/linux/man-pages/man5/shadow.5.html) and crypt [[4]](https://man7.org/linux/man-pages/man3/crypt.3.html).
+
+As the value only contains 13 characters, it can be assumed that the default encryption was used, which is the Data Encryption Standard (DES). [[5]](https://en.wikipedia.org/wiki/Data_Encryption_Standard)
+
+To decrypt the password we can use either hashcat or Jack the ripper. [[6]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
+
+In the following oth approaches will be described.
+
+## Hashcat
+For Ubuntu hascat can be installed as described in [[6]](https://infosecscout.com/install-hashcat-on-ubuntu/)
+
+## Jack the Ripper
+
+
+
+
+
+
+
+
+
+
+
 # Resources
 [1] https://www.linode.com/docs/guides/linux-users-and-groups/
 
-[2] https://man7.org/linux/man-pages/man5/shadow.5.html
+[2] https://linux.die.net/man/5/passwd
 
-[3] https://man7.org/linux/man-pages/man3/crypt.3.html
+[3] https://man7.org/linux/man-pages/man5/shadow.5.html
 
-[4] https://en.wikipedia.org/wiki/Data_Encryption_Standard
+[4] https://man7.org/linux/man-pages/man3/crypt.3.html
 
-[5] https://en.wikipedia.org/wiki/Salt_(cryptography)
+[5] https://en.wikipedia.org/wiki/Data_Encryption_Standard
 
 [6] https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/
 

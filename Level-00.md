@@ -1,9 +1,8 @@
 ## Abstract
 ```shell
-level00@SnowCrash:~$ find / -user flag00
-[...]
+level00@SnowCrash:~$ find / -user flag00 -print 2>/dev/null
 /usr/sbin/john
-[...]
+/rofs/usr/sbin/john
 level00@SnowCrash:~$ cat /usr/sbin/john
 cdiiddwpgswtgt
 level00@SnowCrash:~$ cat /usr/sbin/john | tr "[a-z]" "[l-za-k]"
@@ -26,7 +25,7 @@ for i in {0..25}; do
 done
 ```
 After shifting the contents of the file we get `nottoohardhere` as the output.
-Let's try switching the user to flag00 with this as the password.
+Let's try switching the user to _flag00_ with this as the password.
 ```shell
 su flag00
 ```
@@ -44,6 +43,8 @@ su level01
 ## Resources
 
 **How to find the files of a user:** [link](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
+
+**Filter out permission denied in find:** [link](https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/)
 
 **Differnet dcode ciphers:** [link1](https://www.dcode.fr/cipher-identifier) [link2](https://www.dcode.fr/cipher-disk) [link3](https://www.dcode.fr/shift-cipher) [link4](https://www.dcode.fr/caesar-cipher) [link5](https://www.dcode.fr/rot-cipher)
 

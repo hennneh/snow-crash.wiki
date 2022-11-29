@@ -1,38 +1,48 @@
+## Abstract
+```shell
+level00@SnowCrash:~$ find / -user flag00
+[...]
+/usr/sbin/john
+[...]
+level00@SnowCrash:~$ cat /usr/sbin/john
+cdiiddwpgswtgt
+level00@SnowCrash:~$ cat /usr/sbin/john | tr "[a-z]" "[l-za-k]"
+nottoohardhere
+```
+
+
 ## Steps
-Launch the VM
+Upon login we're greeted by an empty home directory. The hidden files aren't of much use and our user isn't part of any interesting group. We also can't see the other users home directories and the user _flag00_ is also in no special group. Let's see which files they own!
 
-Login as user level00 with password level00 (ideally through SSH)
-
-Check for all the files owned by the user flag00
-
+```shell
 find / -user flag00
+```
+The only interesting file we find is `/usr/sbin/john` which contains `cdiiddwpgswtgt`. Unfortunately this doesn't work as the password for _flag00_.
 
-With this we now know about the file /usr/sbin/john
-
-It contains cdiiddwpgswtgt
-
-Trying this as the password for flag00 does not work
-
-Try a shift cipher on it
-
-Either run caesar.sh on it or try dcode.fr
-
-Rotating gives us nottoohardhere
-
-Trying this as the password for user flag00 works
+Maybe it's encrypted? Let's try a simple caesar shift! We could use [dcode](https://www.dcode.fr/caesar-cipher) or write our own little [script](https://github.com/hennneh/snow-crash/blob/master/level00/caesar.sh).
+```shell
+for i in {0..25}; do
+	echo $1 | tr $(printf %${i}s | tr ' ' '.')\a-z a-za-z
+done
+```
+After shifting the contents of the file we get `nottoohardhere` as the output.
+Let's try switching the user to flag00 with this as the password.
+```shell
+su flag00
+```
+And we're in! Let's get the flag.
+```shell
+getflag
+```
+With `x24ti5gi3x0ol2eh4esiuxias` as the password we can move on to _level01_. 
+```shell
+su level01
+```
 
 ***
 
 ## Resources
 
-https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/
+**How to find the files of a user:** [link](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
 
-https://www.dcode.fr/cipher-identifier
-
-https://www.dcode.fr/cipher-disk
-
-https://www.dcode.fr/shift-cipher
-
-https://www.dcode.fr/caesar-cipher
-
-https://www.dcode.fr/rot-cipher
+**Differnet dcode ciphers:** [link1](https://www.dcode.fr/cipher-identifier) [link2](https://www.dcode.fr/cipher-disk) [link3](https://www.dcode.fr/shift-cipher) [link4](https://www.dcode.fr/caesar-cipher) [link5](https://www.dcode.fr/rot-cipher)

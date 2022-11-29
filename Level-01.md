@@ -13,6 +13,8 @@ flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
 ```
 ![hashcat](https://user-images.githubusercontent.com/70098821/204557038-f0df3852-8d01-4ea4-a1f4-b3ba2669b13f.JPG)
 
+
+Optional:
 ```shell
 ~$ cd .hashcat/
 ~/.hashcat$ cat hashcat.potfile 

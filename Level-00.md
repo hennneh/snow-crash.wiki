@@ -14,7 +14,7 @@ nottoohardhere
 Upon login we're greeted by an empty home directory. The hidden files aren't of much use and our user isn't part of any interesting group. We also can't see the other users home directories and the user _flag00_ is also in no special group. Let's see which files they own!
 
 ```shell
-find / -user flag00
+find / -user flag00 -print 2>/dev/null
 ```
 The only interesting file we find is `/usr/sbin/john` which contains `cdiiddwpgswtgt`. Unfortunately this doesn't work as the password for _flag00_.
 

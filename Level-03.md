@@ -3,3 +3,20 @@ https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-fil
 https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file
 
 https://www.geeksforgeeks.org/top-10-hex-editors-for-linux/
+
+https://hexed.it/
+
+irrelevant, but interesting -> https://www.oreilly.com/library/view/ssh-the-secure/0596008953/apes12.html
+
+also irrelevant -> https://www.commandlinux.com/man-page/man1/lesspipe.1.html
+
+also irrelevant -> https://forum.ubuntuusers.de/topic/was-ist-initrd.img/
+
+also irrelevant -> https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html
+
+also irrelevant, but maybe cool for level 4 and 12 -> https://askubuntu.com/questions/381211/what-is-the-loop-partition-in-ubuntu
+
+THE HOLY GRAIL -> https://medium.com/r3d-buck3t/hijacking-relative-paths-in-suid-programs-fed804694e6e
+
+fixing error with ln command -> https://unix.stackexchange.com/questions/79132/invalid-cross-device-link-while-hardlinking-in-the-same-file-system
+

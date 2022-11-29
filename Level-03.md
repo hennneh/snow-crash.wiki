@@ -6,6 +6,12 @@ https://www.geeksforgeeks.org/top-10-hex-editors-for-linux/
 
 https://hexed.it/
 
+https://linuxjourney.com/lesson/file-permissions
+
+https://linuxhint.com/special-permissions-suid-guid-sticky-bit/
+
+https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/
+
 irrelevant, but interesting -> https://www.oreilly.com/library/view/ssh-the-secure/0596008953/apes12.html
 
 also irrelevant -> https://www.commandlinux.com/man-page/man1/lesspipe.1.html

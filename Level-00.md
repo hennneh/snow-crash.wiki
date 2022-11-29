@@ -1,4 +1,4 @@
-## Abstract
+# Abstract
 ```shell
 level00@SnowCrash:~$ find / -user flag00 -print 2>/dev/null
 /usr/sbin/john
@@ -9,8 +9,10 @@ level00@SnowCrash:~$ cat /usr/sbin/john | tr "[a-z]" "[l-za-k]"
 nottoohardhere
 ```
 
+***
 
-## Steps
+
+# Steps
 Upon login we're greeted by an empty home directory. The hidden files aren't of much use and our user isn't part of any interesting group. We also can't see the other users home directories and the user _flag00_ is also in no special group. Let's see which files they own!
 
 ```shell
@@ -40,7 +42,7 @@ su level01
 
 ***
 
-## Resources
+# Resources
 
 **How to find the files of a user:** [link](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
 
@@ -49,3 +51,8 @@ su level01
 **Differnet dcode ciphers:** [link1](https://www.dcode.fr/cipher-identifier) [link2](https://www.dcode.fr/cipher-disk) [link3](https://www.dcode.fr/shift-cipher) [link4](https://www.dcode.fr/caesar-cipher) [link5](https://www.dcode.fr/rot-cipher)
 
 **How to shift characters with tr:** [link1](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6) [link2](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)
+
+
+***
+
+# Appendix

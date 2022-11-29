@@ -11,6 +11,10 @@ Either run caesar.sh on it or try dcode.fr
 Rotating gives us nottoohardhere
 Trying this as the password for user flag00 works
 
+***
+
+## Resources:
+
 https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/
 
 https://www.dcode.fr/cipher-identifier

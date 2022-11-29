@@ -46,3 +46,5 @@ su level01
 **How to find the files of a user:** [link](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
 
 **Differnet dcode ciphers:** [link1](https://www.dcode.fr/cipher-identifier) [link2](https://www.dcode.fr/cipher-disk) [link3](https://www.dcode.fr/shift-cipher) [link4](https://www.dcode.fr/caesar-cipher) [link5](https://www.dcode.fr/rot-cipher)
+
+**How to shift characters with tr:** [link](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6)

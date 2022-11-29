@@ -1,3 +1,26 @@
+# Abstract
+# Steps
+# Resources
+[1] https://www.linode.com/docs/guides/linux-users-and-groups/
+
+[2] https://man7.org/linux/man-pages/man5/shadow.5.html
+
+[3] https://man7.org/linux/man-pages/man3/crypt.3.html
+
+[4] https://en.wikipedia.org/wiki/Data_Encryption_Standard
+
+[5] https://en.wikipedia.org/wiki/Salt_(cryptography)
+
+[6] https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/
+
+[7] https://infosecscout.com/install-hashcat-on-ubuntu/
+
+[8] https://linuxhint.com/hashcat-tutorial/
+
+[9] https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/
+
+[10] https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
+**********************************************************************************
 # Searching standard locations for passwords
 https://www.linode.com/docs/guides/linux-users-and-groups/
 

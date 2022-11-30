@@ -91,6 +91,10 @@ passing paramters with perl CGI
 
 https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
 
+redirecting file descriptor outputs
+
+https://stackoverflow.com/questions/818255/what-does-21-mean
+
 ```shell
 sudo nmap 192.168.178.44 -p 4747 --script=http-shellshock --script-args uri=/cgi-bin/admin.cgi
 Starting Nmap 7.80 ( https://nmap.org ) at 2022-11-30 19:10 CET

@@ -144,6 +144,18 @@ In our case the result is as follows:
 ```shell
 42hDRfypTqqnw:abcdefg
 ```
+The decrypted password is `abcdefg`. With that we can switch to user _flag01_.
+```shell
+su flag01
+```
+
+```shell
+getflag
+```
+With `f2av5il02puano7naaf6adaaf` as the password we can move on to _level02_. 
+```shell
+su level02
+```
 
 ## John the Ripper
 

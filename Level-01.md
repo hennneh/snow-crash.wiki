@@ -61,7 +61,7 @@ Stopped: Tue Nov 29 14:43:34 2022
 # Steps
 Password information (together with other ones) of all users are stored in the passwd and shadows file and can be read with the respective permissions. [[1]](https://www.linode.com/docs/guides/linux-users-and-groups/)
 
-In our case shadows read permissions are not granted, but we can go through the passwd file. For user flag01 the encrypted password is directly stored in that file.
+In our case shadows read permissions are not granted, but we can go through the passwd file [[2]](https://linux.die.net/man/5/passwd). For user _flag01_ the encrypted password is directly stored in that file.
 
 ```shell
 level01@SnowCrash:~$ cat /etc/passwd
@@ -74,17 +74,20 @@ The encryption used can then be found on the man page of shadow [[3]](https://ma
 
 As the value only contains 13 characters, it can be assumed that the default encryption was used, which is the Data Encryption Standard (DES). [[5]](https://en.wikipedia.org/wiki/Data_Encryption_Standard)
 
-To decrypt the password we can use either hashcat or Jack the ripper. [[6]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
+To decrypt the password we can use either hashcat or John the Ripper. [[6]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
 
 In the following both approaches will be described.
 
 ## Hashcat
-For Ubuntu hascat can be installed as described in [[6]](https://infosecscout.com/install-hashcat-on-ubuntu/)
+For Ubuntu hashcat can be installed via package manager (APT) by using the following command[[6]](https://infosecscout.com/install-hashcat-on-ubuntu/):
+```shell
+sudo apt install hashcat
+```
 Basic tutorials ([[8]](https://linuxhint.com/hashcat-tutorial/), [[9]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/)) give a rough overview on how hashcat can be used.
 
 First of all we need to figure out the hash mode that is necessary to decrypt the given password. To see all modes available the --help functionality can be used.
 ```shell
-~$ hashcat --help
+hashcat --help
 ```
 When searching for DES. we get two possible results:
 ```shell
@@ -99,6 +102,8 @@ and
 [...]
 ```
 If you are unsure, which one to use, you can have a look at the example hashes on the hashcat wiki. [[10]](https://hashcat.net/wiki/doku.php?id=example_hashes)
+For mode 14000 the hash would have the form `a28bc61d44bb815c:1172075784504605` and for mode 1500 the form `48c/R8JAv757A`.
+In our case it is obviously the latter one.
 
 Also the available attack modes can bee found here.
 ```shell
@@ -116,7 +121,7 @@ Also the available attack modes can bee found here.
 The mode 1500 seems to be the right fit and as we have no clue about the nature of the password we just take the attack type for brute-forcing [[11]](https://en.wikipedia.org/wiki/Brute-force_search) the password.
 
 ```shell
-~$ hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
+hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
 [...]
 ```
 With that modes Hashcat will now try to find valid passwords for 1-8 characters.
@@ -124,19 +129,19 @@ With that modes Hashcat will now try to find valid passwords for 1-8 characters.
 Guess.mask and Guess.charset can be modified, but also here the lack of knowledge about the password (lowercase, uppercase, digits etc.) would probably not add any value compared to the hashcat standard decryption, which is as follows:
 
 For every possible amount of characters (1 -8) hashcat starts a separate attempt.
-The mask itself can be also explicitly defined with the notation
-```?x```
-for every character. 'x' here stands for a defined charset. It can be directly modified in the mask provided within the used hascat command. For example '?u?ld?ld' searches for a 3 character long password where the first character is an uppercase letter and the second and third character are lowercase letters or digits between 0 and 9.
-Hashcat itself uses defined charsets (between 1 and 4) where i.e. 1 is defined as '?u' and 2 as '?ld'. In our example it would look as follows: '?1?2?2'.[[12]](https://hashcat.net/wiki/doku.php?id=mask_attack)
+The mask itself can be also explicitly defined with the notation `?x`
+for every character. `x` here stands for a defined charset. It can be directly modified in the mask provided within the used hashcat command. For example `?u?ld?ld` searches for a 3 character long password where the first character is an uppercase letter and the second and third character are lowercase letters or digits between 0 and 9.
+Hashcat itself uses defined charsets (between 1 and 4) where i.e. `1` is defined as `?u` and `2` as `?ld`. In our example it would look as follows: `?1?2?2`.[[12]](https://hashcat.net/wiki/doku.php?id=mask_attack), [[13]](https://hashcat.net/forum/thread-8980.html)
 
+If the password got decrypted it will be stored in the `hashcat.potfile`. If you try to decrypt it again, hashcat will not start the decryption but instead inform you that you could just simply check the password.
 
-https://hashcat.net/forum/thread-8980.html
-
-
-Optional:
 ```shell
-~$ cd .hashcat/
-~/.hashcat$ cat hashcat.potfile 
+cd ~/.hashcat/
+cat hashcat.potfile
+```
+
+In our case the result is as follows:
+```shell
 42hDRfypTqqnw:abcdefg
 ```
 
@@ -178,4 +183,4 @@ Optional:
 
 ***
 
-Appendix
+# Appendix

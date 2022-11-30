@@ -40,3 +40,27 @@ Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
 Nmap done: 1 IP address (1 host up) scanned in 43.03 seconds
 ```
+
+## Script analysis
+
+When running `ls` we can finde a file callen `level04.pl`. .pl is the file extension for Perl scripts.
+Opening the file shows the following code:
+
+```shell
+#!/usr/bin/perl
+# localhost:4747
+use CGI qw{param};
+print "Content-type: text/html\n\n";
+sub x {
+  $y = $_[0];
+  print `echo $y 2>&1`;
+}
+x(param("x"));
+```
+
+When executing it with `./level04.pl`, we can see the following in the terminal:
+
+```shell
+Content-type: text/html
+
+```

@@ -154,6 +154,9 @@ su level02
 
 ## John the Ripper
 
+sudo apt-get install john 
+https://wiki.ubuntuusers.de/John_the_Ripper/
+
 
 ***
 

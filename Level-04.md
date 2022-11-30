@@ -79,6 +79,18 @@ Further links for ShellShock
 
 https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/cgi
 
+backticks explained and how they run external programs from perl
+
+https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
+
+sub keyword in perl explained
+
+https://perldoc.perl.org/functions/sub
+
+passing paramters with perl CGI
+
+https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+
 ```shell
 sudo nmap 192.168.178.44 -p 4747 --script=http-shellshock --script-args uri=/cgi-bin/admin.cgi
 Starting Nmap 7.80 ( https://nmap.org ) at 2022-11-30 19:10 CET

@@ -64,3 +64,29 @@ When executing it with `./level04.pl`, we can see the following in the terminal:
 Content-type: text/html
 
 ```
+
+Useful links to understand the code:
+https://perldoc.perl.org/perlsub
+
+https://stackoverflow.com/questions/818255/what-does-21-mean
+
+
+
+Further links for ShellShock
+
+https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/cgi
+
+```shell
+sudo nmap 192.168.178.44 -p 4747 --script=http-shellshock --script-args uri=/cgi-bin/admin.cgi
+Starting Nmap 7.80 ( https://nmap.org ) at 2022-11-30 19:10 CET
+Nmap scan report for 192.168.178.44
+Host is up (0.0011s latency).
+
+PORT     STATE SERVICE
+4747/tcp open  buschtrommel
+
+Nmap done: 1 IP address (1 host up) scanned in 14.40 seconds
+```
+
+
+

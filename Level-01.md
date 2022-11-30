@@ -10,10 +10,6 @@ flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
 ```shell
 ~$ hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
 [...]
-```
-
-
-```shell
 [s]tatus [p]ause [b]ypass [c]heckpoint [q]uit => s
 
 Session..........: hashcat
@@ -122,7 +118,6 @@ The mode 1500 seems to be the right fit and as we have no clue about the nature 
 
 ```shell
 hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
-[...]
 ```
 With that modes Hashcat will now try to find valid passwords for 1-8 characters.
 

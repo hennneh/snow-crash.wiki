@@ -55,9 +55,9 @@ Stopped: Tue Nov 29 14:43:34 2022
 ***
 
 # Steps
-Password information (together with other ones) of all users are stored in the passwd and shadows file and can be read with the respective permissions. [[1]](https://www.linode.com/docs/guides/linux-users-and-groups/)
+Password information (together with other ones) of all users are stored in the passwd and shadows file and can be read with the respective permissions. [[1]](https://www.cyberciti.biz/faq/understanding-etcshadow-file/#:~:text=Password%20%3A%20Your%20encrypted%20password%20is,%241%24%20is%20MD5), [[2]](https://www.cyberciti.biz/faq/understanding-etcpasswd-file-format/), [[3]](https://www.linode.com/docs/guides/linux-users-and-groups/)
 
-In our case shadows read permissions are not granted, but we can go through the passwd file [[2]](https://linux.die.net/man/5/passwd). For user _flag01_ the encrypted password is directly stored in that file.
+In our case shadows read permissions are not granted, but we can go through the passwd file [[4]](https://linux.die.net/man/5/passwd). For user _flag01_ the encrypted password is directly stored in that file.
 
 ```shell
 level01@SnowCrash:~$ cat /etc/passwd
@@ -66,20 +66,20 @@ flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
 [...]
 ```
 
-The encryption used can then be found on the man page of shadow [[3]](https://man7.org/linux/man-pages/man5/shadow.5.html) and crypt [[4]](https://man7.org/linux/man-pages/man3/crypt.3.html).
+The encryption used can then be found on the man page of shadow [[5]](https://man7.org/linux/man-pages/man5/shadow.5.html) and crypt [[6]](https://man7.org/linux/man-pages/man3/crypt.3.html).
 
-As the value only contains 13 characters, it can be assumed that the default encryption was used, which is the Data Encryption Standard (DES). [[5]](https://en.wikipedia.org/wiki/Data_Encryption_Standard)
+As the value only contains 13 characters, it can be assumed that the default encryption was used, which is the Data Encryption Standard (DES). [[7]](https://en.wikipedia.org/wiki/Data_Encryption_Standard)
 
-To decrypt the password we can use either hashcat or John the Ripper. [[6]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
+To decrypt the password we can use either hashcat or John the Ripper. [[8]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
 
 In the following both approaches will be described.
 
 ## Hashcat
-For Ubuntu hashcat can be installed via package manager (APT) by using the following command[[6]](https://infosecscout.com/install-hashcat-on-ubuntu/):
+For Ubuntu hashcat can be installed via package manager (APT) by using the following command[[9]](https://infosecscout.com/install-hashcat-on-ubuntu/):
 ```shell
 sudo apt install hashcat
 ```
-Basic tutorials ([[8]](https://linuxhint.com/hashcat-tutorial/), [[9]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/)) give a rough overview on how hashcat can be used.
+Basic tutorials ([[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/)) give a rough overview on how hashcat can be used.
 
 First of all we need to figure out the hash mode that is necessary to decrypt the given password. To see all modes available the --help functionality can be used.
 ```shell
@@ -97,7 +97,7 @@ and
 1500 | descrypt, DES (Unix), Traditional DES            | Operating Systems
 [...]
 ```
-If you are unsure, which one to use, you can have a look at the example hashes on the hashcat wiki. [[10]](https://hashcat.net/wiki/doku.php?id=example_hashes)
+If you are unsure, which one to use, you can have a look at the example hashes on the hashcat wiki. [[12]](https://hashcat.net/wiki/doku.php?id=example_hashes)
 For mode 14000 the hash would have the form `a28bc61d44bb815c:1172075784504605` and for mode 1500 the form `48c/R8JAv757A`.
 In our case it is obviously the latter one.
 
@@ -114,7 +114,7 @@ Also the available attack modes can bee found here.
   7 | Hybrid Mask + Wordlist
 ```
 
-The mode 1500 seems to be the right fit and as we have no clue about the nature of the password we just take the attack type for brute-forcing [[11]](https://en.wikipedia.org/wiki/Brute-force_search) the password.
+The mode 1500 seems to be the right fit and as we have no clue about the nature of the password we just take the attack type for brute-forcing [[13]](https://en.wikipedia.org/wiki/Brute-force_search) the password.
 
 ```shell
 hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
@@ -126,7 +126,7 @@ Guess.mask and Guess.charset can be modified, but also here the lack of knowledg
 For every possible amount of characters (1 -8) hashcat starts a separate attempt.
 The mask itself can be also explicitly defined with the notation `?x`
 for every character. `x` here stands for a defined charset. It can be directly modified in the mask provided within the used hashcat command. For example `?u?ld?ld` searches for a 3 character long password where the first character is an uppercase letter and the second and third character are lowercase letters or digits between 0 and 9.
-Hashcat itself uses defined charsets (between 1 and 4) where i.e. `1` is defined as `?u` and `2` as `?ld`. In our example it would look as follows: `?1?2?2`.[[12]](https://hashcat.net/wiki/doku.php?id=mask_attack), [[13]](https://hashcat.net/forum/thread-8980.html)
+Hashcat itself uses defined charsets (between 1 and 4) where i.e. `1` is defined as `?u` and `2` as `?ld`. In our example it would look as follows: `?1?2?2`.[[14]](https://hashcat.net/wiki/doku.php?id=mask_attack), [[15]](https://hashcat.net/forum/thread-8980.html)
 
 If the password got decrypted it will be stored in the `hashcat.potfile`. If you try to decrypt it again, hashcat will not start the decryption but instead inform you that you could just simply check the password.
 
@@ -162,33 +162,38 @@ https://wiki.ubuntuusers.de/John_the_Ripper/
 
 
 # Resources
-[1] https://www.linode.com/docs/guides/linux-users-and-groups/
 
-[2] https://linux.die.net/man/5/passwd
+[1] https://www.cyberciti.biz/faq/understanding-etcshadow-file/#:~:text=Password%20%3A%20Your%20encrypted%20password%20is,%241%24%20is%20MD5 
 
-[3] https://man7.org/linux/man-pages/man5/shadow.5.html
+[2] https://www.cyberciti.biz/faq/understanding-etcpasswd-file-format/
 
-[4] https://man7.org/linux/man-pages/man3/crypt.3.html
+[3] https://www.linode.com/docs/guides/linux-users-and-groups/
 
-[5] https://en.wikipedia.org/wiki/Data_Encryption_Standard
+[4] https://linux.die.net/man/5/passwd
 
-[6] https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/
+[5] https://man7.org/linux/man-pages/man5/shadow.5.html
 
-[7] https://infosecscout.com/install-hashcat-on-ubuntu/
+[6] https://man7.org/linux/man-pages/man3/crypt.3.html
 
-[8] https://linuxhint.com/hashcat-tutorial/
+[7] https://en.wikipedia.org/wiki/Data_Encryption_Standard
 
-[9] https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/
+[8] https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/
 
-[10] https://hashcat.net/wiki/doku.php?id=example_hashes
+[9] https://infosecscout.com/install-hashcat-on-ubuntu/
 
-[11] https://en.wikipedia.org/wiki/Brute-force_search
+[10] https://linuxhint.com/hashcat-tutorial/
 
-[12] https://hashcat.net/wiki/doku.php?id=mask_attack
+[11] https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/
 
-[13] https://hashcat.net/forum/thread-8980.html
+[12] https://hashcat.net/wiki/doku.php?id=example_hashes
 
-[14] https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
+[13] https://en.wikipedia.org/wiki/Brute-force_search
+
+[14] https://hashcat.net/wiki/doku.php?id=mask_attack
+
+[15] https://hashcat.net/forum/thread-8980.html
+
+[16] https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
 
 
 ***

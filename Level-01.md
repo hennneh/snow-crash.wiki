@@ -74,7 +74,7 @@ To decrypt the password we can use either hashcat or John the Ripper. [[8]](http
 
 In the following both approaches will be described.
 
-## Hashcat
+## Hashcat Brute-force attack
 For Ubuntu hashcat can be installed via package manager (APT) by using the following command[[9]](https://infosecscout.com/install-hashcat-on-ubuntu/):
 ```shell
 sudo apt install hashcat
@@ -153,14 +153,7 @@ With `f2av5il02puano7naaf6adaaf` as the password we can move on to _level02_.
 su level02
 ```
 
-## John the Ripper
-
-sudo apt-get install john 
-https://wiki.ubuntuusers.de/John_the_Ripper/
-
-
 ***
-
 
 # Resources
 
@@ -257,3 +250,10 @@ Candidates.#1....: 123456 -> helena
 Started: Fri Dec  2 17:23:03 2022
 Stopped: Fri Dec  2 17:23:14 2022
 ```
+
+
+### John the Ripper
+
+sudo apt-get install john 
+https://wiki.ubuntuusers.de/John_the_Ripper/
+

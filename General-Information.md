@@ -31,3 +31,8 @@ http://mikiwiki.org/wiki/scp_(Shell-Befehl)
 
 
 ## Other Tools
+
+### wireshark
+
+Wireshark is a free and open-source packet analyzer for graphical packet-capture and protocol-analysis. It comes with a graphical front-end and integrated sorting and filtering options. [[2]](https://en.wikipedia.org/wiki/Wireshark)
+In this project it is used as an alternative to Cloudshark for analyzing pcap files.

@@ -107,5 +107,10 @@ PORT     STATE SERVICE
 Nmap done: 1 IP address (1 host up) scanned in 14.40 seconds
 ```
 
+With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_. 
+```shell
+su level05
+
+
 
 

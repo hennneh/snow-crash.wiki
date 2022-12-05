@@ -46,4 +46,9 @@ After the cron job executed, we can have a look at the content of the created fi
 
 
 # Resources
+
+https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04
+
+https://superuser.com/questions/306163/what-is-the-you-have-new-mail-message-in-linux-unix
+
 # Appendix

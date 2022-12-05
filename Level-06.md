@@ -23,3 +23,7 @@ $r = x($argv[1], $argv[2]);
 print $r;
 ?>
 ```
+
+https://www.w3schools.com/php/php_regex.asp
+
+https://www.php.net/manual/en/function.file-get-contents.php

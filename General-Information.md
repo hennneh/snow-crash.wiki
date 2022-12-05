@@ -3,15 +3,18 @@
 
 ### scp
 
-scp copies files between hosts on a network. It uses ssh for data transfer, and uses the same authentication and provides the same security as a login session. [1](https://man7.org/linux/man-pages/man1/scp.1.html)
+scp copies files between hosts on a network. It uses ssh for data transfer, and uses the same authentication and provides the same security as a login session. [[1]](https://man7.org/linux/man-pages/man1/scp.1.html)
 
-http://mikiwiki.org/wiki/scp_(Shell-Befehl)
+The syntax for copying a file from the remote machine to the host machines current directory is `scp -P "Port" "Username"@"Remotehost":"Path/Filename" . `. [[2]](http://mikiwiki.org/wiki/scp_(Shell-Befehl))
+
 
 ## Recommended Tools from [Intra Video](https://elearning.intra.42.fr/notions/snow-crash/subnotions/snow-crash/videos/snow-crash) 
 
 ![image](https://user-images.githubusercontent.com/64751701/204431152-d93d1c18-b69e-4c6f-a8ad-948da99f7312.png)
 
 ### pcap
+
+In the field of computer network administration, pcap is an application programming interface (API) for capturing network traffic. [[3]](https://en.wikipedia.org/wiki/Pcap)
 
 ### gdb
 
@@ -34,5 +37,6 @@ http://mikiwiki.org/wiki/scp_(Shell-Befehl)
 
 ### wireshark
 
-Wireshark is a free and open-source packet analyzer for graphical packet-capture and protocol-analysis. It comes with a graphical front-end and integrated sorting and filtering options. [[2]](https://en.wikipedia.org/wiki/Wireshark)
-In this project it is used as an alternative to Cloudshark for analyzing pcap files.
+Wireshark is a free and open-source packet analyzer for graphical packet-capture and protocol-analysis. It comes with a graphical front-end and integrated sorting and filtering options. [[4]](https://en.wikipedia.org/wiki/Wireshark)
+
+In this project it is used as an alternative to [Cloudshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#cloudsharkorg) for analyzing [pcap files](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#pcap).

@@ -29,7 +29,7 @@ checking /var/mail shows file level05, which contains a cronjob which executes
 */2 * * * * su -c "sh /usr/sbin/openarenaserver" - flag05
 ```
 
-This means, that there is a job, that runs every second minute (https://crontab.guru/every-2-minutes) and runs (-c) the script we previously discovered as root for user flag05. [[xxxxx]](https://man7.org/linux/man-pages/man1/su.1.html)
+This means, that there is a job, that runs every second minute (https://crontab.guru/every-2-minutes) and runs (-c) the script we previously discovered as user *flag05*. [[xxxxx]](https://man7.org/linux/man-pages/man1/su.1.html), [[yyyyy]](https://linoxide.com/understand-linux-su-command-function-with-example/)
 
 
 

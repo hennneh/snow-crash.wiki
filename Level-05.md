@@ -22,5 +22,9 @@ Check content and permissions on `/opt/openarenaserver/*` with `ls -lah`
 drwxrwxr-x+ 2 root root  40 Dec  1 02:31 openarenaserver
 ```
 
+upon login we are greeted by message: You have new mail.
+checking /var/mail shows file level05, which contains a cronjob which executes /usr/sbin/openarenaserver
+/2 * * * * su -c "sh /usr/sbin/openarenaserver" - flag05
+
 # Resources
 # Appendix

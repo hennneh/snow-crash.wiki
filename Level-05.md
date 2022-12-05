@@ -31,6 +31,18 @@ checking /var/mail shows file level05, which contains a cronjob which executes
 
 This means, that there is a job, that runs every second minute (https://crontab.guru/every-2-minutes) and runs (-c) the script we previously discovered as user *flag05*. [[xxxxx]](https://man7.org/linux/man-pages/man1/su.1.html), [[yyyyy]](https://linoxide.com/understand-linux-su-command-function-with-example/)
 
+With that we can now create a bash script that executes 'getflag' as *flag05* in `/opt/openarenaserver`, i.e.
+
+```shell
+getflag > /tmp/flag.txt
+```
+
+After the cron job executed, we can have a look at the content of the created file:
+
+`cat /tmp/flag.txt`
+
+`viuaaale9huek52boumoomioc`
+
 
 
 # Resources

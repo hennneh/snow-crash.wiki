@@ -23,8 +23,15 @@ drwxrwxr-x+ 2 root root  40 Dec  1 02:31 openarenaserver
 ```
 
 upon login we are greeted by message: You have new mail.
-checking /var/mail shows file level05, which contains a cronjob which executes /usr/sbin/openarenaserver
-/2 * * * * su -c "sh /usr/sbin/openarenaserver" - flag05
+checking /var/mail shows file level05, which contains a cronjob which executes 
+```shell
+/usr/sbin/openarenaserver
+*/2 * * * * su -c "sh /usr/sbin/openarenaserver" - flag05
+```
+
+This means, that there is a job, that runs every second minute (https://crontab.guru/every-2-minutes) and runs the command (-c) the script we previously discovered as root for user flag05. [[xxxxx]](https://man7.org/linux/man-pages/man1/su.1.html)
+
+
 
 # Resources
 # Appendix

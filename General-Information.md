@@ -18,6 +18,8 @@ In the field of computer network administration, pcap is an application programm
 
 ### gdb
 
+GDB stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debugging package that offers extensive facilities for tracing and altering the execution of computer programs. It is possible to step through the code, set breakpoints, examine and change the values of programs' internal variables, and even call functions independently of the program's normal behavior. [[ccc]](https://en.wikipedia.org/wiki/GNU_Debugger), [[aaa]](https://www.sciencedirect.com/topics/computer-science/gnu-debugger)
+
 ### John
 
 ### Python/Ruby scripting

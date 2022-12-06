@@ -3,7 +3,7 @@
 
 ### scp
 
-scp copies files between hosts on a network. It uses ssh for data transfer, and uses the same authentication and provides the same security as a login session. [[1]](https://man7.org/linux/man-pages/man1/scp.1.html)
+**scp** copies files between hosts on a network. It uses ssh for data transfer, and uses the same authentication and provides the same security as a login session. [[1]](https://man7.org/linux/man-pages/man1/scp.1.html)
 
 The syntax for copying a file from the remote machine to the host machines current directory is `scp -P "Port" "Username"@"Remotehost":"Path/Filename" . `. [[2]](http://mikiwiki.org/wiki/scp_(Shell-Befehl))
 
@@ -14,23 +14,31 @@ The syntax for copying a file from the remote machine to the host machines curre
 
 ### pcap
 
-In the field of computer network administration, pcap is an application programming interface (API) for capturing network traffic. [[3]](https://en.wikipedia.org/wiki/Pcap)
+In the field of computer network administration, **pcap** is an application programming interface (API) for capturing network traffic. [[3]](https://en.wikipedia.org/wiki/Pcap)
 
 ### gdb
 
-GDB stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debugging package that offers extensive facilities for tracing and altering the execution of computer programs. It is possible to step through the code, set breakpoints, examine and change the values of programs' internal variables, and even call functions independently of the program's normal behavior. [[4]](https://en.wikipedia.org/wiki/GNU_Debugger), [[5]](https://www.sciencedirect.com/topics/computer-science/gnu-debugger)
+**GDB** stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debugging package that offers extensive facilities for tracing and altering the execution of computer programs. It is possible to step through the code, set breakpoints, examine and change the values of programs' internal variables, and even call functions independently of the program's normal behavior. [[4]](https://en.wikipedia.org/wiki/GNU_Debugger), [[5]](https://www.sciencedirect.com/topics/computer-science/gnu-debugger)
 
 ### John
 
-John the Ripper is an Open Source password security auditing and password recovery tool available for many operating systems. [[6]](https://www.openwall.com/john/)
+**John the Ripper** is an Open Source password security auditing and password recovery tool available for many operating systems. [[6]](https://www.openwall.com/john/)
 
 ### Python/Ruby scripting
 
-Python is a high-level, general-purpose programming language. [[7]](https://en.wikipedia.org/wiki/Python_(programming_language)) Python is developed under an OSI-approved open source license, making it freely usable and distributable, even for commercial use. [[8]](https://www.python.org/)
+**Python** is a high-level, general-purpose programming language. [[7]](https://en.wikipedia.org/wiki/Python_(programming_language)) Python is developed under an OSI-approved open source license, making it freely usable and distributable, even for commercial use. [[8]](https://www.python.org/)
 
-Ruby is an interpreted, high-level, general-purpose programming language which supports multiple programming paradigms. [[9]](https://en.wikipedia.org/wiki/Ruby_(programming_language)) It is also free to use, copy, modify, and distribute. [[10]](https://www.ruby-lang.org/en/)
+**Ruby** is an interpreted, high-level, general-purpose programming language which supports multiple programming paradigms. [[9]](https://en.wikipedia.org/wiki/Ruby_(programming_language)) It is also free to use, copy, modify, and distribute. [[10]](https://www.ruby-lang.org/en/)
 
 ### php/perl/lua scripting
+
+**PHP** (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used open source general-purpose scripting language that is geared toward web development and can be embedded into HTML. [[11]](https://www.php.net/manual/en/intro-whatis.php), [[12]](https://en.wikipedia.org/wiki/PHP)
+
+**Perl** is a high-level, general-purpose, interpreted, dynamic programming languages with over 30 years of development. Perl 5 gained widespread popularity in the late 1990s as a CGI scripting language, in part due to its powerful regular expression and string parsing abilities
+In addition to CGI, Perl 5 is also used for system administration and network programming. [[13]](https://en.wikipedia.org/wiki/Perl), [[14]](https://www.perl.org/)
+
+**Lua** is a lightweight, high-level, multi-paradigm programming language designed primarily for embedded use in applications.
+A dynamically typed language intended for use as an extension language or scripting language, Lua is compact enough to fit on a variety of host platforms. [[15]](https://en.wikipedia.org/wiki/Lua_(programming_language)), [[16]](https://www.lua.org/about.html)
 
 ### shell scripting
 

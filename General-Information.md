@@ -26,6 +26,10 @@ John the Ripper is an Open Source password security auditing and password recove
 
 ### Python/Ruby scripting
 
+Python is a high-level, general-purpose programming language. [[7]](https://en.wikipedia.org/wiki/Python_(programming_language)) Python is developed under an OSI-approved open source license, making it freely usable and distributable, even for commercial use. [[8]](https://www.python.org/)
+
+Ruby is an interpreted, high-level, general-purpose programming language which supports multiple programming paradigms. [[9]](https://en.wikipedia.org/wiki/Ruby_(programming_language)) It is also free to use, copy, modify, and distribute. [[10]](https://www.ruby-lang.org/en/)
+
 ### php/perl/lua scripting
 
 ### shell scripting

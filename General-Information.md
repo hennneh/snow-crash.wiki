@@ -42,6 +42,10 @@ A dynamically typed language intended for use as an extension language or script
 
 ### shell scripting
 
+A shell script is a computer program designed to be run by the Unix shell, a command-line interpreter.
+Many modern shells also supply various features usually found only in more sophisticated general-purpose programming languages, such as control-flow constructs, variables, comments, arrays, subroutines and so on. With these sorts of features available, it is possible to write reasonably sophisticated applications as shell scripts. However, they are still limited by the fact that most shell languages have little or no support for data typing systems, classes, threading, complex math, and other common full language features, and are also generally much slower than compiled code or interpreted languages written with speed as a performance goal.
+[Perl](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#phpperllua-scripting) can also be embedded in shell scripts. [[17]](https://en.wikipedia.org/wiki/Shell_script)
+
 ### cloudshark.org
 
 ### dcode.fr

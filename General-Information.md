@@ -48,6 +48,10 @@ Many modern shells also supply various features usually found only in more sophi
 
 ### cloudshark.org
 
+CloudShark enables network and security teams to organize, analyze, and collaborate on packet captures. [[18]](https://www.qacafe.com/analysis-tools/cloudshark/)
+
+It is essentially a lightweight mock-up of the [Wireshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#wireshark) packet analysis interface ported to be completely web-based. To open a capture file in CloudShark, you can upload it directly, reference it by URL, or email it. [[19]](https://packetlife.net/blog/2010/jun/22/cloudshark-brings-wireshark-web/)
+
 ### dcode.fr
 
 ### duckduckgo.com

@@ -1,3 +1,7 @@
+# Abstract
+
+# Steps
+
 level06.txt
 
 ```shell
@@ -24,6 +28,9 @@ print $r;
 ?>
 ```
 
+# Resources
 https://www.w3schools.com/php/php_regex.asp
 
 https://www.php.net/manual/en/function.file-get-contents.php
+
+# Appendix

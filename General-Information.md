@@ -54,8 +54,12 @@ It is essentially a lightweight mock-up of the [Wireshark](https://github.com/he
 
 ### dcode.fr
 
+[dCode](https://www.dcode.fr/en) automatically decodes a large variety of encryptions. It has a huge library of scripts for decoding or encoding messages with standard cryptography techniques.
+In addition dCode provides theoretical background on different encryption algorithms and also useful tools like its cipher identifier (that recognizes automatically more than 200 ciphers).
+
 ### duckduckgo.com
 
+The [DuckDuckGo](https://duckduckgo.com/) Privacy Essentials desktop extension comes with a tracker blocker, encryption enforcer, and private search engine to gives key privacy protection tools to search and browse privately, curbing the constant monitoring of your Internet activity by companies like Google and Facebook.
 
 ## Other Tools
 

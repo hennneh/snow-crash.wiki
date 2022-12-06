@@ -18,9 +18,11 @@ In the field of computer network administration, pcap is an application programm
 
 ### gdb
 
-GDB stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debugging package that offers extensive facilities for tracing and altering the execution of computer programs. It is possible to step through the code, set breakpoints, examine and change the values of programs' internal variables, and even call functions independently of the program's normal behavior. [[ccc]](https://en.wikipedia.org/wiki/GNU_Debugger), [[aaa]](https://www.sciencedirect.com/topics/computer-science/gnu-debugger)
+GDB stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debugging package that offers extensive facilities for tracing and altering the execution of computer programs. It is possible to step through the code, set breakpoints, examine and change the values of programs' internal variables, and even call functions independently of the program's normal behavior. [[4]](https://en.wikipedia.org/wiki/GNU_Debugger), [[5]](https://www.sciencedirect.com/topics/computer-science/gnu-debugger)
 
 ### John
+
+John the Ripper is an Open Source password security auditing and password recovery tool available for many operating systems. [[6]](https://www.openwall.com/john/)
 
 ### Python/Ruby scripting
 
@@ -36,6 +38,10 @@ GDB stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debug
 
 
 ## Other Tools
+
+### hashcat
+
+### Hydra
 
 ### wireshark
 

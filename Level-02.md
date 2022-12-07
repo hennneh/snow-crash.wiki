@@ -96,8 +96,12 @@ Once we follow the stream of our pcap file the filter `tcp.stream eq 0` is set. 
 [Additional TCP Analysis](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvTCPAnalysis.html)
 
 ## Cloudshark
+
+The approach is almost identical to [Wireshark](https://github.com/hennneh/snow-crash/wiki/Level-02#get-password-with-wireshark), except that we work directly in the browser.
 Upload file -> Analysis tools -> Follow Stream
-Filter conversations and change radio box to Hex dump
+Filter conversations and change radio box to Hex dump leads to:
+
+<img width="60%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/206230643-2be899ed-bc3f-48eb-93c2-eecef5785ed8.png">
 
 Follow TCP: tcp.stream eq 0 in level02.pcap
 
@@ -132,7 +136,7 @@ Follow TCP: tcp.stream eq 0 in level02.pcap
 000000CC 4c                      　                       L
 000000CD 0d                      　                       .
 ```
-7f is the ASCII Code for del. So the password is `ft_waNDReL0L`.
+Also here we can see, that after removing/applying the delete control character the password is `ft_waNDReL0L`.
 
 ```shell
 level02@SnowCrash:~$ su flag02

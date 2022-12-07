@@ -28,10 +28,18 @@ print $r;
 ?>
 ```
 
+as we're running on php version 5.3.10 we can use the preg_replace() exploit
+
 # Resources
 https://www.w3schools.com/php/php_regex.asp
 
 https://www.php.net/manual/en/function.file-get-contents.php
+
+Exploit of preg_replace() call:
+
+https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4
+
+https://www.yeahhub.com/code-execution-preg_replace-php-function-exploitation/
 
 Regex:
 

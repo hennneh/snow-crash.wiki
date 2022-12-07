@@ -93,6 +93,8 @@ https://www.wireshark.org/docs/wsug_html/#ChAdvFollowStreamSection
 
 Once we follow the stream of our pcap file the filter `tcp.stream eq 0` is set. This index is set by Wireshark automatically. [[fff]](https://stackoverflow.com/questions/6076897/follow-tcp-stream-where-does-field-stream-index-come-from)
 
+[Additional TCP Analysis](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvTCPAnalysis.html)
+
 ## Cloudshark
 Upload file -> Analysis tools -> Follow Stream
 Filter conversations and change radio box to Hex dump

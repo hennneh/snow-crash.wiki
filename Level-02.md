@@ -49,7 +49,7 @@ We can see that 95 packages have been sent. For additional checks of the data tr
 
 All transmitted packages concern ports 39247 and 12121 and use the Transmission Control Protocol ([TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)).
 
-To get further information on the stream between the client and server, Wireshark has the possibility to analyze the tcp stream directly (Analyze -> Follow -> TCP Stream). By default, Wireshark displays both client and server data. You can select the entire conversation to switch between both, client to server, or server to client data. [[xxx]](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html).
+To get further information on the stream between the client and server, Wireshark has the possibility to analyze the tcp stream directly (Analyze -> Follow -> TCP Stream). [[ddd]](https://hub.packtpub.com/wireshark-working-packet-streams/) By default, Wireshark displays both client and server data. You can select the entire conversation to switch between both, client to server, or server to client data. [[xxx]](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html).
 
 The entire conversation looks as follows:
 

@@ -16,6 +16,16 @@ https://www.cyberciti.biz/faq/linux-port-scanning/
 
 http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
 
+http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
+
+https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+
+https://de.wikipedia.org/wiki/URL-Encoding
+
+https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
+
+https://stackoverflow.com/questions/2298787/passing-cgi-parameters-to-a-form-via-an-url
+
 
 ***
 

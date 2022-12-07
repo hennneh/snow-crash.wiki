@@ -51,4 +51,29 @@ https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubu
 
 https://superuser.com/questions/306163/what-is-the-you-have-new-mail-message-in-linux-unix
 
+Script Analysis:
+
+https://man7.org/linux/man-pages/man3/ulimit.3.html
+
+https://man7.org/linux/man-pages/man1/bash.1.html
+
+https://explainshell.com/explain/1/su
+
+https://man7.org/linux/man-pages/man1/su.1.html
+
+https://linoxide.com/understand-linux-su-command-function-with-example/
+
+https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html
+
+Cron:
+
+https://serverfault.com/questions/78159/what-could-cause-permission-denied-for-command-crontab-e
+
+File Permissions:
+
+https://unix.stackexchange.com/questions/228925/how-do-you-set-the-t-bit
+
+https://docs.oracle.com/cd/E19120-01/open.solaris/819-3321/secfile-69/index.html
+
+
 # Appendix

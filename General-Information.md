@@ -10,7 +10,7 @@ The syntax for copying a file from the remote machine to the host machines curre
 
 ## Recommended Tools from [Intra Video](https://elearning.intra.42.fr/notions/snow-crash/subnotions/snow-crash/videos/snow-crash) 
 
-![image](https://user-images.githubusercontent.com/64751701/204431152-d93d1c18-b69e-4c6f-a8ad-948da99f7312.png)
+<img width="30%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/204431152-d93d1c18-b69e-4c6f-a8ad-948da99f7312.png">
 
 ### pcap
 

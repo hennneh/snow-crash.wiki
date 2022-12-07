@@ -101,7 +101,7 @@ The approach is almost identical to [Wireshark](https://github.com/hennneh/snow-
 Upload file -> Analysis tools -> Follow Stream
 Filter conversations and change radio box to Hex dump leads to:
 
-<img width="60%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/206230643-2be899ed-bc3f-48eb-93c2-eecef5785ed8.png">
+<img width="80%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/206230643-2be899ed-bc3f-48eb-93c2-eecef5785ed8.png">
 
 Follow TCP: tcp.stream eq 0 in level02.pcap
 

@@ -257,3 +257,7 @@ Stopped: Fri Dec  2 17:23:14 2022
 sudo apt-get install john 
 https://wiki.ubuntuusers.de/John_the_Ripper/
 
+https://www.openwall.com/john/doc/OPTIONS.shtml
+
+https://charlesreid1.com/wiki/John_the_Ripper/Shadow_File
+

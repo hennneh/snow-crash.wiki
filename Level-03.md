@@ -10,6 +10,18 @@ Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
 
 # Steps
 
+When checking the content of _level03_ home folder with `ls -l`, we can see the file `level03` and its permissions.
+
+```shell
+level03@SnowCrash:~$ ls -l
+total 12
+-rwsr-sr-x 1 flag03 level03 8627 Mar  5  2016 level03
+```
+
+To further analyze the executable file we are going to copy it now to our host machine with [scp](https://github.com/hennneh/snow-crash/wiki/General-Information#scp).
+
+~$ scp -P 4242 level03@192.168.178.44:level03 .
+
 ***
 
 # Resources

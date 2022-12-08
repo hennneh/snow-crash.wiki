@@ -69,6 +69,55 @@ https://www.php.net/manual/en/migration70.new-features.php
 
 https://www.php.net/manual/en/regexp.reference.back-references.php
 
+To understand used regex (especially the backreferencing):
+
+https://infoheap.com/php-preg_replace-online/code2/8523-data1/
+![image](https://user-images.githubusercontent.com/64751701/206330165-2e68529b-c189-470a-8576-152fcf244b06.png)
+
+preg_replace (and backreferencing):
+
+https://stackoverflow.com/questions/15047282/php-preg-replace-backreferencing
+
+best link on that topic -> https://infoheap.com/php-preg_replace-back-reference-in-replacement-text/
+
+https://www.php.net/manual/en/function.preg-replace.php
+
+https://www.regular-expressions.info/backref.html
+
+https://www.regular-expressions.info/php.html
+
+https://www.w3schools.com/php/func_regex_preg_replace.asp
+
+
+file permissions (complete):
+
+https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes
+
+execute php commands:
+
+https://sushant747.gitbooks.io/total-oscp-guide/content/webshell.html
+
+variable usage in preg_replace:
+
+http://www.madirish.net/402
+
+not relevant -> https://www.php.net/manual/de/function.shell-exec.php
+
+not relevant -> https://www.w3schools.com/php/func_misc_eval.asp
+
+general preg_replace e modifier vulnerability:
+
+best link on that topic -> https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier
+
+https://stackoverflow.com/questions/44029491/how-to-abuse-the-preg-replace-code-execution-vulnerability-in-bt-pentesting-lab
+
+https://stackoverflow.com/questions/33093133/exploiting-preg-replace-e-modifier-in-php
+
+regex in php with trailing slashes:
+
+https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes
+
+
 
 ***
 

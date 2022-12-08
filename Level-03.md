@@ -18,6 +18,8 @@ total 12
 -rwsr-sr-x 1 flag03 level03 8627 Mar  5  2016 level03
 ```
 
+It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s`.
+
 To further analyze the executable file we are going to copy it now to our host machine with [scp](https://github.com/hennneh/snow-crash/wiki/General-Information#scp).
 
 ~$ scp -P 4242 level03@192.168.178.44:level03 .

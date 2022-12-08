@@ -123,6 +123,23 @@ regex in php with trailing slashes:
 
 https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes
 
+another link dump with pretty useless stuff:
+
+https://stackoverflow.com/questions/6432931/suid-issues-with-php-apache
+
+https://stackoverflow.com/questions/7093860/php-shell-exec-vs-exec
+
+https://www.php.net/manual/en/language.operators.execution.php
+
+https://www.php.net/manual/en/function.shell-exec.php
+
+https://www.w3schools.com/php/php_variables.asp -> those actually helped in the end
+
+https://www.php.net/manual/en/language.types.string.php#language.types.string.parsing.simple -> also helped with the syntax
+
+https://serverfault.com/questions/75620/ubuntu-let-a-user-run-a-script-with-root-permissions -> why the other approach didn't work
+
+
 
 
 ***

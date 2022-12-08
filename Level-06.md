@@ -1,5 +1,9 @@
 # Abstract
 
+```shell
+[x ${`/bin/getflag`}]
+```
+
 ***
 
 # Steps

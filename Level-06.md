@@ -42,6 +42,8 @@ level06@SnowCrash:~$ echo [x \$z] > /tmp/regex.txt
 level06@SnowCrash:~$ ./level06 /tmp/regex.txt "`/bin/getflag`"
 ```
 
+`wiok45aaoguiboiki2tuin6ub`
+
 ***
 
 # Sources

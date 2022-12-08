@@ -3,8 +3,8 @@
 ### [Tools used](https://github.com/hennneh/snow-crash/wiki/Tools-Used)
 [Recommended Tools from Subject](https://github.com/hennneh/snow-crash/wiki/Tools-Used#recommended-tools-from-subject)
 * [scp]()
+
 [Recommended Tools from Intra Video](https://github.com/hennneh/snow-crash/wiki/Tools-Used#recommended-tools-from-intra-video)
-* [scp](https://github.com/hennneh/snow-crash/wiki/Tools-Used#scp)
 * [pcap](https://github.com/hennneh/snow-crash/wiki/Tools-Used#pcap)
 * [gdb](https://github.com/hennneh/snow-crash/wiki/Tools-Used#gdb)
 * [John](https://github.com/hennneh/snow-crash/wiki/Tools-Used#john)
@@ -14,10 +14,12 @@
 * [cloudshark.org](https://github.com/hennneh/snow-crash/wiki/Tools-Used#cloudsharkorg)
 * [dcode.fr](https://github.com/hennneh/snow-crash/wiki/Tools-Used#dcodefr)
 * [duckduckgo.com](https://github.com/hennneh/snow-crash/wiki/Tools-Used#duckduckgocom)
+
 [Other Tools](https://github.com/hennneh/snow-crash/wiki/Tools-Used#other-tools)
 * [hashcat](https://github.com/hennneh/snow-crash/wiki/Tools-Used#hashcat)
 * [Hydra](https://github.com/hennneh/snow-crash/wiki/Tools-Used#hydra)
 * [wireshark](https://github.com/hennneh/snow-crash/wiki/Tools-Used#wireshark)
+
 ## Level
 
 ### [Level 00](https://github.com/hennneh/snow-crash/wiki/Level-00)

@@ -1,4 +1,4 @@
-# Recommended Tools from [Subject](https://cdn.intra.42.fr/pdf/pdf/67418/en.subject.pdf) 
+# Recommended Commands/Tools from [Subject](https://cdn.intra.42.fr/pdf/pdf/67418/en.subject.pdf) 
 
 ## scp
 
@@ -7,7 +7,7 @@
 The syntax for copying a file from the remote machine to the host machines current directory is `scp -P "Port" "Username"@"Remotehost":"Path/Filename" . `. [[2]](http://mikiwiki.org/wiki/scp_(Shell-Befehl))
 
 
-# Recommended Tools from [Intra Video](https://elearning.intra.42.fr/notions/snow-crash/subnotions/snow-crash/videos/snow-crash) 
+# Recommended Commands/Tools from [Intra Video](https://elearning.intra.42.fr/notions/snow-crash/subnotions/snow-crash/videos/snow-crash) 
 
 <img width="30%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/204431152-d93d1c18-b69e-4c6f-a8ad-948da99f7312.png">
 
@@ -62,7 +62,7 @@ In addition dCode provides theoretical background on different encryption algori
 
 The [DuckDuckGo](https://duckduckgo.com/) Privacy Essentials desktop extension comes with a tracker blocker, encryption enforcer, and private search engine to gives key privacy protection tools to search and browse privately, curbing the constant monitoring of your Internet activity by companies like Google and Facebook.
 
-# Other Tools
+# Other Commands/Tools
 
 ## hashcat
 
@@ -75,3 +75,11 @@ Wireshark is a free and open-source packet analyzer for graphical packet-capture
 In this project it is used as an alternative to [Cloudshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#cloudsharkorg) for analyzing [pcap files](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#pcap).
 
 ## IDA
+
+## ltrace/strace
+
+## find
+
+## ls
+
+## ln

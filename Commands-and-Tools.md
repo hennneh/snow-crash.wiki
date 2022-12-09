@@ -7,7 +7,7 @@
 The syntax for copying a file from the remote machine to the host machines current directory is `scp -P "Port" "Username"@"Remotehost":"Path/Filename" . `. [[2]](http://mikiwiki.org/wiki/scp_(Shell-Befehl))
 
 
-# Recommended Commands & Tools from [Intra Video](https://elearning.intra.42.fr/notions/snow-crash/subnotions/snow-crash/videos/snow-crash) 
+# Recommended Commands and Tools from [Intra Video](https://elearning.intra.42.fr/notions/snow-crash/subnotions/snow-crash/videos/snow-crash) 
 
 <img width="30%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/204431152-d93d1c18-b69e-4c6f-a8ad-948da99f7312.png">
 
@@ -87,5 +87,6 @@ In this project it is used as an alternative to [Cloudshark](https://github.com/
 ## filedescriptor redirection
 
 2>/dev/null
-2>&1
+
 https://stackoverflow.com/questions/818255/what-does-21-mean
+2>&1

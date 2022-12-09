@@ -41,9 +41,37 @@ We have chosen the approach of having a look at the binary content via an import
 ![image](https://user-images.githubusercontent.com/64751701/206748130-7c1f09c4-3230-4a4d-9e6b-86c7e26bcdd4.png)
 
 We can see the functions used (red box on the right), which confirm that we are operating here with the owner's id.
-The highlighted text string (red box on the left) shows that we are using the absolute path to call our env variables, but also to echo the string "Exploit me". This matches the output we saw when running the file.
+The highlighted text string (red box on the left) shows that we are using the absolute path to call our `env` variables, but also to `echo` the string "Exploit me". This matches the output we saw when running the file.
 
-The env command is not important here, due to its call with an absolut path. But this is not the case for the echo command. We therefore
+The `env` command is not of utmost importance here (at maximum as a hint to look at the environmental variables), due to its call with an absolute path. But this is not the case for the `echo` command. We therefore can try a Linux privilege escalation using the `$PATH` environmental variable. [[5]](https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/), [[6]](https://medium.com/r3d-buck3t/hijacking-relative-paths-in-suid-programs-fed804694e6e)
+
+For this we would need to redirect our `echo` command to the command `getflag`. `getflag` will then be executed as _flag03_, due to the SUID bit permission on executable _level03_ with the given file owner _flag03_.
+A simple [symbolic link](https://github.com/hennneh/snow-crash/wiki/Commands-Tools#ln) on a file called echo to the absolute path of `getflag`.
+
+```shell
+level03@SnowCrash:~$ ln -s /bin/getflag /tmp/echo
+```
+
+When not providing the absolute path when using a command, the environmental variable `$PATH` goes through every defined path for executables that it stores. It goes from left to right an stops once the executable (that has the same name as the command) is found. Then the command will be executed from this specific path folder.
+In our case the `$PATH` variable looks as follows:
+
+```shell
+level03@SnowCrash:~$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games
+```
+So if we want out version of `echo` to be called, we need to inject the folder `/tmp` into the first place of our `$PATH` variable.
+    
+```shell
+level03@SnowCrash:~$ export PATH="/tmp:$PATH"
+level03@SnowCrash:~$ ./level03
+Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
+```
+Now we just have to run the binary `level03`.
+
+```shell
+level03@SnowCrash:~$ ./level03
+Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
+```
 
 ***
 
@@ -61,7 +89,6 @@ The env command is not important here, due to its call with an absolut path. But
 
 [6] https://medium.com/r3d-buck3t/hijacking-relative-paths-in-suid-programs-fed804694e6e
 
-[7] fixing error with ln command -> https://unix.stackexchange.com/questions/79132/invalid-cross-device-link-while-hardlinking-in-the-same-file-system
 
 ***
 
@@ -76,6 +103,8 @@ also irrelevant -> https://forum.ubuntuusers.de/topic/was-ist-initrd.img/
 also irrelevant -> https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html
 
 also irrelevant, but maybe cool for level 4 and 12 -> https://askubuntu.com/questions/381211/what-is-the-loop-partition-in-ubuntu
+
+fixing error with ln command -> https://unix.stackexchange.com/questions/79132/invalid-cross-device-link-while-hardlinking-in-the-same-file-system
 
 ## Using [ltrace](https://man7.org/linux/man-pages/man1/ltrace.1.html#:~:text=ltrace%20is%20a%20program%20that,calls%20executed%20by%20the%20program.) to analyze the binary (as alternative to ida)
 

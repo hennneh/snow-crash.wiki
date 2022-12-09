@@ -18,11 +18,32 @@ total 12
 -rwsr-sr-x 1 flag03 level03 8627 Mar  5  2016 level03
 ```
 
-It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the executable will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[5]](https://linuxjourney.com/lesson/file-permissions), [[6]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
+It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the binary will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[5]](https://linuxjourney.com/lesson/file-permissions), [[6]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
+
+As the owner is _flag03_ we will try to use this binary to somehow get access to the command **getflag**, which should then hopefully also be executed as user _flag03_.
+
+First we want to see, what happens when we execute the file. The output is as follows:
+```shell
+level03@SnowCrash:~$ ./level03
+Exploit me
+```
 
 To further analyze the executable file we are going to copy it now to our host machine with [scp](https://github.com/hennneh/snow-crash/wiki/General-Information#scp).
 
+```shell
 ~$ scp -P 4242 level03@192.168.178.44:level03 .
+```
+
+There are several options for analyzing a binary file, like deserialize data, analyze the binary data or reverse engineer the application. [[2]](https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file)
+
+We have chosen the approach of having a look at the binary content via an import to [IDA](https://github.com/hennneh/snow-crash/wiki/Tools-Used#ida):
+
+![image](https://user-images.githubusercontent.com/64751701/206748130-7c1f09c4-3230-4a4d-9e6b-86c7e26bcdd4.png)
+
+We can see the functions used (red box on the right), which confirm that we are operating here with the owner's id.
+The highlighted text string (red box on the left) shows that we are using the absolute path to call our env variables, but also to echo the string "Exploit me". This matches the output we saw when running the file.
+
+The env command is not important here, due to its call with an absolut path. But this is not the case for the echo command. We therefore
 
 ***
 
@@ -31,10 +52,6 @@ To further analyze the executable file we are going to copy it now to our host m
 [1] https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean
 
 [2] https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file
-
-[3] https://www.geeksforgeeks.org/top-10-hex-editors-for-linux/
-
-[4] https://hexed.it/
 
 [5] https://linuxjourney.com/lesson/file-permissions
 
@@ -61,3 +78,12 @@ also irrelevant -> https://forum.ubuntuusers.de/topic/was-ist-initrd.img/
 also irrelevant -> https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html
 
 also irrelevant, but maybe cool for level 4 and 12 -> https://askubuntu.com/questions/381211/what-is-the-loop-partition-in-ubuntu
+
+Use Hexeditor to analyze the binary (as alternative to ida)
+
+https://www.geeksforgeeks.org/top-10-hex-editors-for-linux/
+
+[Online hex editor](https://hexed.it/) that gives the following result:
+
+![image](https://user-images.githubusercontent.com/64751701/206752662-cdb0dc2b-4e0c-454f-bce5-42bd2b152206.png)
+

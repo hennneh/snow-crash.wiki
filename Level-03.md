@@ -63,8 +63,8 @@ So if we want out version of `echo` to be called, we need to inject the folder `
     
 ```shell
 level03@SnowCrash:~$ export PATH="/tmp:$PATH"
-level03@SnowCrash:~$ ./level03
-Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
+level03@SnowCrash:~$ echo $PATH
+/tmp:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games
 ```
 Now we just have to run the binary `level03`.
 

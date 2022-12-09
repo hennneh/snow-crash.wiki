@@ -1,3 +1,5 @@
+# Abstract
+
 https://www.cyberciti.biz/faq/linux-port-scanning/
 
 ```shell
@@ -10,26 +12,10 @@ http://192.168.178.56:4747/level04.pl?x="\`/bin/getflag\`"
 
 https://www.cyberciti.biz/faq/linux-port-scanning/
 
-***
-
-# Sources
-
-http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
-
-http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
-
-https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
-
-https://de.wikipedia.org/wiki/URL-Encoding
-
-https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
-
-https://stackoverflow.com/questions/2298787/passing-cgi-parameters-to-a-form-via-an-url
-
 
 ***
 
-# Appendix
+# Steps
 
 nmap does not exist on this machine, but we can run it from the outside and scan all the ports
 
@@ -129,7 +115,24 @@ Nmap done: 1 IP address (1 host up) scanned in 14.40 seconds
 With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_. 
 ```shell
 su level05
+```
+
+***
+# Sources
+
+http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
+
+http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
+
+https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+
+https://de.wikipedia.org/wiki/URL-Encoding
+
+https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
+
+https://stackoverflow.com/questions/2298787/passing-cgi-parameters-to-a-form-via-an-url
 
 
+***
 
-
+# Appendix

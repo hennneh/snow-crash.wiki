@@ -73,3 +73,5 @@ The [DuckDuckGo](https://duckduckgo.com/) Privacy Essentials desktop extension c
 Wireshark is a free and open-source packet analyzer for graphical packet-capture and protocol-analysis. It comes with a graphical front-end and integrated sorting and filtering options. [[4]](https://en.wikipedia.org/wiki/Wireshark)
 
 In this project it is used as an alternative to [Cloudshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#cloudsharkorg) for analyzing [pcap files](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#pcap).
+
+## IDA

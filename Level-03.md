@@ -18,7 +18,7 @@ total 12
 -rwsr-sr-x 1 flag03 level03 8627 Mar  5  2016 level03
 ```
 
-It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the binary will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[5]](https://linuxjourney.com/lesson/file-permissions), [[6]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
+It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the binary will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[3]](https://linuxjourney.com/lesson/file-permissions), [[4]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
 
 As the owner is _flag03_ we will try to use this binary to somehow get access to the command **getflag**, which should then hopefully also be executed as user _flag03_.
 
@@ -53,17 +53,15 @@ The env command is not important here, due to its call with an absolut path. But
 
 [2] https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file
 
-[5] https://linuxjourney.com/lesson/file-permissions
+[3] https://linuxjourney.com/lesson/file-permissions
 
-[6] https://linuxhint.com/special-permissions-suid-guid-sticky-bit/
+[4] https://linuxhint.com/special-permissions-suid-guid-sticky-bit/
 
-[7] https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/
+[5] https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/
 
-[8] https://man7.org/linux/man-pages/man1/ltrace.1.html#:~:text=ltrace%20is%20a%20program%20that,calls%20executed%20by%20the%20program. -> also strace
+[6] https://medium.com/r3d-buck3t/hijacking-relative-paths-in-suid-programs-fed804694e6e
 
-[9] https://medium.com/r3d-buck3t/hijacking-relative-paths-in-suid-programs-fed804694e6e
-
-[10] fixing error with ln command -> https://unix.stackexchange.com/questions/79132/invalid-cross-device-link-while-hardlinking-in-the-same-file-system
+[7] fixing error with ln command -> https://unix.stackexchange.com/questions/79132/invalid-cross-device-link-while-hardlinking-in-the-same-file-system
 
 ***
 
@@ -79,11 +77,33 @@ also irrelevant -> https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html
 
 also irrelevant, but maybe cool for level 4 and 12 -> https://askubuntu.com/questions/381211/what-is-the-loop-partition-in-ubuntu
 
-Use Hexeditor to analyze the binary (as alternative to ida)
+## Using [ltrace](https://man7.org/linux/man-pages/man1/ltrace.1.html#:~:text=ltrace%20is%20a%20program%20that,calls%20executed%20by%20the%20program.) to analyze the binary (as alternative to ida)
+
+```shell
+level03@SnowCrash:~$ ltrace ./level03 
+__libc_start_main(0x80484a4, 1, 0xbffff7e4, 0x8048510, 0x8048580 <unfinished ...>
+getegid()                                                   = 2003
+geteuid()                                                   = 2003
+setresgid(2003, 2003, 2003, 0xb7e5ee55, 0xb7fed280)         = 0
+setresuid(2003, 2003, 2003, 0xb7e5ee55, 0xb7fed280)         = 0
+system("/usr/bin/env echo Exploit me"Exploit me
+ <unfinished ...>
+--- SIGCHLD (Child exited) ---
+<... system resumed> )                                      = 0
++++ exited (status 0) +++
+```
+
+see highlighted light blue text string
+
+-> also see strace
+
+## Using Hexeditor to analyze the binary (as alternative to ida)
 
 https://www.geeksforgeeks.org/top-10-hex-editors-for-linux/
 
 [Online hex editor](https://hexed.it/) that gives the following result:
 
 ![image](https://user-images.githubusercontent.com/64751701/206752662-cdb0dc2b-4e0c-454f-bce5-42bd2b152206.png)
+
+see red box
 

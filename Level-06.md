@@ -139,7 +139,9 @@ https://www.php.net/manual/en/language.types.string.php#language.types.string.pa
 
 https://serverfault.com/questions/75620/ubuntu-let-a-user-run-a-script-with-root-permissions -> why the other approach didn't work
 
+https://stackoverflow.com/questions/6432931/suid-issues-with-php-apache
 
+https://serverfault.com/questions/282835/apache-mod-php-ignores-suid
 
 
 ***

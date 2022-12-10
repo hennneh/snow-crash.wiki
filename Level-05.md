@@ -21,22 +21,22 @@ level05@SnowCrash:~$ find / -user flag05 -print 2>/dev/null
 ```
 There is no file to explore in the home folder, but the `find` commands shows that there is a file `/usr/sbin/openarenaserver` that is owned by user _flag05_.
 
-`/rofs` is a read-only filesystem that allows you to create a read-only mountpoint of a read-write directory on your system.[[8]](https://launchpad.net/ubuntu/trusty/+package/rofs), [[9]](https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html)
+`/rofs` is a read-only filesystem that allows you to create a read-only mountpoint of a read-write directory on your system. [[8]](https://launchpad.net/ubuntu/trusty/+package/rofs), [[9]](https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html)
 
 ## Further indications
 
-In addition, upon login we are greeted by message: `You have new mail.`. The content of such mails can be displayed in terminal by calling the command `less $MAIL`. [[ccc]](https://superuser.com/questions/306163/what-is-the-you-have-new-mail-message-in-linux-unix).
+In addition, upon login we are greeted by message: `You have new mail.`. The content of such mails can be displayed in terminal by calling the command `less $MAIL`. [[2]](https://superuser.com/questions/306163/what-is-the-you-have-new-mail-message-in-linux-unix).
 ```shell
 */2 * * * * su -c "sh /usr/sbin/openarenaserver" - flag05
 ```
 
 We can also check the folder `/var/mail` which shows the file `level05` that contains the above content. 
 
-The *mail* contains a cron job. [[vvv]](https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04)
+The *mail* contains a cron job. [[1]](https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04)
 
 When checking the cron jobs of user _level05_ with `crontab -e` we can see, that there are no active jobs. So the above cron job belongs probably to another user (i.e. _root_). Let's have a look on what the job is doing.
 
-There is a job, that runs every second minute [[xxx]](https://crontab.guru/every-2-minutes) and runs the script we previously discovered (`-c` "sh /usr/sbin/openarenaserver") as user _flag05_ (`su [...] flag05`)[[sss]](https://man7.org/linux/man-pages/man1/su.1.html), [[eee]](https://explainshell.com/explain/1/su) with the respective environment of that user (`-`) [[xxx]](https://man7.org/linux/man-pages/man1/su.1.html), [[yyy]](https://linoxide.com/understand-linux-su-command-function-with-example/), [[ggg]](https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html).
+There is a job, that runs every second minute [[10]](https://crontab.guru/every-2-minutes) and runs the script we previously discovered (`-c` "sh /usr/sbin/openarenaserver") as user _flag05_ (`su [...] flag05`)[[5]](https://man7.org/linux/man-pages/man1/su.1.html), [[4]](https://explainshell.com/explain/1/su) with the respective environment of that user (`-`) [[5]](https://man7.org/linux/man-pages/man1/su.1.html), [[6]](https://linoxide.com/understand-linux-su-command-function-with-example/), [[7]](https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html).
 
 Therefore let us take a closer look at the script file.
 
@@ -64,7 +64,7 @@ The latter provides control over the resources available to the shell and the pr
 
 The first-mentioned is an sh-compatible command language interpreter that in our case executes commands read from a file.
 Here the first argument after the options is assumed to be the name of a file containing shell commands. Bash reads and executes commands from this file, then exits.
-The option `-x`starts the execution in xtrace mode, that will print the trace of commands for each line after they are expanded but before they are executed. It is for debugging purposes and won't be seen by us. [[ggg]](https://man7.org/linux/man-pages/man1/bash.1.html).
+The option `-x`starts the execution in xtrace mode, that will print the trace of commands for each line after they are expanded but before they are executed. It is for debugging purposes and won't be seen by us. [[11]](https://man7.org/linux/man-pages/man1/bash.1.html)
 
 After execution file is then deleted from the folder.
 
@@ -108,6 +108,10 @@ After the cron job executed, we can have a look at the content of the created fi
 [8] https://launchpad.net/ubuntu/trusty/+package/rofs
 
 [9] https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html
+
+[10] https://crontab.guru/every-2-minutes
+
+[11] https://man7.org/linux/man-pages/man1/bash.1.html
 
 ***
 

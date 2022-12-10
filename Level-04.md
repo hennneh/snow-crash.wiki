@@ -21,7 +21,7 @@ level04@SnowCrash:~$ find / -user flag04 -print 2>/dev/null
 /rofs/var/www/level04/level04.pl
 ```
 
-When running `ls` we can find a file called `level04.pl`. .pl is the file extension for [Perl scripts](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#phpperllua-scripting).
+When running `ls` we can find a file called `level04.pl` with SUID bit and owner _flag04_. `.pl` is the file extension for [Perl scripts](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#phpperllua-scripting).
 Opening the file shows the following code:
 
 ```shell
@@ -43,7 +43,7 @@ Content-type: text/html
 
 ```
 
-If we summarize the information gained so far (Perl script, _flag04_ ownership of var/www folders, script with html and port mention), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit.
+If we summarize the information gained so far (Perl script, _flag04_ ownership of var/www folders, script with html and port mention and suid bit with owner _flag04_), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit.
 
 ## Port scanning with netcat
 
@@ -59,7 +59,7 @@ Connection to 192.168.178.44 4646 port [tcp/*] succeeded!
 Connection to 192.168.178.44 4747 port [tcp/*] succeeded!
 ```
 
-Ports 80, 4242, 4646 and  4747(which is mentioned in the perl script) are open.
+Ports 80, 4242, 4646 and 4747 (which is mentioned in the perl script) are open.
 
 If we now try to access `http://192.168.178.44`, we indeed connect to a page via the http port 80.
 
@@ -69,19 +69,30 @@ If we now try this with port 4747 (`http://192.168.178.44`), a connection exists
 
 ## Script analysis
 
-Useful links to understand the code:
-
-https://perldoc.perl.org/perlsub
-
-sub keyword in perl explained
-
-https://perldoc.perl.org/functions/sub
 
 
 passing paramters with perl CGI
 
 https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
 
+what does CGI do -> http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
+
+passing parameters with CGI (CGI{param}) -> https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+
+passing parameters with CGI -> https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
+
+
+Useful links to understand the code:
+
+sub keyword in perl explained
+
+https://perldoc.perl.org/perlsub
+
+https://perldoc.perl.org/functions/sub
+
+OS command injection (vulnerability description)
+
+http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
 
 backticks explained and how they run external programs from perl
 
@@ -102,17 +113,9 @@ su level05
 # Sources
 
 
-Further links for ShellShock
 
-https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/cgi
 
-OS command injection (vulnerability description) -> http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
 
-what does CGI do -> http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
-
-passing parameters with CGI (CGI{param}) -> https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
-
-passing parameters with CGI -> https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
 
 
 ***

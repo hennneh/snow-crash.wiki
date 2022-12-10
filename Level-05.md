@@ -21,7 +21,7 @@ level05@SnowCrash:~$ find / -user flag05 -print 2>/dev/null
 ```
 There is no file to explore in the home folder, but the `find` commands shows that there is a file `/usr/sbin/openarenaserver` that is owned by user _flag05_.
 
-`/rofs` is a read-only filesystem that allows you to create a read-only mountpoint of a read-write directory on your system.[[xxx]](https://launchpad.net/ubuntu/trusty/+package/rofs), [[ccc]](https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html)
+`/rofs` is a read-only filesystem that allows you to create a read-only mountpoint of a read-write directory on your system.[[8]](https://launchpad.net/ubuntu/trusty/+package/rofs), [[9]](https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html)
 
 ## Further indications
 
@@ -85,41 +85,30 @@ With all the information we can now create a bash script in `/opt/openarenaserve
 echo "getflag > /tmp/flag.txt" > /opt/openarenaserver/execute.sh
 ```
 
-After the cron job executed, we can have a look at the content of the created file:
+After the cron job executed, we can have a look at the content of the created file with `cat /tmp/flag.txt` and get the passowrd `viuaaale9huek52boumoomioc` for _level06_.
 
-`cat /tmp/flag.txt`
+***
 
-`viuaaale9huek52boumoomioc`
+# Sources
 
+[1] https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04
 
+[2] https://superuser.com/questions/306163/what-is-the-you-have-new-mail-message-in-linux-unix
 
-# Resources
+[3] https://man7.org/linux/man-pages/man1/bash.1.html
 
-[] https://www.cherryservers.com/blog/how-to-use-cron-to-automate-linux-jobs-on-ubuntu-20-04
+[4] https://explainshell.com/explain/1/su
 
-[] https://superuser.com/questions/306163/what-is-the-you-have-new-mail-message-in-linux-unix
+[5] https://man7.org/linux/man-pages/man1/su.1.html
 
-Script Analysis:
+[6] https://linoxide.com/understand-linux-su-command-function-with-example/
 
-[] https://man7.org/linux/man-pages/man1/bash.1.html
+[7] https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html
 
-[] https://explainshell.com/explain/1/su
+[8] https://launchpad.net/ubuntu/trusty/+package/rofs
 
-[] https://man7.org/linux/man-pages/man1/su.1.html
+[9] https://manpages.ubuntu.com/manpages/trusty/man1/rofs.1.html
 
-[] https://linoxide.com/understand-linux-su-command-function-with-example/
-
-[] https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html
-
-Cron:
-
-https://serverfault.com/questions/78159/what-could-cause-permission-denied-for-command-crontab-e
-
-File Permissions:
-
-https://unix.stackexchange.com/questions/228925/how-do-you-set-the-t-bit
-
-https://docs.oracle.com/cd/E19120-01/open.solaris/819-3321/secfile-69/index.html
-
+***
 
 # Appendix

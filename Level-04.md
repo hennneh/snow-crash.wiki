@@ -73,7 +73,7 @@ The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Co
 
 Let us now analyze if and how a parameter is used in the script. `x(param("x"));` uses the CGI param() function previously loaded, so that our argument needs to be called `x` in the URL to be assigned correctly.
 
-With that the subroutine `x` is called. [[xxx]](https://perldoc.perl.org/perlsub), [[[ccc]](https://perldoc.perl.org/functions/sub)
+With that the subroutine `x` is called. [[xxx]](https://perldoc.perl.org/perlsub), [[ccc]](https://perldoc.perl.org/functions/sub)
 
 It just assigns the first argument to the variable `y` and prints it out via a call of `echo`. Errors are [redirected](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) to the standard output.
 
@@ -95,11 +95,19 @@ su level05
 ***
 # Sources
 
+[1] https://www.cyberciti.biz/faq/linux-port-scanning/
 
+[2] https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan
 
+[3] https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
 
+[4] https://en.wikipedia.org/wiki/URL
 
+[5] https://perldoc.perl.org/perlsub
 
+[6] http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
+
+[7] https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
 
 ***
 

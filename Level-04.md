@@ -75,21 +75,17 @@ Let us now analyze if and how a parameter is used in the script. `x(param("x"));
 
 With that the subroutine `x` is called. [[xxx]](https://perldoc.perl.org/perlsub), [[[ccc]](https://perldoc.perl.org/functions/sub)
 
-It just assigns the first argument to the variable `y` and prints it out via a call of echo. Errors are [redirected](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) to the standard output.
+It just assigns the first argument to the variable `y` and prints it out via a call of `echo`. Errors are [redirected](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) to the standard output.
 
-OS command injection (vulnerability description)
+## OS command injection
 
-http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
+Any server-side executable code that uses client input to interact with the underlying OS might be used to inject commands to OS. [[xxx]](http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf)
 
-backticks explained and how they run external programs from perl
+When using shell back-ticks ``` ` ` ``` allow us to execute external commands and capture their output. This can also be used by perl. [[ccc]](https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.)
 
-https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
-
-
+So we now only need to inject our desired command `getflag` via the argument `x` in the URL to execute this command as _flag04_. The URL then looks like ```http://192.168.178.44:4747/level04.pl?x="`getflag`"```
 
 ![image](https://user-images.githubusercontent.com/64751701/206800574-e47b6082-c7d4-4d9c-8a2b-28879c9a6367.png)
-
-
 
 With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_. 
 ```shell

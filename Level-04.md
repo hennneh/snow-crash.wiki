@@ -69,26 +69,13 @@ If we now try this with port 4747 (`http://192.168.178.44`), a connection exists
 
 ## Script analysis
 
+The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Common Gateway Interface). Arguments can be passed with `?ARGUMENT=XXX` in the URL as query parameters. [[xxx]](https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm), [[yxx]](https://en.wikipedia.org/wiki/URL)
 
+Let us now analyze if and how a parameter is used in the script. `x(param("x"));` uses the CGI param() function previously loaded, so that our argument needs to be called `x` in the URL to be assigned correctly.
 
-passing paramters with perl CGI
+With that the subroutine `x` is called. [[xxx]](https://perldoc.perl.org/perlsub), [[[ccc]](https://perldoc.perl.org/functions/sub)
 
-https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
-
-what does CGI do -> http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
-
-passing parameters with CGI (CGI{param}) -> https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
-
-passing parameters with CGI -> https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
-
-
-Useful links to understand the code:
-
-sub keyword in perl explained
-
-https://perldoc.perl.org/perlsub
-
-https://perldoc.perl.org/functions/sub
+It just assigns the first argument to the variable `y` and prints it out via a call of echo. Errors are [redirected](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) to the standard output.
 
 OS command injection (vulnerability description)
 

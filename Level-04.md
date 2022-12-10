@@ -5,6 +5,8 @@
 
 # Steps
 
+## Initial indications
+
 ```shell
 level04@SnowCrash:~$ ls -l
 total 4
@@ -18,8 +20,6 @@ level04@SnowCrash:~$ find / -user flag04 -print 2>/dev/null
 /rofs/var/www/level04
 /rofs/var/www/level04/level04.pl
 ```
-
-## Script analysis
 
 When running `ls` we can find a file called `level04.pl`. .pl is the file extension for [Perl scripts](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#phpperllua-scripting).
 Opening the file shows the following code:
@@ -45,6 +45,8 @@ Content-type: text/html
 
 If we summarize the information gained so far (Perl script, _flag04_ ownership of var/www folders, script with html and port mention), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit.
 
+## Port scanning with netcat
+
 We can use a simple port scanning to see if we have a chance with this approach. [[xxx]](https://www.cyberciti.biz/faq/linux-port-scanning/)
 
 As netcat prints the port scanning output to the `stderr` file descriptor, we need to [redirect](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) it to the `stdout` one so that `grep` can filter the desired information. [[xxx]](https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan)
@@ -66,6 +68,7 @@ If we now try to access `http://192.168.178.44`, we indeed connect to a page via
 If we now try this with port 4747 (`http://192.168.178.44`), a connection exists, but we just can see a blank page. It stay the result when calling the perl script.
 
 
+## Script analysis
 
 Useful links to understand the code:
 
@@ -126,7 +129,7 @@ https://stackoverflow.com/questions/2298787/passing-cgi-parameters-to-a-form-via
 
 # Appendix
 
-## Portscanning with nmap
+## Port scanning with nmap
 
 https://www.cyberciti.biz/networking/nmap-command-examples-tutorials/
 

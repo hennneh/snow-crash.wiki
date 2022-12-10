@@ -19,17 +19,6 @@ level04@SnowCrash:~$ find / -user flag04 -print 2>/dev/null
 /rofs/var/www/level04/level04.pl
 ```
 
-
-
-
-
-
-
-http://192.168.178.56:4747/level04.pl?x="\`/bin/getflag\`"
-
-
-
-
 ## Script analysis
 
 When running `ls` we can find a file called `level04.pl`. .pl is the file extension for [Perl scripts](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#phpperllua-scripting).
@@ -54,9 +43,9 @@ Content-type: text/html
 
 ```
 
-If we summarize the information gained so far (Perl script, _flag04_ ownership of var/www folders, script with html and port mention), it seems reasonable to assume that we are dealing with a web-based vulnerability here.
+If we summarize the information gained so far (Perl script, _flag04_ ownership of var/www folders, script with html and port mention), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit.
 
-https://www.cyberciti.biz/faq/linux-port-scanning/
+We can use a simple port scanning to see if we have a chance with this approach. [[xxx]](https://www.cyberciti.biz/faq/linux-port-scanning/)
 
 As netcat prints the port scanning output to the `stderr` file descriptor, we need to [redirect](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) it to the `stdout` one so that `grep` can filter the desired information. [[xxx]](https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan)
 
@@ -70,31 +59,41 @@ Connection to 192.168.178.44 4747 port [tcp/*] succeeded!
 
 Port 4747, which is mentioned in the script, is indeed open.
 
+If we now try to access `http://192.168.178.44`, we indeed connect to a page via the http port 80.
+
+![image](https://user-images.githubusercontent.com/64751701/206842641-dec14fdb-1a9e-4e7b-9056-b69713f33c16.png)
+
+If we now try this with port 4747 (`http://192.168.178.44`), a connection exists, but we just can see a blank page. It stay the result when calling the perl script.
+
+
+
 Useful links to understand the code:
+
 https://perldoc.perl.org/perlsub
-
-https://stackoverflow.com/questions/818255/what-does-21-mean
-
-![image](https://user-images.githubusercontent.com/64751701/206800574-e47b6082-c7d4-4d9c-8a2b-28879c9a6367.png)
-
-
-Further links for ShellShock
-
-https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/cgi
-
-backticks explained and how they run external programs from perl
-
-https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
 
 sub keyword in perl explained
 
 https://perldoc.perl.org/functions/sub
 
+
 passing paramters with perl CGI
 
 https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
 
-redirecting file descriptor outputs
+
+backticks explained and how they run external programs from perl
+
+https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
+
+
+
+![image](https://user-images.githubusercontent.com/64751701/206800574-e47b6082-c7d4-4d9c-8a2b-28879c9a6367.png)
+
+
+
+
+
+
 
 
 With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_. 
@@ -104,6 +103,11 @@ su level05
 
 ***
 # Sources
+
+
+Further links for ShellShock
+
+https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/cgi
 
 http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
 

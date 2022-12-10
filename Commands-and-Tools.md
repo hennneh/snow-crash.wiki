@@ -90,3 +90,7 @@ In this project it is used as an alternative to [Cloudshark](https://github.com/
 
 https://stackoverflow.com/questions/818255/what-does-21-mean
 2>&1
+
+## AWK Scripting
+
+https://snipcademy.com/shell-scripting-awk

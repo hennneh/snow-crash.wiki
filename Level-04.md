@@ -59,14 +59,13 @@ Connection to 192.168.178.44 4646 port [tcp/*] succeeded!
 Connection to 192.168.178.44 4747 port [tcp/*] succeeded!
 ```
 
-Port 4747, which is mentioned in the script, is indeed open.
+Ports 80, 4242, 4646 and  4747(which is mentioned in the perl script) are open.
 
 If we now try to access `http://192.168.178.44`, we indeed connect to a page via the http port 80.
 
 ![image](https://user-images.githubusercontent.com/64751701/206842641-dec14fdb-1a9e-4e7b-9056-b69713f33c16.png)
 
-If we now try this with port 4747 (`http://192.168.178.44`), a connection exists, but we just can see a blank page. It stay the result when calling the perl script.
-
+If we now try this with port 4747 (`http://192.168.178.44`), a connection exists, but we just can see a blank page. The result is the same when we call the perl script. So a further script analysis is necessary, to see how it can be used.
 
 ## Script analysis
 
@@ -94,11 +93,6 @@ https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs
 
 
 
-
-
-
-
-
 With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_. 
 ```shell
 su level05
@@ -112,17 +106,13 @@ Further links for ShellShock
 
 https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/cgi
 
-http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
+OS command injection (vulnerability description) -> http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
 
-http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
+what does CGI do -> http://www-hera-b.desy.de/subgroup/computing/IT/www/selfhtml/cgiperl/intro/cgihtml.htm
 
-https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+passing parameters with CGI (CGI{param}) -> https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
 
-https://de.wikipedia.org/wiki/URL-Encoding
-
-https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
-
-https://stackoverflow.com/questions/2298787/passing-cgi-parameters-to-a-form-via-an-url
+passing parameters with CGI -> https://www.mnm-team.org/pub/Diplomarbeiten/haub95/HTML-Version/node48.html
 
 
 ***
@@ -181,3 +171,6 @@ PORT     STATE SERVICE
 Nmap done: 1 IP address (1 host up) scanned in 23.86 seconds
 ```
 
+## Others
+
+CGI not working with POST -> https://stackoverflow.com/questions/2298787/passing-cgi-parameters-to-a-form-via-an-url

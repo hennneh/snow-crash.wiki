@@ -11,6 +11,8 @@ Check flag.Here is your token : 25749xKZ8L7DkSCwJkT9dyv6f
 ```
 # Steps
 
+## Initial indications
+
 Upon login we find two files in the home directory of the user _level08_
 
 ```shell
@@ -29,6 +31,8 @@ printf("You may not access '%s'\n", "token"You may not access 'token'
 exit(1 <unfinished ...>
 +++ exited (status 1) +++
 ```
+## Redirect through link
+
 Creating a simple symbolic link to our token file should do the trick!
 ```shell
 ln -s /home/user/level08/token /tmp/link

@@ -2,7 +2,7 @@
 
 ***
 
-#Steps
+# Steps
 
 ## Initital indications
 
@@ -27,7 +27,7 @@ level09@SnowCrash:~$ ./level09
 You need to provied only one arg.
 ```
 
-So the next step would be to try it with the 'token' content:
+So the next step would be to try it with the `token` content:
 
 ```shell
 level09@SnowCrash:~$ ./level09 `cat -v token`
@@ -37,6 +37,7 @@ f5mpq;vEV7iNkM]>pUbCu[fGy^a`lMegfuVwyZx
 Unfortunately this isn't the required password and doesn't give any additional information, except the vague hint that it might be an encryption.
 Maybe a further analysis of the binary with [ltrace](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#ltracestrace) will give us additional hints:
 
+```shell
 level09@SnowCrash:~$ ltrace ./level09 token
 __libc_start_main(0x80487ce, 2, 0xbffff7d4, 0x8048aa0, 0x8048b10 <unfinished ...>
 ptrace(0, 0, 1, 0, 0xb7e2fe38)                              = -1
@@ -64,11 +65,7 @@ Together with the `ltrace` output string `"You should not reverse this"` our nex
 
 ## Decryption script
 
-```shell
-level09@SnowCrash:~$ vim /tmp/reverse.sh
-```
-
-Input the following script:
+Crate a file `/tmp/reverse.sh` with the following script in :
 
 ```shell
 #!/bin/bash
@@ -82,11 +79,7 @@ echo >> /tmp/result.txt
 cat /tmp/result.txt
 ```
 
-```shell
-level09@SnowCrash:~$ vim /tmp/parks.awk
-```
-
-Now enter:
+Also the [AWK](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#awk-scripting) needs to be created in `/tmp/parks.awk`:
 
 ```shell
 function initascii2dec()

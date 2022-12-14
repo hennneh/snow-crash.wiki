@@ -1,5 +1,7 @@
 # Abstract
 
+***
+
 # Steps
 
 ## Initial indications
@@ -40,7 +42,7 @@ printf("You don't have access to %s\n", "token"You don't have access to token
 +++ exited (status 31) +++
 ```
 
-We can see that access is checking for the mode 4, which includes `R_OK`(read), `W_OK` (write), and `X_OK` (exucute). [[xxx]](https://man7.org/linux/man-pages/man2/access.2.html) We only have the permissions for read and write, which is equal to mode `3`.
+We can see that access is checking for the **mode 4**, which includes `R_OK`(read), `W_OK` (write), and `X_OK` (exucute). [[xxx]](https://man7.org/linux/man-pages/man2/access.2.html) We only have the permissions for read and write, which is equal to **mode 3**.
 
 
 
@@ -65,6 +67,14 @@ done
 
 token: feulo4b72j7edeahuete3no7c
 
+***
+
+# Sources
+
 https://security.stackexchange.com/questions/42659/how-is-using-acces-opening-a-security-hole
 
 https://unix.stackexchange.com/questions/151999/how-to-change-where-a-symlink-points
+
+***
+
+# Appendix

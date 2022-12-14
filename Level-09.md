@@ -65,7 +65,7 @@ Together with the `ltrace` output string `"You should not reverse this"` our nex
 
 ## Decryption script
 
-Crate a file `/tmp/reverse.sh` with the following script in :
+Crate a file `/tmp/reverse.sh` with the following script:
 
 ```shell
 #!/bin/bash
@@ -79,7 +79,9 @@ echo >> /tmp/result.txt
 cat /tmp/result.txt
 ```
 
-Also the [AWK](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#awk-scripting) needs to be created in `/tmp/parks.awk`:
+The script reads the the string in 'token' character by character. [[1]](https://www.unix.com/shell-programming-and-scripting/45469-can-i-read-file-character-character.html) With every new character a variable is incremented. [[2]](https://stackoverflow.com/questions/20681210/incrementing-a-variable-inside-a-bash-loop)
+
+Also the [AWK script](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#awk-scripting) needs to be created in `/tmp/parks.awk`:
 
 ```shell
 function initascii2dec()
@@ -98,6 +100,8 @@ BEGIN {
 }
 ```
 
+The AWK script simply left shifts the character we are actually looking at by the incremented variable and appends our result file with this new character. [[3]](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
+
 Then run the script:
 ```shel
 level09@SnowCrash:~$ bash /tmp/reverse.sh
@@ -115,5 +119,11 @@ Check flag.Here is your token : s5cAJpM8ev6XHw998pRWG728z
 # Steps
 
 # Sources
+
+[[1]](https://www.unix.com/shell-programming-and-scripting/45469-can-i-read-file-character-character.html)
+
+[[2]](https://stackoverflow.com/questions/20681210/incrementing-a-variable-inside-a-bash-loop)
+
+[[3]](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
 
 # Appendix

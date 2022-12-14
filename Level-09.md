@@ -120,10 +120,10 @@ Check flag.Here is your token : s5cAJpM8ev6XHw998pRWG728z
 
 # Sources
 
-[[1]](https://www.unix.com/shell-programming-and-scripting/45469-can-i-read-file-character-character.html)
+[1](https://www.unix.com/shell-programming-and-scripting/45469-can-i-read-file-character-character.html)
 
-[[2]](https://stackoverflow.com/questions/20681210/incrementing-a-variable-inside-a-bash-loop)
+[2](https://stackoverflow.com/questions/20681210/incrementing-a-variable-inside-a-bash-loop)
 
-[[3]](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
+[3](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
 
 # Appendix

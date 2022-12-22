@@ -92,7 +92,6 @@ Let us now analyze if and how the parameter are used in the script. `n(t(param("
 
 With that the subroutine `t` is called whose return is the argument for subroutine `n`. [[xxx]](https://perldoc.perl.org/perlsub), [[ccc]](https://perldoc.perl.org/functions/sub)
 
-The return values of the subroutines are not relevant for us. The injection of a command can take place at the following line `
-@output =` `egrep "^$xx" /tmp/xd 2>&1`.
+The return values of the subroutines are not relevant for us. The injection of a command can take place at the following line containing the following script part `egrep "^$xx" /tmp/xd 2>&1`.
 
 The only thing we now have to do, is to reverse the transformation of `$xx` to where we pass it as the first parameter `x`.

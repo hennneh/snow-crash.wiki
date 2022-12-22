@@ -69,7 +69,7 @@ Content-type: text/html
 
 The two dots `..`indicate that the script was already fully executed. 
 
-If we summarize the information gained so far (Perl script, flag12 ownership of var/www folders, script with html and port mention and suid bit with owner flag12), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit. Also *port 4646* is mentioned in the script. We should check, if it is open.
+If we summarize the information gained so far (Perl script, flag12 ownership of var/www folders, script with html and port mention and suid bit with owner flag12), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit. Also **port 4646** is mentioned in the script. We should check, if it is open.
 
 ## Further indications
 
@@ -81,8 +81,8 @@ Connection to 192.168.178.45 4242 port [tcp/*] succeeded!
 Connection to 192.168.178.45 4646 port [tcp/*] succeeded!
 Connection to 192.168.178.45 4747 port [tcp/*] succeeded!
 ```
-As expected *port 4646* is open.
-This means that we should be able to reach our script via port 4646. Let's have a look on what can be done with the script and find the vulnerability.
+As expected **port 4646***is open.
+This means that we should be able to reach our script via **port 4646**. Let's have a look on what can be done with the script and find the vulnerability.
 
 ## Script analysis
 
@@ -91,3 +91,8 @@ The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Co
 Let us now analyze if and how the parameter are used in the script. `n(t(param("x"), param("y")));` uses the CGI param() function previously loaded, so that our arguments need to be called `x` and `y` in the URL to be assigned correctly.
 
 With that the subroutine `t` is called whose return is the argument for subroutine `n`. [[xxx]](https://perldoc.perl.org/perlsub), [[ccc]](https://perldoc.perl.org/functions/sub)
+
+The return values of the subroutines are not relevant for us. The injection of a command can take place at the following line `
+@output =` `egrep "^$xx" /tmp/xd 2>&1`.
+
+The only thing we now have to do, is to reverse the transformation of `$xx` to where we pass it as the first parameter `x`.

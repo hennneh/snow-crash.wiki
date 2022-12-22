@@ -94,3 +94,5 @@ https://stackoverflow.com/questions/818255/what-does-21-mean
 ## AWK Scripting
 
 https://snipcademy.com/shell-scripting-awk
+
+## netcat

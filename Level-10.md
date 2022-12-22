@@ -42,11 +42,7 @@ printf("You don't have access to %s\n", "token"You don't have access to token
 +++ exited (status 31) +++
 ```
 
-We can see that access is checking for the **mode 4**, which includes `R_OK`(read), `W_OK` (write), and `X_OK` (exucute). [[xxx]](https://man7.org/linux/man-pages/man2/access.2.html) We only have the permissions for read and write, which is equal to **mode 3**.
-
-
-
-pw for flag10: woupa2yuojeeaaed06riuj63c
+We can see that `access` is checking for the **mode 4**, which includes `R_OK`(read), `W_OK` (write), and `X_OK` (exeucute). [[xxx]](https://man7.org/linux/man-pages/man2/access.2.html) We only have the permissions for read and write, which is equal to **mode 3**.
 
 script1: 
 
@@ -66,6 +62,8 @@ done
 ```
 
 token: feulo4b72j7edeahuete3no7c
+
+pw for flag10: woupa2yuojeeaaed06riuj63c
 
 ***
 

@@ -67,9 +67,9 @@ Content-type: text/html
 ..level12@SnowCrash:~$
 ```
 
-The two dots `..`indicate that the script was already fully executed. 
+The two dots `..` indicate that the script was already fully executed. 
 
-If we summarize the information gained so far (Perl script, flag12 ownership of var/www folders, script with html and port mention and suid bit with owner flag12), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit. Also **port 4646** is mentioned in the script. We should check, if it is open.
+If we summarize the information gained so far (Perl script, flag12 ownership of var/www folders, script with html and port mention and SUID bit with owner flag12), it seems reasonable to assume that we are dealing with a web-based vulnerability here that we can exploit. Also **port 4646** is mentioned in the script. We should check, if it is open.
 
 ## Further indications
 

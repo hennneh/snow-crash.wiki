@@ -81,7 +81,11 @@ Connecting to 127.0.0.1:6969 .. Connected!
 Sending file .. wrote file!
 ```
 
-Great, we receive the contents of the `file`! Now we only need to be able to access `token`. Using `man access` we learn about a race condition vulnerability called **time-of-check to time-of-use** as well as the fact that symbolic links are always being dereferenced. [[xxx](https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use)] Let's create a script that moves a symbolic link between `file` and `token`.
+Great, we receive the contents of the `file`! Now we only need to be able to access `token`. Using `man access` we learn about a race condition vulnerability called **time-of-check to time-of-use** as well as the fact that symbolic links are always being dereferenced. [[xxx](https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use)] 
+
+## "Time-of-check to time-of-use" exploit
+
+Let's create a script that moves a symbolic link between `file` and `token`.
 
 ```shell
 while true; do

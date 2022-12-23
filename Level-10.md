@@ -31,7 +31,9 @@ exit(1 <unfinished ...>
 ```
 The executable needs more arguments passed by us (`file`, `host`).
 
-Let's try it out with `token`:
+## Binary file analysis
+
+Let's try out `token` and `localhost` as arguments:
 
 ```shell
 level10@SnowCrash:~$ ltrace ./level10 token 127.0.0.1

@@ -105,7 +105,7 @@ The pattern is as follows:
 * `.` matches any character (except for line terminators)
 * `*` matches the previous token between zero and unlimited times, as many times as possible, giving back as needed (greedy). [[aaa]](https://regex101.com/)
 
-As `PATTERN` only matches when there is a whitespace character in the file name and then replaces everything that follows afterwards with an empty string (or short: deletes everything), we just need to have a file name without whitespaces. As this is overall not a good thing to do, this line is not affecting us. [[ccc]](https://perldoc.perl.org/perlrequick)
+As `PATTERN` only matches when there is a whitespace character in the file name and then replaces everything that follows afterwards with an empty string (or short: deletes everything), we just need to have a file name without whitespaces. As this in general is not a good thing to do, this line is not affecting us. [[ccc]](https://perldoc.perl.org/perlrequick)
 
 ```shell
   $xx =~ s/\s.*//;

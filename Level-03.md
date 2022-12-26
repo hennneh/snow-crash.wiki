@@ -75,7 +75,7 @@ Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
 
 ***
 
-# Resources
+# Sources
 
 [1] https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean
 

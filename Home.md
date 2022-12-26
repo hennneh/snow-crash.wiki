@@ -12,7 +12,7 @@ flag00@SnowCrash:~$ getflag
 Check flag.Here is your token : LvlPW
 flag00@SnowCrash:~$ su level01
 Password:
-level01@SnowCrash:~$ _
+level01@SnowCrash:~$
 ```
 
 It will not always be possible to log in as _flagXX_. Then other ways like i.e. command injection could be a possible alternative.

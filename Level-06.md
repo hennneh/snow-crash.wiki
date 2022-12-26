@@ -41,6 +41,44 @@ print $r;
 
 ## Script analysis
 
+The script uses the absolute path `#!/usr/bin/php`, so we can't exploit or intercept it. It has two functions, called `x` and `y`. The variable `$r` is initialized with the return value of the function call `x` and takes two command line arguemtns as paramters. Then `$r` is printed. 
+
+```shell
+$r = x($argv[1], $argv[2]);
+print $r;
+```
+
+Since the script uses command line arguments without verification, we might be able to inject malitious code here. Let's take a closer look at what function `x` does. It takes our two command line arguments, but only every uses one of them. So we're going to ignore the second one from here on out.
+
+```shell
+function x($y, $z)
+{
+        $a = file_get_contents($y);
+        $a = preg_replace("/(\[x (.*)\])/e", "y(\"\\2\")", $a);
+        $a = preg_replace("/\[/", "(", $a);
+        $a = preg_replace("/\]/", ")", $a);
+        return $a;
+}
+```
+
+The first argument however is used by a `file_get_contents()` call, which means that we need to provide a path to a file. The contents of said file are then returned as a string and used to initialize variable `$a`.
+
+```shell
+$a = file_get_contents($y);
+```
+
+`$a` is then updated by a `preg_replace()` call, which uses regex to replace only certain parts of the string. 
+
+```shell
+$a = preg_replace("/(\[x (.*)\])/e", "y(\"\\2\")", $a);
+```
+
+Important to note is the `/e` here, as it is an operator that treats the next expression as a pure php statement.
+
+
+
+
+
 as we're running on php version 5.3.10 we can use the preg_replace() exploit
 
 ```shell

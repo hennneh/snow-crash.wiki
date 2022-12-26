@@ -42,7 +42,7 @@ su level01
 
 ***
 
-# Resources
+# Sources
 
 **How to find the files of a user:** [link](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
 

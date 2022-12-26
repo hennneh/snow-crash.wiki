@@ -75,7 +75,7 @@ flag02@SnowCrash:~$ getflag
 Check flag.Here is your token : kooda2puivaav1idi4f57q8iq
 ```
 
-# Resources
+# Sources
 
 https://www.activecountermeasures.com/want-to-see-what-port-is-most-commonly-used-in-a-packet-capture-file-video-blog/
 

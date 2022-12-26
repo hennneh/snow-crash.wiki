@@ -155,7 +155,7 @@ su level02
 
 ***
 
-# Resources
+# Sources
 
 [1] https://www.cyberciti.biz/faq/understanding-etcshadow-file/#:~:text=Password%20%3A%20Your%20encrypted%20password%20is,%241%24%20is%20MD5 
 

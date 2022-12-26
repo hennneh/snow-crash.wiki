@@ -101,41 +101,8 @@ The approach is almost identical to [Wireshark](https://github.com/hennneh/snow-
 Upload file -> Analysis tools -> Follow Stream
 Filter conversations and change radio box to Hex dump leads to:
 
-<img width="80%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/206230643-2be899ed-bc3f-48eb-93c2-eecef5785ed8.png">
+<img width="60%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/206230643-2be899ed-bc3f-48eb-93c2-eecef5785ed8.png">
 
-Follow TCP: tcp.stream eq 0 in level02.pcap
-
-```shell
-[...]
-000000B2 6c                      　                       l
-000000B3 65                      　                       e
-000000B4 76                      　                       v
-000000B5 65                      　                       e
-000000B6 6c                      　                       l
-000000B7 58                      　                       X
-000000B8 0d                      　                       .
-000000B9 66                      　                       f
-000000BA 74                      　                       t
-000000BB 5f                      　                       _
-000000BC 77                      　                       w
-000000BD 61                      　                       a
-000000BE 6e                      　                       n
-000000BF 64                      　                       d
-000000C0 72                      　                       r
-000000C1 7f                      　                       .
-000000C2 7f                      　                       .
-000000C3 7f                      　                       .
-000000C4 4e                      　                       N
-000000C5 44                      　                       D
-000000C6 52                      　                       R
-000000C7 65                      　                       e
-000000C8 6c                      　                       l
-000000C9 7f                      　                       .
-000000CA 4c                      　                       L
-000000CB 30                      　                       0
-000000CC 4c                      　                       L
-000000CD 0d                      　                       .
-```
 Also here we can see, that after removing/applying the delete control character the password is `ft_waNDReL0L`.
 
 ```shell

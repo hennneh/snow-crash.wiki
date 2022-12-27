@@ -28,7 +28,7 @@ for i in {0..25}; do
 done
 ```
 
-The script simply loopes over our input character by character and uses `tr` to replace or "translate" the current character with another character, which is the amount of `i` higher in the ascii table. As we know that the input only contains letters, we can then loop back around to the beginning of the alphabet after reaching the last letter. We repeat this process 26 times, so that we have all the possible shifts. Then we only need to take a closer look at which output might be fitting as our password. 
+The script simply loopes over our input character by character and uses `tr` to replace or "translate" the current character with another character, which is the amount of `i` higher in the ascii table. As we know that the input only contains letters, we can then loop back around to the beginning of the alphabet after reaching the last letter. We repeat this process 26 times, so that we have all the possible shifts. Then we only need to take a closer look at which output might be fitting as our password. [[12]](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6) [[13]](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)
  
 After shifting the contents of the file we get `nottoohardhere` as the output. [[6]](https://www.dcode.fr/cipher-identifier) [[7]](https://www.dcode.fr/cipher-disk) [[8]](https://www.dcode.fr/shift-cipher) [[9]](https://www.dcode.fr/caesar-cipher) [[10]](https://www.dcode.fr/rot-cipher)
 
@@ -50,15 +50,7 @@ su level01
 
 # Sources
 
-**How to find the files of a user:**
-
-[11] [https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
-
-**Filter out permission denied in find:**
-
 [1] [https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/](https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/)
-
-**Cipher identification:**
 
 [2] [http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/](http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/)
 
@@ -67,8 +59,6 @@ su level01
 [4] [http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/](http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/)
 
 [5] [https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.](https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.)
-
-**Different dcode ciphers:**
 
 [6] [https://www.dcode.fr/cipher-identifier](https://www.dcode.fr/cipher-identifier)
 
@@ -80,11 +70,11 @@ su level01
 
 [10] [https://www.dcode.fr/rot-cipher](https://www.dcode.fr/rot-cipher)
 
-**How to shift characters with tr:**
+[11] [https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
 
-[link1](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6)
-[link2](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)
+[12] [https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6)
 
+[13] [https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)
 
 ***
 

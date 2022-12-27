@@ -13,7 +13,7 @@ PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboi
 
 ## Initial indications
 
-In the home directory we find two files: the SUID executeable from _flag06_ `level06` and the following php script `level06.php`
+In the home directory we find two files: the SUID executeable from _flag06_ `level06` and the following php script `level06.php` (prettified here for better readability).
 
 ```shell
 #!/usr/bin/php
@@ -41,14 +41,14 @@ print $r;
 
 ## Script analysis
 
-The script uses the absolute path `#!/usr/bin/php`, so we can't exploit or intercept it. It has two functions, called `x` and `y`. The variable `$r` is initialized with the return value of the function call `x` and takes two command line arguemtns as paramters. Then `$r` is printed. 
+The script uses the absolute path `#!/usr/bin/php`, so we can't exploit or intercept it. It has two functions, called `x` and `y`. The variable `$r` is initialized with the return value of the function call `x` and takes two command line arguments as parameters. Then `$r` is printed. 
 
 ```shell
 $r = x($argv[1], $argv[2]);
 print $r;
 ```
 
-Since the script uses command line arguments without verification, we might be able to inject malitious code here. Let's take a closer look at what function `x` does. It takes our two command line arguments, but only every uses one of them. So we're going to ignore the second one from here on out.
+Since the script uses command line arguments without verification, we might be able to inject malicious code here. Let's take a closer look at what function `x` does. It takes our two command line arguments, but only every uses one of them. So we're going to ignore the second one from here on out.
 
 ```shell
 function x($y, $z)
@@ -95,7 +95,7 @@ Thankfully we only need to start our input with `[x` followed by our injection a
 
 ## The injection
 
-In order to run shell commands we can use backticks around our expression. These alone won't be enough however, as php will treat the input as a string. In order to escape this we can use variable variables. They take the value of a variable and treat it as the name for another variable. As we do not have another variable, the program is going to crash and won't treat the injection as a string anylonger, which runs our input as a shell command. 
+In order to run shell commands we can use backticks around our expression. These alone won't be enough however, as php will treat the input as a string. In order to escape this we can use variable variable names. They take the value of a variable and treat it as the name for another variable. As we do not have another variable, the program is going to crash and won't treat the injection as a string any longer, which runs our input as a shell command. 
 
 ```shell
 [x ${`/bin/getflag`}]

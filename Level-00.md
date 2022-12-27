@@ -26,6 +26,9 @@ for i in {0..25}; do
 	echo $1 | tr $(printf %${i}s | tr ' ' '.')\a-z a-za-z
 done
 ```
+
+The script simply loopes over our input character by character and uses `tr` to replace or "translate" the current character with another character, which is the amount of `i` higher in the ascii table. As we know that the input only contains letters, we can then loop back around to the beginning of the alphabet after reaching the last letter. We repeat this process 26 times, so that we have all the possible shifts. Then we only need to take a closer look at which output might be fitting as our password. 
+ 
 After shifting the contents of the file we get `nottoohardhere` as the output.
 Let's try switching the user to _flag00_ with this as the password.
 ```shell

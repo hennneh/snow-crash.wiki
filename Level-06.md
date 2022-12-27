@@ -75,19 +75,31 @@ $a = preg_replace("/(\[x (.*)\])/e", "y(\"\\2\")", $a);
 
 Important to note is the `/e` here, as it is an operator that treats the next expression as a pure php statement.
 
-
-
-
-
-as we're running on php version 5.3.10 we can use the preg_replace() exploit
+With this we're calling function `y` as follows: 
 
 ```shell
-level06@SnowCrash:~$ touch /tmp/regex.txt
-level06@SnowCrash:~$ echo [x \$z] > /tmp/regex.txt
-level06@SnowCrash:~$ ./level06 /tmp/regex.txt "`/bin/getflag`"
+y(\"\\2\")
 ```
 
-`wiok45aaoguiboiki2tuin6ub`
+The `\2` is a backreference that goes two arguments to the left to our previous expression. There we only need to match our string to the regex pattern.
+
+## Regex matching
+
+With this initial analysis we can try and match our input from our file, which is converted to a string to the first regex-pattern in the `preg_replace()` call. 
+
+```shell
+"/(\[x (.*)\])/e"
+```
+
+Thankfully we only need to start our input with `[x` followed by our injection and finally the `]` to end the expression, as the `\` are escape characters and the `(.*)` is a wildcard, which will be addressed by the backreferencing of the second argument. 
+
+## The injection
+
+In order to run shell commands we can use backticks around our expression. These alone won't be enough however, as php will treat the input as a string. In order to escape this we can use variable variables. They take the value of a variable and treat it as the name for another variable. As we do not have another variable, the program is going to crash and won't treat the injection as a string anylonger, which runs our input as a shell command. 
+
+```shell
+[x ${`/bin/getflag`}]
+```
 
 ***
 

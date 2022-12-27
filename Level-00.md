@@ -47,15 +47,36 @@ su level01
 
 # Sources
 
-**How to find the files of a user:** [link](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
+**How to find the files of a user:**
 
-**Filter out permission denied in find:** [link](https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/)
+[11] [https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
 
-**Cipher identification:** [link1](http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/) [link2](http://practicalcryptography.com/cryptanalysis/text-characterisation/monogram-bigram-and-trigram-frequency-counts/#monogram-counts) [link3](http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/) [link4](https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.)
+**Filter out permission denied in find:**
 
-**Differnet dcode ciphers:** [link1](https://www.dcode.fr/cipher-identifier) [link2](https://www.dcode.fr/cipher-disk) [link3](https://www.dcode.fr/shift-cipher) [link4](https://www.dcode.fr/caesar-cipher) [link5](https://www.dcode.fr/rot-cipher)
+[1] [https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/](https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/)
 
-**How to shift characters with tr:** [link1](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6) [link2](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)
+**Cipher identification:**
+
+[2] [http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/](http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/)
+
+[3] [http://practicalcryptography.com/cryptanalysis/text-characterisation/monogram-bigram-and-trigram-frequency-counts/#monogram-counts](http://practicalcryptography.com/cryptanalysis/text-characterisation/monogram-bigram-and-trigram-frequency-counts/#monogram-counts)
+
+[4](http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/)
+
+[5](https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.)
+
+**Different dcode ciphers:**
+
+[6](https://www.dcode.fr/cipher-identifier)
+[7](https://www.dcode.fr/cipher-disk)
+[8](https://www.dcode.fr/shift-cipher)
+[9](https://www.dcode.fr/caesar-cipher)
+[10](https://www.dcode.fr/rot-cipher)
+
+**How to shift characters with tr:**
+
+[link1](https://gist.github.com/IQAndreas/030b8e91a8d9a407caa6)
+[link2](https://chris-lamb.co.uk/posts/decrypting-caesar-cipher-using-shell)
 
 
 ***

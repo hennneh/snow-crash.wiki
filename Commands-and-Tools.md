@@ -46,7 +46,18 @@ If the password got decrypted it will be stored in the `hashcat.potfile`. [[16]]
 
 With `dpl4hydra` we can also generate password lists to bruteforce user credentials. [[xxx]](https://www.kali.org/tools/hydra/)
 
-## netcat
+## Netcat (nc)
+
+**Netcat** is a computer networking utility for reading from and writing to network connections using TCP or UDP. [[eee]](https://en.wikipedia.org/wiki/Netcat) It can open TCP connections, send UDP packets, listen on arbitrary TCP and UDP ports, perform port scans and handle both IPv4 and IPv6.[[hhh]](https://linux.die.net/man/1/nc)
+
+### Netcat port scanning
+
+The command to scan for open ports is of form `nc -z -v [IP] [PORTS] 2>&1 | grep "succeeded"`. The `-z` flag can be used to tell nc to report open ports, rather than initiate a connection. with `-v` we will get more verbose output. As netcat prints the port scanning output to the `stderr` file descriptor, we need to [redirect](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) it to the `stdout` one so that `grep` can filter the desired information. [[xxx]](https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan)
+
+### Netcat port listening
+
+If we have identified open ports, we can also try to listen to them with `nc -l -k [PORT]`.
+`-l` is to specify that `nc` should listen for an incoming connection rather than initiate a connection to a remote host. `-k` forces `nc` to stay listening for another connection after its current connection is completed. It can't be used without the `-l` option. This combination might come in handy when i.e. there is only a minimal timeframe for an exploit that is repeated in an endless loop.
 
 ## nmap
 

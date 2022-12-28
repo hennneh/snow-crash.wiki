@@ -13,7 +13,16 @@ PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboi
 
 ## Initial indications
 
-In the home directory we find two files: the SUID executeable from _flag06_ `level06` and the following php script `level06.php` (prettified here for better readability).
+In the home directory we find two files when running `ls`: 
+
+```shell
+level06@SnowCrash:~$ ls -l
+total 12
+-rwsr-x---+ 1 flag06 level06 7503 Aug 30  2015 level06
+-rwxr-x---  1 flag06 level06  356 Mar  5  2016 level06.php
+```
+
+We can see a SUID executable from _flag06_ `level06` and the following [php script](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#phpperllua-scripting) `level06.php` (prettified here for better readability).
 
 ```shell
 #!/usr/bin/php
@@ -38,6 +47,8 @@ $r = x($argv[1], $argv[2]);
 print $r;
 ?>
 ```
+
+`find` and `ltrace` lead to no usable results in that level.
 
 ## Script analysis
 

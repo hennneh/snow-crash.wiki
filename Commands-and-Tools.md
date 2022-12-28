@@ -11,6 +11,10 @@ The syntax for copying a file from the remote machine to the host machines curre
 
 ## Hydra
 
+`hydra` is a parallelized login cracker which supports numerous protocols to attack. It is very fast and flexible, and new modules are easy to add. [[xxx]](https://github.com/vanhauser-thc/thc-hydra)
+
+With `dpl4hydra` we can also generate password lists to bruteforce user credentials. [[xxx]](https://www.kali.org/tools/hydra/)
+
 ## netcat
 
 ## ltrace/strace

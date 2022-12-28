@@ -13,13 +13,8 @@ Check flag.Here is your token : viuaaale9huek52boumoomioc
 ## Initial indications
 
 ```shell
-level05@SnowCrash:~$ ls -lah
-total 12K
-dr-xr-x---+ 1 level05 level05  100 Mar  5  2016 .
-d--x--x--x  1 root    users    340 Aug 30  2015 ..
--r-x------  1 level05 level05  220 Apr  3  2012 .bash_logout
--r-x------  1 level05 level05 3.5K Aug 30  2015 .bashrc
--r-x------  1 level05 level05  675 Apr  3  2012 .profile
+level05@SnowCrash:~$ ls -l
+total 0
 level05@SnowCrash:~$ find / -user flag05 -print 2>/dev/null
 /usr/sbin/openarenaserver
 /rofs/usr/sbin/openarenaserver

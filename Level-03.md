@@ -10,7 +10,7 @@ Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
 
 # Steps
 
-When checking the content of _level03_ home folder with `ls -l`, we can see the file `level03` and its permissions.
+## Initial indications
 
 ```shell
 level03@SnowCrash:~$ ls -l
@@ -18,9 +18,18 @@ total 12
 -rwsr-sr-x 1 flag03 level03 8627 Mar  5  2016 level03
 ```
 
+```shell
+level03@SnowCrash:~$ find / -name flag03 -print 2>/dev/null
+level03@SnowCrash:~$
+```
+
+When checking the content of _level03_ home folder with `ls -l`, we can see the file `level03` and its permissions.
+
 It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the binary will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[3]](https://linuxjourney.com/lesson/file-permissions), [[4]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
 
 As the owner is _flag03_ we will try to use this binary to somehow get access to the command **getflag**, which should then hopefully also be executed as user _flag03_.
+
+## Binary analysis
 
 First we want to see, what happens when we execute the file. The output is as follows:
 ```shell
@@ -42,6 +51,8 @@ We have chosen the approach of having a look at the binary content via an import
 
 We can see the functions used (red box on the right), which confirm that we are operating here with the owner's id.
 The highlighted text string (red box on the left) shows that we are using the absolute path to call our `env` variables, but also to `echo` the string "Exploit me". This matches the output we saw when running the file.
+
+## Absolute path exploit
 
 The `env` command is not of utmost importance here (at maximum as a hint to look at the environmental variables), due to its call with an absolute path. But this is not the case for the `echo` command. We therefore can try a Linux privilege escalation using the `$PATH` environmental variable. [[5]](https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/), [[6]](https://medium.com/r3d-buck3t/hijacking-relative-paths-in-suid-programs-fed804694e6e)
 

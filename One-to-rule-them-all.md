@@ -12,12 +12,15 @@ Going through the sections we see the following two potential prints:
 ![image](https://user-images.githubusercontent.com/64751701/209864974-749a7a47-8b06-49f0-bb93-247ea56d4b52.png)
 
 ![image](https://user-images.githubusercontent.com/64751701/209865097-6a9d958e-2661-4ec3-b175-fe91b3613bef.png)
-That indicates that there is 
 
+Together with the call of getuid that indicates that all the flags here are hardcoded and can be called from this binary.
+
+When looking up the other boxes we can see different strings. Unfortunately they seem to be encrypted.
 ![image](https://user-images.githubusercontent.com/64751701/209864638-795f6937-b208-45bd-a49e-d4a0c54bd22d.png)
 
+But knowing that the UID are stored in the passwd file and can also be modified with sudo rights, this shows the vulnerability of the file.
 
-We will also need the SUIDs for all the users _flagXX_:
+Next we will need the SUIDs for all the users _flagXX_:
 
 ```shell
 level05@SnowCrash:~$ cat /etc/passwd

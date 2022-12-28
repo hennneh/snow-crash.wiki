@@ -15,6 +15,9 @@ Check flag.Here is your token : viuaaale9huek52boumoomioc
 ```shell
 level05@SnowCrash:~$ ls -l
 total 0
+```
+
+```shell
 level05@SnowCrash:~$ find / -user flag05 -print 2>/dev/null
 /usr/sbin/openarenaserver
 /rofs/usr/sbin/openarenaserver

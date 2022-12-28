@@ -70,16 +70,11 @@ The encryption used can then be found on the man page of shadow [[5]](https://ma
 
 As the value only contains 13 characters, it can be assumed that the default encryption was used, which is the Data Encryption Standard (DES). [[7]](https://en.wikipedia.org/wiki/Data_Encryption_Standard)
 
-To decrypt the password we can use either hashcat or John the Ripper. [[8]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
+To decrypt the password we can use either [hashcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hashcat) [[8]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/) or [hydra](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hydra)
 
 In the following both approaches will be described.
 
 ## Hashcat Brute-force attack
-For Ubuntu hashcat can be installed via package manager (APT) by using the following command[[9]](https://infosecscout.com/install-hashcat-on-ubuntu/):
-```shell
-sudo apt install hashcat
-```
-Basic tutorials ([[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/)) give a rough overview on how hashcat can be used.
 
 First of all we need to figure out the hash mode that is necessary to decrypt the given password. To see all modes available the --help functionality can be used.
 ```shell
@@ -119,7 +114,7 @@ The mode 1500 seems to be the right fit and as we have no clue about the nature 
 ```shell
 hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
 ```
-With that modes Hashcat will now try to find valid passwords for 1-8 characters.
+With that mode hashcat will now try to find valid passwords for 1-8 characters.
 
 Guess.mask and Guess.charset can be modified, but also here the lack of knowledge about the password (lowercase, uppercase, digits etc.) would probably not add any value compared to the hashcat standard decryption, which is as follows:
 

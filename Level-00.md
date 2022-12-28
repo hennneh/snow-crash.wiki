@@ -27,9 +27,9 @@ level00@SnowCrash:~$ find / -user flag00 -print 2>/dev/null
 /rofs/usr/sbin/john
 ```
 
-## Decypher
-
 The only interesting file we find is `/usr/sbin/john` which contains `cdiiddwpgswtgt`. Unfortunately this doesn't work as the password for _flag00_.
+
+## Decypher
 
 Maybe it's encrypted? Let's try a simple caesar shift! We could use a website like dcode.fr or write our own little [script](https://github.com/hennneh/snow-crash/blob/master/level00/caesar.sh). [[2]](http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/) [[3]](http://practicalcryptography.com/cryptanalysis/text-characterisation/monogram-bigram-and-trigram-frequency-counts/#monogram-counts) [[4]](http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/) [[5]](https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.)
 

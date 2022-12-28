@@ -25,6 +25,9 @@ With `dpl4hydra` we can also generate password lists to bruteforce user credenti
 
 ## ln
 
+`ln` is used to create links to files. They can either be the default hard or symbolic links. Hard links are simply another name for an existing file and they are indistinguishable. Symbolic links however are not always dereferenced for all operations; e.g. deletion. [[xxx]](https://man7.org/linux/man-pages/man1/ln.1.html)
+
+The most common usage is `ln [OPTIONS] [TARGET] [LINKNAME]` [[xxx]](https://www.gnu.org/software/coreutils/manual/html_node/ln-invocation.html#ln-invocation)
 
 ## gdb
 

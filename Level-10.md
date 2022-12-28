@@ -77,7 +77,7 @@ printf("Unable to connect to host %s\n", "127.0.0.1"Unable to connect to host 12
 exit(1 <unfinished ...>
 +++ exited (status 1) +++
 ```
-As we can't connect to the host, we need to run something to actually connect to on `port 6969` as the `fflush` call shows us. Let's open a new TTY and run [netcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat) in listen mode on 6969 there and rerun the binary. 
+As we can't connect to the host, we need to run something to actually connect to on `port 6969` as the `fflush` call shows us. Let's open a new TTY and run [netcat in listen mode on 6969](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat-port-listening) there and rerun the binary. 
 
 ```shell
 on TTY2 --->
@@ -112,7 +112,7 @@ while true; do
 done
 ```
 
-Now we need to open a third TTY, where we run `nc` and keep listening after a successful connection. 
+Now we need to open a third TTY, where we run `nc` and [keep listening after a successful connection](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat-port-listening). 
 
 ```shell
 level10@SnowCrash:~$ nc -lk 6969

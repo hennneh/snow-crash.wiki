@@ -17,12 +17,20 @@ Remove/Apply non-printables leads to password `ft_waNDReL0L` for _flag02_.
 
 # Steps
 
-When checking the content of level02 home folder with `ls`, we can see the file `level02.pcap`. 
+## Initial indications
 
 ```shell
-level02@SnowCrash:~$ ls
-level02.pcap
+level02@SnowCrash:~$ ls -l
+total 12
+----r--r-- 1 flag02 level02 8302 Aug 30  2015 level02.pcap
 ```
+
+```shell
+level02@SnowCrash:~$ find / -user flag02 -print 2>/dev/null
+level02@SnowCrash:~$
+```
+
+Upon login we find a file called `level02.pcap`. 
 
 To further analyze the [pcap](https://github.com/hennneh/snow-crash/wiki/General-Information#pcap) file we are going to copy it now to our host machine with [scp](https://github.com/hennneh/snow-crash/wiki/General-Information#scp).
 

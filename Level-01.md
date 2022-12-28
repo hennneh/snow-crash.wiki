@@ -116,15 +116,9 @@ hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
 ```
 With that mode hashcat will now try to find valid passwords for 1-8 characters.
 
-Guess.mask and Guess.charset can be modified, but also here the lack of knowledge about the password (lowercase, uppercase, digits etc.) would probably not add any value compared to the hashcat standard decryption, which is as follows:
+Guess.mask and Guess.charset can be modified, but also here the lack of knowledge about the password (lowercase, uppercase, digits etc.) would probably not add any value compared to the [hashcat standard decryption](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hashcat-standard-decryption).
 
-For every possible amount of characters (1 -8) hashcat starts a separate attempt.
-The mask itself can be also explicitly defined with the notation `?x`
-for every character. `x` here stands for a defined charset. It can be directly modified in the mask provided within the used hashcat command. For example `?u?ld?ld` searches for a 3 character long password where the first character is an uppercase letter and the second and third character are lowercase letters or digits between 0 and 9.
-Hashcat itself uses defined charsets (between 1 and 4) where i.e. `1` is defined as `?u` and `2` as `?ld`. In our example it would look as follows: `?1?2?2`.[[14]](https://hashcat.net/wiki/doku.php?id=mask_attack), [[15]](https://hashcat.net/forum/thread-8980.html)
-
-If the password got decrypted it will be stored in the `hashcat.potfile`. [[16]](https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
-) If you try to decrypt it again, hashcat will not start the decryption but instead inform you that you could just simply check the password.
+On successful decryption we can see the password in the terminal output. If the hash was already decrypted, we can just look at the [hashcat potfile](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hashcat-potfiles)
 
 ```shell
 cd ~/.hashcat/

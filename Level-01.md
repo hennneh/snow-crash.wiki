@@ -55,6 +55,21 @@ Stopped: Tue Nov 29 14:43:34 2022
 ***
 
 # Steps
+
+## Initial indications
+
+```shell
+level01@SnowCrash:~$ ls -l
+total 0
+```
+
+```shell
+level01@SnowCrash:~$ find / -user flag01 -print 2>/dev/null
+level01@SnowCrash:~$
+```
+
+## Passwd information
+
 Password information (together with other ones) of all users are stored in the passwd and shadows file and can be read with the respective permissions. [[1]](https://www.cyberciti.biz/faq/understanding-etcshadow-file/#:~:text=Password%20%3A%20Your%20encrypted%20password%20is,%241%24%20is%20MD5), [[2]](https://www.cyberciti.biz/faq/understanding-etcpasswd-file-format/), [[3]](https://www.linode.com/docs/guides/linux-users-and-groups/)
 
 In our case shadows read permissions are not granted, but we can go through the passwd file [[4]](https://linux.die.net/man/5/passwd). For user _flag01_ the encrypted password is directly stored in that file.

@@ -56,9 +56,7 @@ If we summarize the information gained so far (Perl script, _flag04_ ownership o
 
 ## Port scanning with netcat
 
-We can use a simple port scanning to see if we have a chance with this approach. [[xxx]](https://www.cyberciti.biz/faq/linux-port-scanning/)
-
-As netcat prints the port scanning output to the `stderr` file descriptor, we need to [redirect](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) it to the `stdout` one so that `grep` can filter the desired information. [[xxx]](https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan)
+We can use a simple [port scanning with netcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat-port-scanning) to see if we have a chance with this approach. [[xxx]](https://www.cyberciti.biz/faq/linux-port-scanning/)
 
 ```shell
 level04@SnowCrash:~$ nc -z -v 192.168.178.44 1-10000 2>&1 | grep "succeeded"

@@ -44,6 +44,6 @@ flag14:x:3014:3014::/home/flag/flag14:/bin/bash
 ```
 
 We now create a new user on our host machine. With our sudo privileges, we change the suid of the created user to the suid of the user _flagXX_ (flag00:3000, flag01:3001, ..., flag14:3014).
-Once changed we just use `su [NEWUSER]` and execute the binary `./PATH/getflag`.
+Once changed we just use `su [NEWUSER]` and execute the binary `/PATH/getflag`.
 This can be done for every level. Just keep in mind that you need to enter a new shell with the dummy user after updating the SUID.
 

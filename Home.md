@@ -1,4 +1,4 @@
-This wiki contains a list and description of the most frequently used [tools and commands](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools) in this project.
+This wiki contains a list and description of the most frequently used [commands and tools](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools) in this project.
 
 A detailed description of all level is also given. There is always a short summary at the top of the page in the abstract, a detailed description of the steps taken (standardized procedure for each level as well as level-specific approach explanation).
 For each level, a list of the sources used and, if applicable, a description of alternative tools or procedures follows.

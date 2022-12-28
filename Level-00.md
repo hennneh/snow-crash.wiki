@@ -13,14 +13,25 @@ nottoohardhere
 
 
 # Steps
-Upon login we're greeted by an empty home directory. The hidden files aren't of much use and our user isn't part of any interesting group. We also can't see the other users home directories and the user _flag00_ is also in no special group. Let's see which files they own! [[1]](https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/) [[11]](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
+
+## Initial indications
 
 ```shell
-find / -user flag00 -print 2>/dev/null
+level00@SnowCrash:~$ ls -l
+total 0
 ```
+
+```shell
+level00@SnowCrash:~$ find / -user flag00 -print 2>/dev/null
+/usr/sbin/john
+/rofs/usr/sbin/john
+```
+
+## Decypher
+
 The only interesting file we find is `/usr/sbin/john` which contains `cdiiddwpgswtgt`. Unfortunately this doesn't work as the password for _flag00_.
 
-Maybe it's encrypted? Let's try a simple caesar shift! We could use [dcode](https://www.dcode.fr/caesar-cipher) or write our own little [script](https://github.com/hennneh/snow-crash/blob/master/level00/caesar.sh). [[2]](http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/) [[3]](http://practicalcryptography.com/cryptanalysis/text-characterisation/monogram-bigram-and-trigram-frequency-counts/#monogram-counts) [[4]](http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/) [[5]](https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.)
+Maybe it's encrypted? Let's try a simple caesar shift! We could use a website like dcode.fr or write our own little [script](https://github.com/hennneh/snow-crash/blob/master/level00/caesar.sh). [[2]](http://practicalcryptography.com/cryptanalysis/text-characterisation/identifying-unknown-ciphers/) [[3]](http://practicalcryptography.com/cryptanalysis/text-characterisation/monogram-bigram-and-trigram-frequency-counts/#monogram-counts) [[4]](http://practicalcryptography.com/cryptanalysis/text-characterisation/index-coincidence/) [[5]](https://www.dcode.fr/index-coincidence#:~:text=What%20is%20the%20index%20of,index%20of%20coincidence%20of%200.0667.)
 
 ```shell
 for i in {0..25}; do

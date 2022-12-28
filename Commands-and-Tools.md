@@ -9,9 +9,44 @@ The syntax for copying a file from the remote machine to the host machines curre
 
 ## hashcat
 
-## Hydra
+**hashcat** is a free advanced password recovery tool with over 350+ hash-types. [[vvv]](https://hashcat.net/hashcat/)
+You can specifically choose from different hash-types and define the mode of attack, like Brute-Force attack, dictionary attack etc. [[ddd]](https://hashcat.net/wiki/doku.php?id=hashcat)
 
-`hydra` is a parallelized login cracker which supports numerous protocols to attack. It is very fast and flexible, and new modules are easy to add. [[xxx]](https://github.com/vanhauser-thc/thc-hydra)
+For Ubuntu hashcat can be installed via package manager (APT) by using the following command [[9]](https://infosecscout.com/install-hashcat-on-ubuntu/):
+```shell
+sudo apt install hashcat
+```
+
+Basic tutorials give a rough overview on how hashcat can be used, in example modifying charsets, how to use different attack modes and define wordlists.
+([[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/))
+
+### hashcat standard decryption
+
+If not specified, the hashcat standard decryption will try to find valid password for 1-8 characters. Each attempt has it's own guess mask, that defines a seperate charset for every character at this specific password length.
+The default Guess.mask and Guess.Charset look as follows (example password length 7):
+
+```shell
+Guess.Mask.......: ?1?2?2?2?2?2?2 [7]
+Guess.Charset....: -1 ?l?d?u, -2 ?l?d, -3 ?l?d*!$@_, -4 Undefined
+```
+
+For every possible amount of characters (1 -8) hashcat starts a separate attempt.
+The mask itself can be also explicitly defined with the notation `?x`
+for every character. `x` here stands for a defined charset. It can be directly modified in the mask provided within the used hashcat command. For example `?u?ld?ld` searches for a 3 character long password where the first character is an uppercase letter and the second and third character are lowercase letters or digits between 0 and 9.
+Hashcat itself uses defined charsets (between 1 and 4) where i.e. `1` is defined as `?u` and `2` as `?ld`. In our example it would look as follows: `?1?2?2`.[[14]](https://hashcat.net/wiki/doku.php?id=mask_attack), [[15]](https://hashcat.net/forum/thread-8980.html)
+
+### hashcat potfiles
+
+If the password got decrypted it will be stored in the `hashcat.potfile`. [[16]](https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
+) If you try to decrypt it again, hashcat will not start the decryption but instead inform you that you could just simply check the password, i.e. with
+
+```shell
+cat PATH/hashcat.potfile
+```
+
+## hydra
+
+**hydra** is a parallelized login cracker which supports numerous protocols to attack. It is very fast and flexible, and new modules are easy to add. [[xxx]](https://github.com/vanhauser-thc/thc-hydra)
 
 With `dpl4hydra` we can also generate password lists to bruteforce user credentials. [[xxx]](https://www.kali.org/tools/hydra/)
 

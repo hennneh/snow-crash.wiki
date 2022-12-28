@@ -61,7 +61,15 @@ If we have identified open ports, we can also try to listen to them with `nc -l 
 
 ## nmap
 
+`nmap` is a network exploration tool than can be used to do security and port scans. It is developed to scan large networks with raw IP packets and provide information over available hosts, their OS and the services they are running. [[xxx]](https://linux.die.net/man/1/nmap)
+
+We can use `nmap` to check on a single host which ports are accessable. Therefore we simply have to run it in port scanning and verbose mode on the host we want more information on: `sudo nmap -p- -sV -O 127.0.0.1`
+
 ## ltrace/strace
+
+`ltrace` and `strace` are programs that intercept and record system calls, signals and dynamic library calls of the specified command. The parameters of the invoked functions and system calls will then be shown. [[xxx]](https://man7.org/linux/man-pages/man1/ltrace.1.html) [[xxx]](https://man7.org/linux/man-pages/man1/strace.1.html)
+
+To run it simply use the program you want to trace as the argument after the `ltrace` or `strace` call: `ltrace ./myprogram arg1`
 
 ## find
 

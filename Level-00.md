@@ -79,3 +79,7 @@ su level01
 ***
 
 # Appendix
+
+## What didn't work
+
+Using the `groups` command to list all the groups _level00_ and _flag00_ are part of didn't bear any promising results. 

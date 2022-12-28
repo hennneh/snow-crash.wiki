@@ -38,11 +38,7 @@ Hashcat itself uses defined charsets (between 1 and 4) where i.e. `1` is defined
 ### hashcat potfiles
 
 If the password got decrypted it will be stored in the `hashcat.potfile`. [[16]](https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
-) If you try to decrypt it again, hashcat will not start the decryption but instead inform you that you could just simply check the password, i.e. with
-
-```shell
-cat PATH/hashcat.potfile
-```
+) If you try to decrypt it again, hashcat will not start the decryption but instead inform you that you could just simply check the password, i.e. with `cat PATH/hashcat.potfile`.
 
 ## hydra
 
@@ -51,6 +47,8 @@ cat PATH/hashcat.potfile
 With `dpl4hydra` we can also generate password lists to bruteforce user credentials. [[xxx]](https://www.kali.org/tools/hydra/)
 
 ## netcat
+
+## nmap
 
 ## ltrace/strace
 

@@ -82,6 +82,7 @@ To look for files that are owned by a specific user we can utilize the `-user` o
 `ls` lists the contents of a directory. [[xxx]](https://man7.org/linux/man-pages/man1/ls.1.html)
 
 It is used as follows: `ls [OPTIONS] [FILE]`
+For convenience we us the alias `ll` for `ls -l` where the flag `-l` provides us with more information and a list view.
 
 ## ln
 

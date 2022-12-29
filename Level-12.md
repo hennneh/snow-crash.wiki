@@ -86,11 +86,11 @@ This means that we should be able to reach our script via **port 4646**. Let's h
 
 ## Script analysis
 
-The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Common Gateway Interface). Arguments can be passed with `?ARGUMENT=XXX` in the URL as query parameters. [[xxx]](https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm), [[yxx]](https://en.wikipedia.org/wiki/URL)
+The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Common Gateway Interface). Arguments can be passed with `?ARGUMENT=XXX` in the URL as query parameters. [[1]](https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm), [[2]](https://en.wikipedia.org/wiki/URL)
 
 Let us now analyze if and how the parameter are used in the script. `n(t(param("x"), param("y")));` uses the CGI param() function previously loaded, so that our arguments need to be called `x` and `y` in the URL to be assigned correctly.
 
-With that the subroutine `t` is called whose return is the argument for subroutine `n`. [[xxx]](https://perldoc.perl.org/perlsub), [[ccc]](https://perldoc.perl.org/functions/sub)
+With that the subroutine `t` is called whose return is the argument for subroutine `n`. [[3]](https://perldoc.perl.org/perlsub), [[4]](https://perldoc.perl.org/functions/sub)
 
 The return values of the subroutines are not relevant for us. The injection of a command can take place at the following line containing the following script part `egrep "^$xx" /tmp/xd 2>&1`, to be more specific `$xx`.
 A simple file with the content `getflag > /tmp/file` should be sufficient. 
@@ -103,17 +103,17 @@ Here we have a substitution regex `s/PATTERN/SUBSTITUTE`, that searches for `PAT
 The pattern is as follows:
 * `\s` matches any whitespace character (equivalent to [\r\n\t\f\v ])
 * `.` matches any character (except for line terminators)
-* `*` matches the previous token between zero and unlimited times, as many times as possible, giving back as needed (greedy). [[aaa]](https://regex101.com/)
+* `*` matches the previous token between zero and unlimited times, as many times as possible, giving back as needed (greedy). [[5]](https://regex101.com/)
 
-As `PATTERN` only matches when there is a whitespace character in the file name and then replaces everything that follows afterwards with an empty string (or short: deletes everything), we just need to have a file name without whitespaces. As this in general is not a good thing to do, this line is not affecting us. [[ccc]](https://perldoc.perl.org/perlrequick)
+As `PATTERN` only matches when there is a whitespace character in the file name and then replaces everything that follows afterwards with an empty string (or short: deletes everything), we just need to have a file name without whitespaces. As this in general is not a good thing to do, this line is not affecting us. [[6]](https://perldoc.perl.org/perlrequick)
 
 ```shell
   $xx =~ s/\s.*//;
 ```
 
-The following line transforms (`tr`) all lower letters (`a-z`) of the given string variable into upper ones (`A-Z`). [[vvv]](https://www.geeksforgeeks.org/perl-tr-operator/)
+The following line transforms (`tr`) all lower letters (`a-z`) of the given string variable into upper ones (`A-Z`). [[7]](https://www.geeksforgeeks.org/perl-tr-operator/)
 
-`=~` is the operator testing a regular expression in perl. [[hhh]](https://stackoverflow.com/questions/10019049/what-does-do-in-perl)
+`=~` is the operator testing a regular expression in perl. [[8]](https://stackoverflow.com/questions/10019049/what-does-do-in-perl)
 
 ```shell
   $xx =~ tr/a-z/A-Z/;
@@ -146,6 +146,22 @@ Check flag.Here is your token : g1qKMiRpXf53AWhDaU7FEkczr
 ***
 
 # Sources
+
+[1] https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+
+[2] https://en.wikipedia.org/wiki/URL
+
+[3] https://perldoc.perl.org/perlsub
+
+[4] https://perldoc.perl.org/functions/sub
+
+[5] https://regex101.com/
+
+[6] https://perldoc.perl.org/perlrequick
+
+[7] https://www.geeksforgeeks.org/perl-tr-operator/
+
+[8] https://stackoverflow.com/questions/10019049/what-does-do-in-perl
 
 ***
 

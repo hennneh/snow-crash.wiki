@@ -74,7 +74,7 @@ To run it simply use the program you want to trace as the argument after the `lt
 
 `find` is searching for files in a directory hierarchy. It does that beginning from the provided starting point and moves down all the subdirectories. If no starting point is provided it assumes the current working directory. [[xxx]](https://man7.org/linux/man-pages/man1/find.1.html)
 
-To look for files that are owned by a specific user we can utilize the `-user` option and filter the output with the `-print` option where we redirect all error output into the void. This would be one example `find / -user flag00 -print 2>/dev/null`. [[lll]](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/)
+To look for files that are owned by a specific user we can utilize the `-user` option and filter the output with the `-print` option where we redirect all error output into the void. This would be one example `find / -user flag00 -print 2>/dev/null`. [[lll]](https://www.cyberciti.biz/faq/how-do-i-find-all-the-files-owned-by-a-particular-user-or-group/), [[bbb]](https://www.cyberciti.biz/faq/bash-find-exclude-all-permission-denied-messages/)
 
 ## ls
 

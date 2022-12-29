@@ -52,7 +52,7 @@ printf("You don't have access to %s\n", "token"You don't have access to token
 +++ exited (status 31) +++
 ```
 
-We can see that `access` is checking for the **mode 4**, which is equivalent to `R_OK`(reading permissions). [[xxx]](https://man7.org/linux/man-pages/man2/access.2.html) We have the permissions for read and write as user _flag10_, but unfortunately `access` is performing the checks on the real UID (which in our case refers to _level10_) and not the effective UID (which due to the SUID bit on the executable `level10` refers to _flag10_). [[xxx]](https://man7.org/linux/man-pages/man2/access.2.html), [[yyy]](https://stackoverflow.com/questions/32455684/difference-between-real-user-id-effective-user-id-and-saved-user-id)
+We can see that `access` is checking for the **mode 4**, which is equivalent to `R_OK`(reading permissions). [[1]](https://man7.org/linux/man-pages/man2/access.2.html) We have the permissions for read and write as user _flag10_, but unfortunately `access` is performing the checks on the real UID (which in our case refers to _level10_) and not the effective UID (which due to the SUID bit on the executable `level10` refers to _flag10_). [[1]](https://man7.org/linux/man-pages/man2/access.2.html), [[2]](https://stackoverflow.com/questions/32455684/difference-between-real-user-id-effective-user-id-and-saved-user-id)
 
 Let's create a file where we have read permissions with the real user calling the process, which is user _level10_ in our case.
 
@@ -91,11 +91,12 @@ Connecting to 127.0.0.1:6969 .. Connected!
 Sending file .. wrote file!
 ```
 
-Great, we receive the contents of the `file`! Now we only need to be able to access `token`. Using `man access` we learn about a race condition vulnerability called **time-of-check to time-of-use** as well as the fact that symbolic links are always being dereferenced. [[xxx](https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use)] 
+Great, we receive the contents of the `file`! Now we only need to be able to access `token`. Using `man access` we learn about a race condition vulnerability called **time-of-check to time-of-use** as well as the fact that symbolic links are always being dereferenced. [[3]](https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use)] 
 
 ## "Time-of-check to time-of-use" exploit
 
-Let's create a script that moves a symbolic link between `file` and `token`.
+Let's create a script that moves a symbolic link between `file` and `token`. [[4]](https://security.stackexchange.com/questions/42659/how-is-using-acces-opening-a-security-hole)
+The flag `-f` is used to change an existing symbolic link to another destination. [[5]](https://unix.stackexchange.com/questions/151999/how-to-change-where-a-symlink-points) 
 
 ```shell
 while true; do
@@ -132,9 +133,15 @@ There is our password for _flag10_ where we can run `getflag`!
 
 # Sources
 
-https://security.stackexchange.com/questions/42659/how-is-using-acces-opening-a-security-hole
+[1] https://man7.org/linux/man-pages/man2/access.2.html
 
-https://unix.stackexchange.com/questions/151999/how-to-change-where-a-symlink-points
+[2] https://stackoverflow.com/questions/32455684/difference-between-real-user-id-effective-user-id-and-saved-user-id
+
+[3] https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use
+
+[4] https://security.stackexchange.com/questions/42659/how-is-using-acces-opening-a-security-hole
+
+[5] https://unix.stackexchange.com/questions/151999/how-to-change-where-a-symlink-points
 
 ***
 

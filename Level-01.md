@@ -85,7 +85,7 @@ The encryption used can then be found on the man page of shadow [[5]](https://ma
 
 As the value only contains 13 characters, it can be assumed that the default encryption was used, which is the Data Encryption Standard (DES). [[7]](https://en.wikipedia.org/wiki/Data_Encryption_Standard)
 
-To decrypt the password we can use either [hashcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hashcat) [[8]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/) or [hydra](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hydra)
+To decrypt the password we can use either [hashcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hashcat) or [hydra](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#hydra)
 
 In the following both approaches will be described.
 
@@ -107,7 +107,7 @@ and
 1500 | descrypt, DES (Unix), Traditional DES            | Operating Systems
 [...]
 ```
-If you are unsure, which one to use, you can have a look at the example hashes on the hashcat wiki. [[12]](https://hashcat.net/wiki/doku.php?id=example_hashes)
+If you are unsure, which one to use, you can have a look at the example hashes on the hashcat wiki. [[8]](https://hashcat.net/wiki/doku.php?id=example_hashes)
 For mode 14000 the hash would have the form `a28bc61d44bb815c:1172075784504605` and for mode 1500 the form `48c/R8JAv757A`.
 In our case it is obviously the latter one.
 
@@ -124,7 +124,7 @@ Also the available attack modes can bee found here.
   7 | Hybrid Mask + Wordlist
 ```
 
-The mode 1500 seems to be the right fit and as we have no clue about the nature of the password we just take the attack type for brute-forcing [[13]](https://en.wikipedia.org/wiki/Brute-force_search) the password.
+The mode 1500 seems to be the right fit and as we have no clue about the nature of the password we just take the attack type for brute-forcing [[9]](https://en.wikipedia.org/wiki/Brute-force_search) the password.
 
 ```shell
 hashcat --force -m 1500 -a 3 42hDRfypTqqnw -O
@@ -175,23 +175,9 @@ su level02
 
 [7] https://en.wikipedia.org/wiki/Data_Encryption_Standard
 
-[8] https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/
+[8] https://hashcat.net/wiki/doku.php?id=example_hashes
 
-[9] https://infosecscout.com/install-hashcat-on-ubuntu/
-
-[10] https://linuxhint.com/hashcat-tutorial/
-
-[11] https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/
-
-[12] https://hashcat.net/wiki/doku.php?id=example_hashes
-
-[13] https://en.wikipedia.org/wiki/Brute-force_search
-
-[14] https://hashcat.net/wiki/doku.php?id=mask_attack
-
-[15] https://hashcat.net/forum/thread-8980.html
-
-[16] https://hashcat.net/wiki/doku.php?id=frequently_asked_questions#what_is_a_potfile
+[9] https://en.wikipedia.org/wiki/Brute-force_search
 
 
 ***

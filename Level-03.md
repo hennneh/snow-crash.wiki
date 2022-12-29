@@ -25,7 +25,7 @@ level03@SnowCrash:~$
 
 When checking the content of _level03_ home folder with `ls -l`, we can see the file `level03` and its permissions.
 
-It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the binary will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[3]](https://linuxjourney.com/lesson/file-permissions), [[4]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
+It is noticeable that the file does not have the usual permissions that we have come to know so far, but instead of the `x` for the __owner__ and the __group__ permissions, we can see an `s` (setuid bit). This means, that the binary will executed with the owners userid, not matter who starts the executions. [[1]](https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean), [[2]](https://linuxjourney.com/lesson/file-permissions), [[3]](https://linuxhint.com/special-permissions-suid-guid-sticky-bit/)
 
 As the owner is _flag03_ we will try to use this binary to somehow get access to the command **getflag**, which should then hopefully also be executed as user _flag03_.
 
@@ -43,7 +43,7 @@ To further analyze the executable file we are going to copy it now to our host m
 ~$ scp -P 4242 level03@192.168.178.44:level03 .
 ```
 
-There are several options for analyzing a binary file, like deserialize data, analyze the binary data or reverse engineer the application. [[2]](https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file)
+There are several options for analyzing a binary file, like deserialize data, analyze the binary data or reverse engineer the application. [[4]](https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file)
 
 We have chosen the approach of having a look at the binary content via an import to [IDA](https://github.com/hennneh/snow-crash/wiki/Tools-Used#ida):
 
@@ -90,11 +90,11 @@ Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
 
 [1] https://unix.stackexchange.com/questions/118853/what-does-the-s-attribute-in-file-permissions-mean
 
-[2] https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file
+[2] https://linuxjourney.com/lesson/file-permissions
 
-[3] https://linuxjourney.com/lesson/file-permissions
+[3] https://linuxhint.com/special-permissions-suid-guid-sticky-bit/
 
-[4] https://linuxhint.com/special-permissions-suid-guid-sticky-bit/
+[4] https://stackoverflow.com/questions/1026066/how-to-analyze-binary-file
 
 [5] https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/
 

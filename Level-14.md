@@ -68,6 +68,12 @@ We can
 
 # Sources
 
+[1] [https://en.wikipedia.org/wiki/Dirty_COW](https://en.wikipedia.org/wiki/Dirty_COW)
+
+[2] [https://www.youtube.com/watch?v=Lj2YRCXCBv8](https://www.youtube.com/watch?v=Lj2YRCXCBv8)
+
+[3] [https://github.com/firefart/dirtycow](https://github.com/firefart/dirtycow)
+
 ***
 
 # Appendix

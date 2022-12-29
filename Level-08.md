@@ -50,11 +50,3 @@ Don't forget to launch getflag !
 flag08@SnowCrash:~$ getflag
 Check flag.Here is your token : 25749xKZ8L7DkSCwJkT9dyv6f
 ```
-
-***
-
-# Sources
-
-***
-
-# Appendix

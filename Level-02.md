@@ -46,7 +46,7 @@ After uploading the file to Wireshark, we can see the following content:
 
 <img width="1440" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/70098821/204372926-b98c9a65-a2b7-40a8-be65-ae8c35d010f2.png">
 
-We can see that 95 packages have been sent. For additional checks of the data transfer we can perform the following: [xxx](https://www.activecountermeasures.com/want-to-see-what-port-is-most-commonly-used-in-a-packet-capture-file-video-blog/)
+We can see that 95 packages have been sent. For additional checks of the data transfer we can perform the following: [[1]](https://www.activecountermeasures.com/want-to-see-what-port-is-most-commonly-used-in-a-packet-capture-file-video-blog/)
 
 ```shell
 ~$ tcpdump -qtnp -r level02.pcap 2>/dev/null | awk '{print $2 " " $5 "\n" $4 " " $5}' | sed -e 's/: / /' -e 's/^.*\.//' | sort | uniq 
@@ -57,7 +57,7 @@ We can see that 95 packages have been sent. For additional checks of the data tr
 
 All transmitted packages concern ports 39247 and 12121 and use the Transmission Control Protocol ([TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)).
 
-To get further information on the stream between the client and server, Wireshark has the possibility to analyze the tcp stream directly (Analyze -> Follow -> TCP Stream). [[iii]](https://www.infosecmatter.com/capture-passwords-using-wireshark/), [[ddd]](https://hub.packtpub.com/wireshark-working-packet-streams/) By default, Wireshark displays both client and server data. You can select the entire conversation to switch between both, client to server, or server to client data. [[xxx]](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html).
+To get further information on the stream between the client and server, Wireshark has the possibility to analyze the tcp stream directly (Analyze -> Follow -> TCP Stream). [[2]](https://www.infosecmatter.com/capture-passwords-using-wireshark/), [[3]](https://hub.packtpub.com/wireshark-working-packet-streams/) By default, Wireshark displays both client and server data. You can select the entire conversation to switch between both, client to server, or server to client data. [[4]](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html).
 
 The entire conversation looks as follows:
 
@@ -71,7 +71,7 @@ The `.` are non-printables and by changing the view from ASCII to Hex Dump we ca
 
 <img width="60%" alt="Screenshot 2022-11-28 at 20 04 06" src="https://user-images.githubusercontent.com/64751701/206223748-14541205-0b0a-4c56-93c0-cbf916722b9a.png">
 
-7f is the ASCII Code 127 and represents the delete control character (also called DEL). [[vvv]](https://en.wikipedia.org/wiki/Delete_character)
+7f is the ASCII Code 127 and represents the delete control character (also called DEL). [[5]](https://en.wikipedia.org/wiki/Delete_character)
 
 So the password is `ft_waNDReL0L`.
 
@@ -85,15 +85,15 @@ Check flag.Here is your token : kooda2puivaav1idi4f57q8iq
 
 # Sources
 
-https://www.activecountermeasures.com/want-to-see-what-port-is-most-commonly-used-in-a-packet-capture-file-video-blog/
+[1] https://www.activecountermeasures.com/want-to-see-what-port-is-most-commonly-used-in-a-packet-capture-file-video-blog/
 
-https://www.reviversoft.com/en/file-extensions/pcap
+[2] https://www.infosecmatter.com/capture-passwords-using-wireshark/
 
-http://mikiwiki.org/wiki/scp_(Shell-Befehl)
+[3] https://hub.packtpub.com/wireshark-working-packet-streams/
 
-https://www.infosecmatter.com/capture-passwords-using-wireshark/
+[4] https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html
 
-https://www.wireshark.org/docs/wsug_html/#ChAdvFollowStreamSection
+[5] https://en.wikipedia.org/wiki/Delete_character
 
 # Appendix
 

@@ -51,6 +51,16 @@ Password:
 
 ## Initial indications
 
+```shell
+level14@SnowCrash:~$ ls -l
+total 0
+```
+
+```shell
+level14@SnowCrash:~$ find / -user flag14 -print 2>/dev/null
+level14@SnowCrash:~$
+```
+
 ## Dirty cow exploit
 
 We can 

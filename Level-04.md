@@ -56,7 +56,7 @@ If we summarize the information gained so far (Perl script, _flag04_ ownership o
 
 ## Port scanning with netcat
 
-We can use a simple [port scanning with netcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat-port-scanning) to see if we have a chance with this approach. [[xxx]](https://www.cyberciti.biz/faq/linux-port-scanning/)
+We can use a simple [port scanning with netcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat-port-scanning) to see if we have a chance with this approach.
 
 ```shell
 level04@SnowCrash:~$ nc -z -v 192.168.178.44 1-10000 2>&1 | grep "succeeded"
@@ -76,19 +76,19 @@ If we now try this with port 4747 (`http://192.168.178.44`), a connection exists
 
 ## Script analysis
 
-The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Common Gateway Interface). Arguments can be passed with `?ARGUMENT=XXX` in the URL as query parameters. [[xxx]](https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm), [[yxx]](https://en.wikipedia.org/wiki/URL)
+The line with `use CGI qw{param};` allows us to use parameters with perl CGI (Common Gateway Interface). Arguments can be passed with `?ARGUMENT=XXX` in the URL as query parameters. [[1]](https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm), [[2]](https://en.wikipedia.org/wiki/URL)
 
 Let us now analyze if and how a parameter is used in the script. `x(param("x"));` uses the CGI param() function previously loaded, so that our argument needs to be called `x` in the URL to be assigned correctly.
 
-With that the subroutine `x` is called. [[xxx]](https://perldoc.perl.org/perlsub), [[ccc]](https://perldoc.perl.org/functions/sub)
+With that the subroutine `x` is called. [[3]](https://perldoc.perl.org/perlsub), [[ccc]](https://perldoc.perl.org/functions/sub)
 
 It just assigns the first argument to the variable `y` and prints it out via a call of `echo`. Errors are [redirected](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) to the standard output.
 
 ## OS command injection
 
-Any server-side executable code that uses client input to interact with the underlying OS might be used to inject commands to OS. [[xxx]](http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf)
+Any server-side executable code that uses client input to interact with the underlying OS might be used to inject commands to OS. [[4]](http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf)
 
-When using shell back-ticks ``` ` ` ``` allow us to execute external commands and capture their output. This can also be used by perl. [[ccc]](https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.)
+When using shell back-ticks ``` ` ` ``` allow us to execute external commands and capture their output. This can also be used by perl. [[5]](https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.)
 
 So we now only need to inject our desired command `getflag` via the argument `x` in the URL to execute this command as _flag04_. The URL then looks like ```http://192.168.178.44:4747/level04.pl?x="`getflag`"```
 
@@ -102,19 +102,15 @@ su level05
 ***
 # Sources
 
-[1] https://www.cyberciti.biz/faq/linux-port-scanning/
+[1] https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
 
-[2] https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan
+[2] https://en.wikipedia.org/wiki/URL
 
-[3] https://www.cs.ait.ac.th/~on/O/oreilly/perl/learn32/ch18_04.htm
+[3] https://perldoc.perl.org/perlsub
 
-[4] https://en.wikipedia.org/wiki/URL
+[4] http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
 
-[5] https://perldoc.perl.org/perlsub
-
-[6] http://www.cs.ru.nl/E.Poll/sws2/2015/slides/sws2_3_injection.pdf
-
-[7] https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
+[5] https://perlmaven.com/qx#:~:text=In%20Perl%20you%20can%20use,external%20programs%20without%20capturing%20output.
 
 ***
 

@@ -18,7 +18,7 @@ sudo apt install hashcat
 ```
 
 Basic tutorials give a rough overview on how hashcat can be used, in example modifying charsets, how to use different attack modes and define wordlists.
-([[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/))
+([[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/)
 
 ### hashcat standard decryption
 

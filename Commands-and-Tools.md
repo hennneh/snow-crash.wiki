@@ -17,7 +17,7 @@ For Ubuntu hashcat can be installed via package manager (APT) by using the follo
 sudo apt install hashcat
 ```
 
-Basic tutorials give a rough overview on how hashcat can be used, in example modifying charsets, how to use different attack modes and define wordlists. [[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/)
+Basic tutorials give a rough overview on how hashcat can be used, in example modifying charsets, how to use different attack modes and define wordlists. [[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/), [[12]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
 
 ### hashcat standard decryption
 

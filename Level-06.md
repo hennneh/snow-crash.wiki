@@ -115,29 +115,29 @@ In order to run shell commands we can use backticks around our expression. These
 ***
 
 # Sources
-https://www.w3schools.com/php/php_regex.asp
+[1] [https://www.w3schools.com/php/php_regex.asp](https://www.w3schools.com/php/php_regex.asp)
 
-https://www.php.net/manual/en/function.file-get-contents.php
+[2] [https://www.php.net/manual/en/function.file-get-contents.php](https://www.php.net/manual/en/function.file-get-contents.php)
 
 Exploit of preg_replace() call:
 
-https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4
+[3] [https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4](https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4)
 
-https://www.yeahhub.com/code-execution-preg_replace-php-function-exploitation/
+[4] [https://www.yeahhub.com/code-execution-preg_replace-php-function-exploitation/](https://www.yeahhub.com/code-execution-preg_replace-php-function-exploitation/)
 
 Regex:
 
-http://xenon.stanford.edu/~xusch/regexp/
+[5] [http://xenon.stanford.edu/~xusch/regexp/](http://xenon.stanford.edu/~xusch/regexp/)
 
 link dump (probably useless):
 
-https://www.guru99.com/php-regular-expressions.html
+[6] [https://www.guru99.com/php-regular-expressions.html](https://www.guru99.com/php-regular-expressions.html)
 
-https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes
+[7] [https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes](https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes)
 
-https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier
+[8] [https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier](https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier)
 
-https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list
+[9] [https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list](https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list)
 
 https://www.php.net/manual/en/migration70.new-features.php
 

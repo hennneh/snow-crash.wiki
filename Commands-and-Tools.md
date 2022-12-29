@@ -51,7 +51,7 @@ With `dpl4hydra` we can also generate password lists to bruteforce user credenti
 
 ### Netcat port scanning
 
-The command to scan for open ports is of form `nc -z -v [IP] [PORTS] 2>&1 | grep "succeeded"`. The `-z` flag can be used to tell nc to report open ports, rather than initiate a connection. with `-v` we will get more verbose output. As netcat prints the port scanning output to the `stderr` file descriptor, we need to [redirect](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) it to the `stdout` one so that `grep` can filter the desired information. [[yyy]](https://www.cyberciti.biz/faq/linux-port-scanning/), [xxx]](https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan)
+The command to scan for open ports is of form `nc -z -v [IP] [PORTS] 2>&1 | grep "succeeded"`. The `-z` flag can be used to tell nc to report open ports, rather than initiate a connection. with `-v` we will get more verbose output. As netcat prints the port scanning output to the `stderr` file descriptor, we need to [redirect](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#filedescriptor-redirection) it to the `stdout` one so that `grep` can filter the desired information. [[yyy]](https://www.cyberciti.biz/faq/linux-port-scanning/), [[xxx]](https://unix.stackexchange.com/questions/292844/how-to-filter-the-success-message-when-using-nc-port-scan)
 
 ### Netcat port listening
 

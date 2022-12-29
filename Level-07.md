@@ -74,13 +74,3 @@ Check flag.Here is your token : fiumuikeil55xe9cu4dood66h
 
 The password for user _level08_ is `fiumuikeil55xe9cu4dood66h`.
 
-***
-
-# Sources
-
--
-
-***
-
-# Appendix
-

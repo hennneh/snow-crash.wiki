@@ -78,7 +78,7 @@ The first argument however is used by a `file_get_contents()` call, which means 
 $a = file_get_contents($y);
 ```
 
-`$a` is then updated by a `preg_replace()` call, which uses regex to replace only certain parts of the string. 
+`$a` is then updated by a `preg_replace()` call, which uses regex to replace only certain parts of the string. [[1]](https://www.w3schools.com/php/php_regex.asp)
 
 ```shell
 $a = preg_replace("/(\[x (.*)\])/e", "y(\"\\2\")", $a);
@@ -139,9 +139,9 @@ link dump (probably useless):
 
 [9] [https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list](https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list)
 
-https://www.php.net/manual/en/migration70.new-features.php
+[10] [https://www.php.net/manual/en/migration70.new-features.php](https://www.php.net/manual/en/migration70.new-features.php)
 
-https://www.php.net/manual/en/regexp.reference.back-references.php
+[11] [https://www.php.net/manual/en/regexp.reference.back-references.php](https://www.php.net/manual/en/regexp.reference.back-references.php)
 
 To understand used regex (especially the backreferencing):
 
@@ -150,30 +150,29 @@ https://infoheap.com/php-preg_replace-online/code2/8523-data1/
 
 preg_replace (and backreferencing):
 
-https://stackoverflow.com/questions/15047282/php-preg-replace-backreferencing
+[12] [https://stackoverflow.com/questions/15047282/php-preg-replace-backreferencing](https://stackoverflow.com/questions/15047282/php-preg-replace-backreferencing)
 
-best link on that topic -> https://infoheap.com/php-preg_replace-back-reference-in-replacement-text/
+best link on that topic -> [13] [https://infoheap.com/php-preg_replace-back-reference-in-replacement-text/](https://infoheap.com/php-preg_replace-back-reference-in-replacement-text/)
 
-https://www.php.net/manual/en/function.preg-replace.php
+[14] [https://www.php.net/manual/en/function.preg-replace.php](https://www.php.net/manual/en/function.preg-replace.php)
 
-https://www.regular-expressions.info/backref.html
+[15] [https://www.regular-expressions.info/backref.html](https://www.regular-expressions.info/backref.html)
 
-https://www.regular-expressions.info/php.html
+[16] [https://www.regular-expressions.info/php.html](https://www.regular-expressions.info/php.html)
 
-https://www.w3schools.com/php/func_regex_preg_replace.asp
-
+[17] [https://www.w3schools.com/php/func_regex_preg_replace.asp](https://www.w3schools.com/php/func_regex_preg_replace.asp)
 
 file permissions (complete):
 
-https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes
+[18] [https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes](https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes)
 
 execute php commands:
 
-https://sushant747.gitbooks.io/total-oscp-guide/content/webshell.html
+[19] [https://sushant747.gitbooks.io/total-oscp-guide/content/webshell.html](https://sushant747.gitbooks.io/total-oscp-guide/content/webshell.html)
 
 variable usage in preg_replace:
 
-http://www.madirish.net/402
+[20] [http://www.madirish.net/402](http://www.madirish.net/402)
 
 not relevant -> https://www.php.net/manual/de/function.shell-exec.php
 

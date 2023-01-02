@@ -1,10 +1,10 @@
 # Abstract
 
-```shell
+```console
 level13@SnowCrash:~$ gdb level13
 ```
 
-```shell
+```
 (gdb) break *0x0804859a
 Breakpoint 1 at 0x804859a
 (gdb) run
@@ -25,18 +25,18 @@ your token is 2A31L79asukciNyi8uppkEuSx
 
 ## Initial indications
 
-```shell
+```console
 level13@SnowCrash:~$ ls -l
 total 8
 -rwsr-sr-x 1 flag13 level13 7303 Aug 30  2015 level13
 ```
 
-```shell
+```console
 level13@SnowCrash:~$ find / -user flag13 -print 2>/dev/null
 level13@SnowCrash:~$
 ```
 
-```shell
+```console
 level13@SnowCrash:~$ ltrace ./level13
 __libc_start_main(0x804858c, 1, 0xbffff794, 0x80485f0, 0x8048660 <unfinished ...>
 getuid()                                                                                = 2013
@@ -53,7 +53,7 @@ After the `ltrace` call we know that the program does a `getuid` call and expect
 
 We can use GDB to take a closer look at the values while running the program. 
 
-```shell
+```console
 level13@SnowCrash:~$ gdb level13
 GNU gdb (Ubuntu/Linaro 7.4-2012.04-0ubuntu2.1) 7.4-2012.04
 Copyright (C) 2012 Free Software Foundation, Inc.
@@ -70,7 +70,7 @@ Reading symbols from /home/user/level13/level13...(no debugging symbols found)..
 
 Now we can disassemble the main function and see which assembly functions are being invoked. 
 
-```shell
+```
 (gdb) disassemble main
 Dump of assembler code for function main:
    0x0804858c <+0>:	push   %ebp
@@ -101,14 +101,14 @@ End of assembler dump.
 
 Here we can see that in line 9 we call `getuid` and in line 14 we compare a value with the `%eax` register. The value of `0x1092` in decimal is 4242, which is exactly the value we need, but as we know we have a different one. So let's create a breakpoint here and dive deeper. 
 
-```shell
+```
 (gdb) break *0x0804859a
 Breakpoint 1 at 0x804859a
 ```
 
 We can run the program with `run` now. 
 
-```shell
+```
 (gdb) run
 Starting program: /home/user/level13/level13
 
@@ -117,27 +117,27 @@ Breakpoint 1, 0x0804859a in main ()
 
 Let's see which value our `$eax` register actually has. 
 
-```shell
+```
 (gdb) display $eax
 1: $eax = 2013
 ```
 
 As expected, the value is not 4242. Thankfully we can update it with GDB. 
 
-```shell
+```
 (gdb) set $eax=0x1092
 ```
 
 If we check again now, the value is updated to 4242. 
 
-```shell
+```
 (gdb) display $eax
 2: $eax = 4242
 ```
 
 Now we can continue running our program!
 
-```shell
+```
 (gdb) step
 Single stepping until exit from function main,
 which has no line number information.

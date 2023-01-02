@@ -1,6 +1,6 @@
 # Abstract
 
-```shell
+```console
 level04@SnowCrash:~$ nc -zv localhost 1-10000 2>&1 | grep "succeeded"
 Connection to localhost 80 port [tcp/http] succeeded!
 Connection to localhost 4242 port [tcp/*] succeeded!
@@ -16,13 +16,13 @@ Check flag.Here is your token : ne2searoevaevoem4ov4ar8ap
 
 ## Initial indications
 
-```shell
+```console
 level04@SnowCrash:~$ ls -l
 total 4
 -rwsr-sr-x 1 flag04 level04 152 Mar  5  2016 level04.pl
 ```
 
-```shell
+```console
 level04@SnowCrash:~$ find / -user flag04 -print 2>/dev/null
 /var/www/level04
 /var/www/level04/level04.pl
@@ -58,7 +58,7 @@ If we summarize the information gained so far (Perl script, _flag04_ ownership o
 
 We can use a simple [port scanning with netcat](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#netcat-port-scanning) to see if we have a chance with this approach.
 
-```shell
+```console
 level04@SnowCrash:~$ nc -z -v 192.168.178.44 1-10000 2>&1 | grep "succeeded"
 Connection to 192.168.178.44 80 port [tcp/http] succeeded!
 Connection to 192.168.178.44 4242 port [tcp/*] succeeded!
@@ -94,7 +94,8 @@ So we now only need to inject our desired command `getflag` via the argument `x`
 
 ![image](https://user-images.githubusercontent.com/64751701/206800574-e47b6082-c7d4-4d9c-8a2b-28879c9a6367.png)
 
-With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_. 
+With `ne2searoevaevoem4ov4ar8ap` as the password we can move on to _level05_.
+
 ```shell
 su level05
 ```
@@ -124,7 +125,7 @@ https://www.cyberciti.biz/networking/nmap-command-examples-tutorials/
 
 nmap does not exist on this machine, but we can run it from the outside and scan all the ports
 
-```shell
+```console
 henne@DESKTOP-41RB20U:~$ sudo nmap -p- -sV -O 192.168.178.56
 [sudo] password for henne:
 Starting Nmap 7.80 ( https://nmap.org ) at 2022-11-30 11:21 CET

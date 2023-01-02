@@ -1,5 +1,6 @@
 # Abstract
-```shell
+
+```console
 level00@SnowCrash:~$ find / -user flag00 -print 2>/dev/null
 /usr/sbin/john
 /rofs/usr/sbin/john
@@ -11,17 +12,16 @@ nottoohardhere
 
 ***
 
-
 # Steps
 
 ## Initial indications
 
-```shell
+```console
 level00@SnowCrash:~$ ls -l
 total 0
 ```
 
-```shell
+```console
 level00@SnowCrash:~$ find / -user flag00 -print 2>/dev/null
 /usr/sbin/john
 /rofs/usr/sbin/john
@@ -48,11 +48,15 @@ Let's try switching the user to _flag00_ with this as the password.
 ```shell
 su flag00
 ```
+
 And we're in! Let's get the flag.
+
 ```shell
 getflag
 ```
+
 With `x24ti5gi3x0ol2eh4esiuxias` as the password we can move on to _level01_. 
+
 ```shell
 su level01
 ```

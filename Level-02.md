@@ -1,11 +1,11 @@
 # Abstract
 
-```shell
+```console
 level02@SnowCrash:~$ ls
 level02.pcap
 ```
 
-```shell
+```console
 ~$ scp -P 4242 level02@192.168.178.44:level02.pcap .
 ```
 
@@ -19,13 +19,13 @@ Remove/Apply non-printables leads to password `ft_waNDReL0L` for _flag02_.
 
 ## Initial indications
 
-```shell
+```console
 level02@SnowCrash:~$ ls -l
 total 12
 ----r--r-- 1 flag02 level02 8302 Aug 30  2015 level02.pcap
 ```
 
-```shell
+```console
 level02@SnowCrash:~$ find / -user flag02 -print 2>/dev/null
 level02@SnowCrash:~$
 ```
@@ -34,7 +34,7 @@ Upon login we find a file called `level02.pcap`.
 
 To further analyze the [pcap](https://github.com/hennneh/snow-crash/wiki/General-Information#pcap) file we are going to copy it now to our host machine with [scp](https://github.com/hennneh/snow-crash/wiki/General-Information#scp).
 
-```shell
+```console
 ~$ scp -P 4242 level02@192.168.178.44:level02.pcap .
 ```
 
@@ -48,7 +48,7 @@ After uploading the file to Wireshark, we can see the following content:
 
 We can see that 95 packages have been sent. For additional checks of the data transfer we can perform the following: [[1]](https://www.activecountermeasures.com/want-to-see-what-port-is-most-commonly-used-in-a-packet-capture-file-video-blog/)
 
-```shell
+```console
 ~$ tcpdump -qtnp -r level02.pcap 2>/dev/null | awk '{print $2 " " $5 "\n" $4 " " $5}' | sed -e 's/: / /' -e 's/^.*\.//' | sort | uniq 
 -c | sort -nr
      95 39247 tcp
@@ -75,7 +75,7 @@ The `.` are non-printables and by changing the view from ASCII to Hex Dump we ca
 
 So the password is `ft_waNDReL0L`.
 
-```shell
+```console
 level02@SnowCrash:~$ su flag02
 Password:
 Don't forget to launch getflag !
@@ -113,7 +113,7 @@ Filter conversations and change radio box to Hex dump leads to:
 
 Also here we can see, that after removing/applying the delete control character the password is `ft_waNDReL0L`.
 
-```shell
+```console
 level02@SnowCrash:~$ su flag02
 Password:
 Don't forget to launch getflag !

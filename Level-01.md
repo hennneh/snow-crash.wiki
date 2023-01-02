@@ -1,6 +1,6 @@
 # Abstract
 
-```shell
+```console
 level01@SnowCrash:~$ cat /etc/passwd
 [...]
 flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
@@ -58,12 +58,12 @@ Stopped: Tue Nov 29 14:43:34 2022
 
 ## Initial indications
 
-```shell
+```console
 level01@SnowCrash:~$ ls -l
 total 0
 ```
 
-```shell
+```console
 level01@SnowCrash:~$ find / -user flag01 -print 2>/dev/null
 level01@SnowCrash:~$
 ```
@@ -74,7 +74,7 @@ Password information (together with other ones) of all users are stored in the p
 
 In our case shadows read permissions are not granted, but we can go through the passwd file [[4]](https://linux.die.net/man/5/passwd). For user _flag01_ the encrypted password is directly stored in that file.
 
-```shell
+```console
 level01@SnowCrash:~$ cat /etc/passwd
 [...]
 flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
@@ -92,6 +92,7 @@ In the following both approaches will be described.
 ## Hashcat Brute-force attack
 
 First of all we need to figure out the hash mode that is necessary to decrypt the given password. To see all modes available the --help functionality can be used.
+
 ```shell
 hashcat --help
 ```

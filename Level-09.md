@@ -1,6 +1,6 @@
 # Abstract
 
-```shell
+```console
 level09@SnowCrash:~$ vim /tmp/reverse.sh
 ```
 
@@ -16,7 +16,7 @@ echo >> /tmp/result.txt
 cat /tmp/result.txt
 ```
 
-```shell
+```console
 level09@SnowCrash:~$ vim /tmp/parks.awk
 ```
 
@@ -37,7 +37,7 @@ BEGIN {
 }
 ```
 
-```shell
+```console
 level09@SnowCrash:~$ bash /tmp/reverse.sh
 f3iji1ju5yuevaus41q1afiuq
 ```
@@ -48,7 +48,7 @@ f3iji1ju5yuevaus41q1afiuq
 
 ## Initital indications
 
-```shell
+```console
 level09@SnowCrash:~$ ls -l
 total 12
 -rwsr-sr-x 1 flag09 level09 7640 Mar  5  2016 level09
@@ -64,14 +64,14 @@ find / -user flag09 -print 2>/dev/null gives no results.
 
 While execution we get the following: 
 
-```shell
+```console
 level09@SnowCrash:~$ ./level09
 You need to provied only one arg.
 ```
 
 So the next step would be to try it with the `token` content:
 
-```shell
+```console
 level09@SnowCrash:~$ ./level09 `cat -v token`
 f5mpq;vEV7iNkM]>pUbCu[fGy^a`lMegfuVwyZx
 ```
@@ -79,7 +79,7 @@ f5mpq;vEV7iNkM]>pUbCu[fGy^a`lMegfuVwyZx
 Unfortunately this isn't the required password and doesn't give any additional information, except the vague hint that it might be an encryption.
 Maybe a further analysis of the binary with [ltrace](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#ltracestrace) will give us additional hints:
 
-```shell
+```console
 level09@SnowCrash:~$ ltrace ./level09 token
 __libc_start_main(0x80487ce, 2, 0xbffff7d4, 0x8048aa0, 0x8048b10 <unfinished ...>
 ptrace(0, 0, 1, 0, 0xb7e2fe38)                              = -1
@@ -94,7 +94,7 @@ At the current time, unfortunately, this message does not give much information.
 
 It seems that we need a few additional test. First we are going to try some simple words:
 
-```shell
+```console
 level09@SnowCrash:~$ ./level09 Hi
 Hj
 level09@SnowCrash:~$ ./level09 Hello
@@ -145,12 +145,12 @@ BEGIN {
 The AWK script simply left shifts the character we are actually looking at by the incremented variable and appends our result file with this new character. [[3]](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
 
 Then run the script:
-```shel
+```console
 level09@SnowCrash:~$ bash /tmp/reverse.sh
 f3iji1ju5yuevaus41q1afiuq
 ```
 
-```shell
+```console
 level09@SnowCrash:~$ su flag09
 Password: 
 Don't forget to launch getflag !

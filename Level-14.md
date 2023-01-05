@@ -21,7 +21,7 @@ Check flag.Here is your token : 7QiHafiNa3HVozsaXkawuYrTstxbpABHD8CPnHJ
 ## Initial indications
 
 ```console
-level14@SnowCrash:~$ ls -l
+level14@SnowCrash:~$ ll
 total 0
 ```
 

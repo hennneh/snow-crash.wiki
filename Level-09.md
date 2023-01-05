@@ -49,7 +49,7 @@ f3iji1ju5yuevaus41q1afiuq
 ## Initital indications
 
 ```console
-level09@SnowCrash:~$ ls -l
+level09@SnowCrash:~$ ll
 total 12
 -rwsr-sr-x 1 flag09 level09 7640 Mar  5  2016 level09
 ----r--r-- 1 flag09 level09   26 Mar  5  2016 token

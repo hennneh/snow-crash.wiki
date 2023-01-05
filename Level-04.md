@@ -17,7 +17,7 @@ Check flag.Here is your token : ne2searoevaevoem4ov4ar8ap
 ## Initial indications
 
 ```console
-level04@SnowCrash:~$ ls -l
+level04@SnowCrash:~$ ll
 total 4
 -rwsr-sr-x 1 flag04 level04 152 Mar  5  2016 level04.pl
 ```

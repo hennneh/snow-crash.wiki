@@ -14,7 +14,7 @@ Check flag.Here is your token : g1qKMiRpXf53AWhDaU7FEkczr
 ## Initital indications
 
 ```console
-level12@SnowCrash:~$ ls -l
+level12@SnowCrash:~$ ll
 total 4
 -rwsr-sr-x+ 1 flag12 level12 464 Mar  5  2016 level12.pl
 ```

@@ -64,7 +64,7 @@ If we have identified open ports, we can also try to listen to them with `nc -l 
 
 `nmap` is a network exploration tool than can be used to do security and port scans. It is developed to scan large networks with raw IP packets and provide information over available hosts, their OS and the services they are running. [[xxx]](https://linux.die.net/man/1/nmap)
 
-We can use `nmap` to check on a single host which ports are accessable. Therefore we simply have to run it in port scanning and verbose mode on the host we want more information on: `sudo nmap -p- -sV -O 127.0.0.1`
+We can use `nmap` to check on a single host which ports `-p-` are accessible and determine their services/versions `-sV`. Therefore we simply have to run it in port scanning and verbose mode on the host we want more information on: `sudo nmap -p- -sV -O 127.0.0.1`. The `-O` switch actives the OS detection, which might come in handy for further vulnerability analysis.
 
 ## ltrace/strace
 

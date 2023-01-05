@@ -104,10 +104,6 @@ https://stackoverflow.com/questions/818255/what-does-21-mean
 
 # Scripting Languages
 
-## Python scripting
-
-**Python** is a high-level, general-purpose programming language. [[7]](https://en.wikipedia.org/wiki/Python_(programming_language)) Python is developed under an OSI-approved open source license, making it freely usable and distributable, even for commercial use. [[8]](https://www.python.org/)
-
 ## php/perl/lua scripting
 
 **PHP** (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used open source general-purpose scripting language that is geared toward web development and can be embedded into HTML. [[11]](https://www.php.net/manual/en/intro-whatis.php), [[12]](https://en.wikipedia.org/wiki/PHP)
@@ -158,8 +154,3 @@ In this project it is used as an alternative to [Cloudshark](https://github.com/
 In the field of computer network administration, **pcap** is an application programming interface (API) for capturing network traffic. [[3]](https://en.wikipedia.org/wiki/Pcap)
 
 pcap files can be opened with tools like [Wireshark](https://github.com/hennneh/snow-crash/wiki/General-Information#wireshark) or [Cloudshark](https://github.com/hennneh/snow-crash/wiki/General-Information#cloudsharkorg). [[xxx]](https://www.reviversoft.com/en/file-extensions/pcap)
-
-
-## John
-
-**John the Ripper** is an Open Source password security auditing and password recovery tool available for many operating systems. [[6]](https://www.openwall.com/john/)

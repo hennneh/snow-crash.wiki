@@ -19,6 +19,8 @@ sudo apt install hashcat
 
 Basic tutorials give a rough overview on how hashcat can be used, in example modifying charsets, how to use different attack modes and define wordlists. [[10]](https://linuxhint.com/hashcat-tutorial/), [[11]](https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-passwords-part-3-using-hashcat-0156543/), [[12]](https://null-byte.wonderhowto.com/how-to/crack-shadow-hashes-after-getting-root-linux-system-0186386/)
 
+For finding the right encryption mode the example hashes provided in the hashcat documentation come in quite handy. [[jjj]](https://hashcat.net/wiki/doku.php?id=example_hashes)
+
 ### hashcat standard decryption
 
 If not specified, the hashcat standard decryption will try to find valid password for 1-8 characters. Each attempt has it's own guess mask, that defines a seperate charset for every character at this specific password length.

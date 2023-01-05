@@ -13,7 +13,7 @@ Check flag.Here is your token : viuaaale9huek52boumoomioc
 ## Initial indications
 
 ```console
-level05@SnowCrash:~$ ls -l
+level05@SnowCrash:~$ ll
 total 0
 ```
 

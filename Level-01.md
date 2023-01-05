@@ -59,7 +59,7 @@ Stopped: Tue Nov 29 14:43:34 2022
 ## Initial indications
 
 ```console
-level01@SnowCrash:~$ ls -l
+level01@SnowCrash:~$ ll
 total 0
 ```
 

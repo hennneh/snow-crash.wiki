@@ -26,7 +26,7 @@ your token is 2A31L79asukciNyi8uppkEuSx
 ## Initial indications
 
 ```console
-level13@SnowCrash:~$ ls -l
+level13@SnowCrash:~$ ll
 total 8
 -rwsr-sr-x 1 flag13 level13 7303 Aug 30  2015 level13
 ```

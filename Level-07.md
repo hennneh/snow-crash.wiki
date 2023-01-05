@@ -15,7 +15,7 @@ Check flag.Here is your token : fiumuikeil55xe9cu4dood66h
 ## Initital indications
 
 ```console
-level07@SnowCrash:~$ ls -l
+level07@SnowCrash:~$ ll
 total 12
 -rwsr-sr-x 1 flag07 level07 8805 Mar  5  2016 level07
 ```

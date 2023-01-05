@@ -96,12 +96,14 @@ The most common usage is `ln [OPTIONS] [TARGET] [LINKNAME]` [[xxx]](https://www.
 
 **GDB** stands for the **G**nu **D**e**B**ugger. It is a powerful source-level debugging package that offers extensive facilities for tracing and altering the execution of computer programs. It is possible to step through the code, set breakpoints, examine and change the values of programs' internal variables, and even call functions independently of the program's normal behavior. [[4]](https://en.wikipedia.org/wiki/GNU_Debugger), [[5]](https://www.sciencedirect.com/topics/computer-science/gnu-debugger)
 
-## filedescriptor redirection
+## file descriptor redirection
 
-2>/dev/null
+Sometimes is is useful to filter the output of a command or make it accessible to other commands via file descriptor redirection. [[hhh]](https://tldp.org/LDP/abs/html/io-redirection.html)
 
-https://stackoverflow.com/questions/818255/what-does-21-mean
-2>&1
+I.e. certain outputs in netcat go to `stderr` what makes it impossible to search for specific parts with `grep` without using a file redirection from `stderr´ to `stdout` with `2>&1`. The `&` is important, so that the output goes to the `stdout` file desriptor and not to a file with the name _1_ [[rrr]](https://stackoverflow.com/questions/818255/what-does-21-mean)
+
+
+Also some commands generate a bunch of `stderr` output that is unnecessary and we are most of the time only interested in the successful ones that can be seen in `stdout`. For that we can just redirect the `stderr` into the void with `2>/dev/null`.
 
 # Scripting Languages
 

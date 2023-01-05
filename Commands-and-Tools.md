@@ -4,7 +4,7 @@
 
 **scp** copies files between hosts on a network. It uses ssh for data transfer, and uses the same authentication and provides the same security as a login session. [[1]](https://man7.org/linux/man-pages/man1/scp.1.html)
 
-The syntax for copying a file from the remote machine to the host machines current directory is `scp -P "Port" "Username"@"Remotehost":"Path/Filename" . `. [[2]](http://mikiwiki.org/wiki/scp_(Shell-Befehl))
+The syntax for copying a file from the remote machine to the host machines current directory is `scp -P [Port] [Username]@[Remotehost]:[Path/Filename] [Destination] `. If you want the copy to be stored in the directory you are currently in, just choose `.` as destination. [[2]](http://mikiwiki.org/wiki/scp_(Shell-Befehl))
 
 
 ## hashcat

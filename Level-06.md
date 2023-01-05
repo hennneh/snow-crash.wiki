@@ -13,10 +13,10 @@ PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboi
 
 ## Initial indications
 
-In the home directory we find two files when running `ls`: 
+In the home directory we find two files: 
 
 ```console
-level06@SnowCrash:~$ ls -l
+level06@SnowCrash:~$ ll
 total 12
 -rwsr-x---+ 1 flag06 level06 7503 Aug 30  2015 level06
 -rwxr-x---  1 flag06 level06  356 Mar  5  2016 level06.php

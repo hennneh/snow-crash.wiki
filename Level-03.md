@@ -13,7 +13,7 @@ Check flag.Here is your token : qi0maab88jeaj46qoumi7maus
 ## Initial indications
 
 ```console
-level03@SnowCrash:~$ ls -l
+level03@SnowCrash:~$ ll
 total 12
 -rwsr-sr-x 1 flag03 level03 8627 Mar  5  2016 level03
 ```

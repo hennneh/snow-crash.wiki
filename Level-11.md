@@ -15,7 +15,7 @@ Check flag.Here is your token : fa6v5ateaw21peobuub8ipe6s
 ## Initial indications
 
 ```console
-level11@SnowCrash:~$ ls -l
+level11@SnowCrash:~$ ll
 total 4
 -rwsr-sr-x 1 flag11 level11 668 Mar  5  2016 level11.lua
 ```

@@ -19,7 +19,7 @@ Check flag.Here is your token : 25749xKZ8L7DkSCwJkT9dyv6f
 Upon login we find two files in the home directory of the user _level08_
 
 ```console
-level08@SnowCrash:~$ ls -l
+level08@SnowCrash:~$ ll
 total 16
 -rwsr-s---+ 1 flag08 level08 8617 Mar  5  2016 level08
 -rw-------  1 flag08 flag08    26 Mar  5  2016 token

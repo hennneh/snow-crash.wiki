@@ -20,7 +20,7 @@ Remove/Apply non-printables leads to password `ft_waNDReL0L` for _flag02_.
 ## Initial indications
 
 ```console
-level02@SnowCrash:~$ ls -l
+level02@SnowCrash:~$ ll
 total 12
 ----r--r-- 1 flag02 level02 8302 Aug 30  2015 level02.pcap
 ```

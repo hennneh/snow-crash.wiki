@@ -100,7 +100,7 @@ The most common usage is `ln [OPTIONS] [TARGET] [LINKNAME]` [[xxx]](https://www.
 
 Sometimes is is useful to filter the output of a command or make it accessible to other commands via file descriptor redirection. [[hhh]](https://tldp.org/LDP/abs/html/io-redirection.html)
 
-I.e. certain outputs in netcat go to `stderr` what makes it impossible to search for specific parts with `grep` without using a file redirection from `stderr´ to `stdout` with `2>&1`. The `&` is important, so that the output goes to the `stdout` file desriptor and not to a file with the name _1_ [[rrr]](https://stackoverflow.com/questions/818255/what-does-21-mean)
+I.e. certain outputs in netcat go to `stderr` what makes it impossible to search for specific parts with `grep` without using a file redirection from `stderr` to `stdout` with `2>&1`. The `&` is important, so that the output goes to the `stdout` file desriptor and not to a file with the name _1_. [[rrr]](https://stackoverflow.com/questions/818255/what-does-21-mean)
 
 
 Also some commands generate a bunch of `stderr` output that is unnecessary and we are most of the time only interested in the successful ones that can be seen in `stdout`. For that we can just redirect the `stderr` into the void with `2>/dev/null`.

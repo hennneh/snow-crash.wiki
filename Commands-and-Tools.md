@@ -87,7 +87,8 @@ For convenience we us the alias `ll` for `ls -l` where the flag `-l` provides us
 
 ## ln
 
-`ln` is used to create links to files. They can either be the default hard links or they can be symbolic links. Hard links are simply another name for an existing file and they are indistinguishable from the file they are linking to. Symbolic links however are only refering to the linked file by name and not always dereferenced for all operations; e.g. deletion. [[xxx]](https://man7.org/linux/man-pages/man1/ln.1.html)
+`ln` is used to create links to files. They can either be the default hard links or they can be symbolic links. Hard links are simply another name for an existing file and they are indistinguishable from the file they are linking to. Symbolic links (`-s`) however are only referring to the linked file by name and not always dereferenced for all operations; e.g. deletion. [[xxx]](https://man7.org/linux/man-pages/man1/ln.1.html)
+To overwrite an already existing symbolic link the switch `-f` has to be set.
 
 The most common usage is `ln [OPTIONS] [TARGET] [LINKNAME]` [[xxx]](https://www.gnu.org/software/coreutils/manual/html_node/ln-invocation.html#ln-invocation)
 

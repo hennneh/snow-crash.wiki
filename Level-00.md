@@ -17,7 +17,7 @@ nottoohardhere
 ## Initial indications
 
 ```console
-level00@SnowCrash:~$ ls -l
+level00@SnowCrash:~$ ll
 total 0
 ```
 

@@ -123,7 +123,9 @@ cat /tmp/result.txt
 
 The script reads the the string in 'token' character by character. [[1]](https://www.unix.com/shell-programming-and-scripting/45469-can-i-read-file-character-character.html) With every new character a variable is incremented. [[2]](https://stackoverflow.com/questions/20681210/incrementing-a-variable-inside-a-bash-loop)
 
-Also the [AWK script](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#awk-scripting) needs to be created in `/tmp/parks.awk`:
+`nawk` is just an newer version of `awk`. [[3]](https://www.grymoire.com/Unix/Awk.html#uh-1)
+
+The [AWK script](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#awk-scripting) needs to be created in `/tmp/parks.awk`:
 
 ```shell
 function initascii2dec()
@@ -142,7 +144,7 @@ BEGIN {
 }
 ```
 
-The AWK script simply left shifts the character we are actually looking at by the incremented variable and appends our result file with this new character. [[3]](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
+The AWK script simply left shifts the character we are actually looking at by the incremented variable and appends our result file with this new character. [[4]](https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html)
 
 Then run the script:
 ```console
@@ -166,6 +168,8 @@ Check flag.Here is your token : s5cAJpM8ev6XHw998pRWG728z
 
 [2] https://stackoverflow.com/questions/20681210/incrementing-a-variable-inside-a-bash-loop
 
-[3] https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html
+[3]https://www.grymoire.com/Unix/Awk.html#uh-1
+
+[4] https://www.unix.com/shell-programming-and-scripting/154486-incrementing-ascii-values.html
 
 # Appendix

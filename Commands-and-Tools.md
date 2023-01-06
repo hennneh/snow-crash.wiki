@@ -124,7 +124,20 @@ Many modern shells also supply various features usually found only in more sophi
 
 ## AWK Scripting
 
-https://snipcademy.com/shell-scripting-awk
+AWK is a scripting language designed for text extraction and processing. [[eee]](https://snipcademy.com/shell-scripting-awk)
+
+AWK is line orientated, what means that every line from the input is read separately and an action on it is executed. 
+The essential organization of an AWK program follows the form `pattern { action }`
+The basic structure of the script is defined as
+
+```console
+BEGIN { print "START" }
+      { print         }
+END   { print "STOP"  }
+```
+The action of the `BEGIN` pattern is executed before the first line of the input is read, the action of the `END` pattern is executed after the last line was read (and an action on was executed). The pattern we can see in the middle line is the default pattern, which is something that matches every line. It is also called the blank or null pattern. [[qqq]](https://www.grymoire.com/Unix/Awk.html#uh-1)
+
+
 
 # Browser Applications
 
@@ -134,7 +147,7 @@ https://snipcademy.com/shell-scripting-awk
 
 It is essentially a lightweight mock-up of the [Wireshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#wireshark) packet analysis interface ported to be completely web-based. To open a capture file in CloudShark, you can upload it directly, reference it by URL, or email it. [[19]](https://packetlife.net/blog/2010/jun/22/cloudshark-brings-wireshark-web/)
 
-As CloudShark is not for free (except of a first trial month) it was only used once in that project, to get some experience and compare the functionalities with [wireshark](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#wireshark).
+As CloudShark is not for free (except of a first trial month) it was only used once in that project, to get some experience and compare the functionalities with [Wireshark](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#wireshark).
 
 ## dcode.fr
 
@@ -143,9 +156,9 @@ In addition dCode provides theoretical background on different encryption algori
 
 # Desktop Applications
 
-## wireshark
+## Wireshark
 
-Wireshark is a free and open-source packet analyzer for graphical packet-capture and protocol-analysis. It comes with a graphical front-end and integrated sorting and filtering options. [[4]](https://en.wikipedia.org/wiki/Wireshark)
+**Wireshark** is a free and open-source packet analyzer for graphical packet-capture and protocol-analysis. It comes with a graphical front-end and integrated sorting and filtering options. [[4]](https://en.wikipedia.org/wiki/Wireshark)
 
 In this project it is used as an alternative to [Cloudshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#cloudsharkorg) for analyzing [pcap files](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#pcap).
 

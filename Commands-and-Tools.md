@@ -102,7 +102,6 @@ Sometimes is is useful to filter the output of a command or make it accessible t
 
 I.e. certain outputs in netcat go to `stderr` what makes it impossible to search for specific parts with `grep` without using a file redirection from `stderr` to `stdout` with `2>&1`. The `&` is important, so that the output goes to the `stdout` file desriptor and not to a file with the name _1_. [[rrr]](https://stackoverflow.com/questions/818255/what-does-21-mean)
 
-
 Also some commands generate a bunch of `stderr` output that is unnecessary and we are most of the time only interested in the successful ones that can be seen in `stdout`. For that we can just redirect the `stderr` into the void with `2>/dev/null`.
 
 # Scripting Languages
@@ -131,9 +130,11 @@ https://snipcademy.com/shell-scripting-awk
 
 ## cloudshark.org
 
-CloudShark enables network and security teams to organize, analyze, and collaborate on packet captures. [[18]](https://www.qacafe.com/analysis-tools/cloudshark/)
+**CloudShark** enables network and security teams to organize, analyze, and collaborate on packet captures. [[18]](https://www.qacafe.com/analysis-tools/cloudshark/)
 
 It is essentially a lightweight mock-up of the [Wireshark](https://github.com/hennneh/snow-crash/wiki/General-Information/_edit#wireshark) packet analysis interface ported to be completely web-based. To open a capture file in CloudShark, you can upload it directly, reference it by URL, or email it. [[19]](https://packetlife.net/blog/2010/jun/22/cloudshark-brings-wireshark-web/)
+
+As CloudShark is not for free (except of a first trial month) it was only used once in that project, to get some experience and compare the functionalities with [wireshark](https://github.com/hennneh/snow-crash/wiki/Commands-and-Tools#wireshark).
 
 ## dcode.fr
 

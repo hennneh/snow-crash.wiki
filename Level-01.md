@@ -52,6 +52,14 @@ Started: Tue Nov 29 13:47:44 2022
 Stopped: Tue Nov 29 14:43:34 2022 
 ```
 
+```console
+level08@SnowCrash:~$ su flag01
+Password: 
+Don't forget to launch getflag !
+flag08@SnowCrash:~$ getflag
+Check flag.Here is your token : f2av5il02puano7naaf6adaaf
+```
+
 ***
 
 # Steps

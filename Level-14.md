@@ -8,6 +8,7 @@ level14@SnowCrash:/tmp$ gcc -pthread dirty.c -o dirty -lcrypt
 level14@SnowCrash:/tmp$ ./dirty password
 [...]
 level14@SnowCrash:/tmp$ su firefart
+Password:
 firefart@SnowCrash:~# su flag14
 Congratulation. Type getflag to get the key and send it to me the owner of this livecd :)
 flag14@SnowCrash:~$ getflag

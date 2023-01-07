@@ -41,7 +41,7 @@ The *mail* contains a cron job. [[4]](https://www.cherryservers.com/blog/how-to-
 
 When checking the cron jobs of user _level05_ with `crontab -e` we can see, that there are no active jobs. So the above cron job belongs probably to another user (i.e. _root_). Let's have a look on what the job is doing.
 
-There is a job, that runs every second minute [[5]](https://crontab.guru/every-2-minutes) and runs the script we previously discovered (`-c` "sh /usr/sbin/openarenaserver") as user _flag05_ (`su [...] flag05`)[[6]](https://man7.org/linux/man-pages/man1/su.1.html), [[7]](https://explainshell.com/explain/1/su) with the respective environment of that user (`-`) [[6]](https://man7.org/linux/man-pages/man1/su.1.html), [[8]](https://linoxide.com/understand-linux-su-command-function-with-example/), [[9]](https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html).
+There is a job, that runs every two minutes [[5]](https://crontab.guru/every-2-minutes) and runs the script we previously discovered (`-c` "sh /usr/sbin/openarenaserver") as user _flag05_ (`su [...] flag05`)[[6]](https://man7.org/linux/man-pages/man1/su.1.html), [[7]](https://explainshell.com/explain/1/su) with the respective environment of that user (`-`) [[6]](https://man7.org/linux/man-pages/man1/su.1.html), [[8]](https://linoxide.com/understand-linux-su-command-function-with-example/), [[9]](https://www.folkstalk.com/2022/09/difference-between-su-and-su-with-code-examples.html).
 
 Therefore let us take a closer look at the script file.
 

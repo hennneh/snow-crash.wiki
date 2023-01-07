@@ -8,6 +8,11 @@ level00@SnowCrash:~$ cat /usr/sbin/john
 cdiiddwpgswtgt
 level00@SnowCrash:~$ cat /usr/sbin/john | tr "[a-z]" "[l-za-k]"
 nottoohardhere
+level08@SnowCrash:~$ su flag00
+Password: 
+Don't forget to launch getflag !
+flag08@SnowCrash:~$ getflag
+Check flag.Here is your token : x24ti5gi3x0ol2eh4esiuxias
 ```
 
 ***

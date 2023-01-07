@@ -40,6 +40,11 @@ BEGIN {
 ```console
 level09@SnowCrash:~$ bash /tmp/reverse.sh
 f3iji1ju5yuevaus41q1afiuq
+level09@SnowCrash:~$ su flag09
+Password: 
+Don't forget to launch getflag !
+flag09@SnowCrash:~$ getflag
+Check flag.Here is your token : s5cAJpM8ev6XHw998pRWG728z
 ```
 
 ***
@@ -160,7 +165,7 @@ flag09@SnowCrash:~$ getflag
 Check flag.Here is your token : s5cAJpM8ev6XHw998pRWG728z
 ```
 
-# Steps
+***
 
 # Sources
 

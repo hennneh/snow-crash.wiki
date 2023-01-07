@@ -15,6 +15,14 @@ Open file `level02.pcap` with Wireshark/Cloudshark and analyze tcp streams:
 
 Remove/Apply non-printables leads to password `ft_waNDReL0L` for _flag02_.
 
+```console
+level08@SnowCrash:~$ su flag02
+Password: 
+Don't forget to launch getflag !
+flag08@SnowCrash:~$ getflag
+Check flag.Here is your token : kooda2puivaav1idi4f57q8iq
+```
+
 # Steps
 
 ## Initial indications

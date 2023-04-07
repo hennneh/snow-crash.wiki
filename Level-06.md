@@ -72,7 +72,7 @@ function x($y, $z)
 }
 ```
 
-The first argument however is used by a `file_get_contents()` call, which means that we need to provide a path to a file. The contents of said file are then returned as a string and used to initialize variable `$a`.
+The first argument however is used by a `file_get_contents()` call [[2]](https://www.php.net/manual/en/function.file-get-contents.php), which means that we need to provide a path to a file. The contents of said file are then returned as a string and used to initialize variable `$a`.
 
 ```shell
 $a = file_get_contents($y);

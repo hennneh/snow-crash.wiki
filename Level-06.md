@@ -119,28 +119,21 @@ In order to run shell commands we can use backticks around our expression. These
 
 [2] [https://www.php.net/manual/en/function.file-get-contents.php](https://www.php.net/manual/en/function.file-get-contents.php)
 
-Exploit of preg_replace() call:
+Exploit of preg_replace() call and regex option /e for execution:
 
 [3] [https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4](https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4)
 
 [4] [https://www.yeahhub.com/code-execution-preg_replace-php-function-exploitation/](https://www.yeahhub.com/code-execution-preg_replace-php-function-exploitation/)
 
-Regex:
-
-[5] [http://xenon.stanford.edu/~xusch/regexp/](http://xenon.stanford.edu/~xusch/regexp/)
-
 link dump (probably useless):
 
+very general explanation of regex function, also the used one
 [6] [https://www.guru99.com/php-regular-expressions.html](https://www.guru99.com/php-regular-expressions.html)
 
-[7] [https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes](https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes)
-
+good for explaining /e
 [8] [https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier](https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier)
 
-[9] [https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list](https://www.php.net/manual/en/functions.arguments.php#functions.variable-arg-list)
-
-[10] [https://www.php.net/manual/en/migration70.new-features.php](https://www.php.net/manual/en/migration70.new-features.php)
-
+very general back referencing explanations:
 [11] [https://www.php.net/manual/en/regexp.reference.back-references.php](https://www.php.net/manual/en/regexp.reference.back-references.php)
 
 To understand used regex (especially the backreferencing):

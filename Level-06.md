@@ -153,23 +153,10 @@ php man page for preg_replace
 
 [16] [https://www.regular-expressions.info/php.html](https://www.regular-expressions.info/php.html)
 
-
-
-file permissions (complete):
-
-[18] [https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes](https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes)
-
-execute php commands:
-
-[19] [https://sushant747.gitbooks.io/total-oscp-guide/content/webshell.html](https://sushant747.gitbooks.io/total-oscp-guide/content/webshell.html)
-
-variable usage in preg_replace:
+variable usage in preg_replace (very good explanation of /e and backreferencing usage):
 
 [20] [http://www.madirish.net/402](http://www.madirish.net/402)
 
-not relevant -> https://www.php.net/manual/de/function.shell-exec.php
-
-not relevant -> https://www.w3schools.com/php/func_misc_eval.asp
 
 general preg_replace e modifier vulnerability:
 
@@ -202,6 +189,10 @@ https://serverfault.com/questions/75620/ubuntu-let-a-user-run-a-script-with-root
 https://stackoverflow.com/questions/6432931/suid-issues-with-php-apache
 
 https://serverfault.com/questions/282835/apache-mod-php-ignores-suid
+
+file permissions (complete) -> put it there, where the file permission description is placed:  
+[18] [https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes](https://www.ibm.com/docs/en/zos/2.4.0?topic=descriptions-ls-list-file-directory-names-attributes)
+
 
 
 ***

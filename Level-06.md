@@ -127,33 +127,33 @@ Exploit of preg_replace() call and regex option /e for execution:
 
 link dump (probably useless):
 
-very general explanation of regex function, also the used one
+very general explanation of regex function, also the used one  
 [6] [https://www.guru99.com/php-regular-expressions.html](https://www.guru99.com/php-regular-expressions.html)
 
-good for explaining /e
+good for explaining /e  
 [8] [https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier](https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier)
 
-very general back referencing explanations:
-[11] [https://www.php.net/manual/en/regexp.reference.back-references.php](https://www.php.net/manual/en/regexp.reference.back-references.php)
-
-To understand used regex (especially the backreferencing):
+To understand used regex (especially the backreferencing):  
 
 https://infoheap.com/php-preg_replace-online/code2/8523-data1/
 ![image](https://user-images.githubusercontent.com/64751701/206330165-2e68529b-c189-470a-8576-152fcf244b06.png)
 
-preg_replace (and backreferencing):
-
-[12] [https://stackoverflow.com/questions/15047282/php-preg-replace-backreferencing](https://stackoverflow.com/questions/15047282/php-preg-replace-backreferencing)
+preg_replace (and backreferencing):  
 
 best link on that topic -> [13] [https://infoheap.com/php-preg_replace-back-reference-in-replacement-text/](https://infoheap.com/php-preg_replace-back-reference-in-replacement-text/)
+also good backref explanations _>  [15] [https://www.regular-expressions.info/backref.html](https://www.regular-expressions.info/backref.html)
 
+very general back referencing explanations:  
+[11] [https://www.php.net/manual/en/regexp.reference.back-references.php](https://www.php.net/manual/en/regexp.reference.back-references.php)
+
+php man page for preg_replace  
 [14] [https://www.php.net/manual/en/function.preg-replace.php](https://www.php.net/manual/en/function.preg-replace.php)
 
-[15] [https://www.regular-expressions.info/backref.html](https://www.regular-expressions.info/backref.html)
+[17] [https://www.w3schools.com/php/func_regex_preg_replace.asp](https://www.w3schools.com/php/func_regex_preg_replace.asp)
 
 [16] [https://www.regular-expressions.info/php.html](https://www.regular-expressions.info/php.html)
 
-[17] [https://www.w3schools.com/php/func_regex_preg_replace.asp](https://www.w3schools.com/php/func_regex_preg_replace.asp)
+
 
 file permissions (complete):
 

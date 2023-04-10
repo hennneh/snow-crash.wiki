@@ -119,7 +119,9 @@ In order to run shell commands we can use backticks around our expression. These
 
 [2] [https://www.php.net/manual/en/function.file-get-contents.php](https://www.php.net/manual/en/function.file-get-contents.php)
 
-Exploit of preg_replace() call and regex option /e for execution:
+Exploit of preg_replace() call and regex option /e for execution and its vulnerability:
+
+[8] [https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier](https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier)
 
 [3] [https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4](https://captainnoob.medium.com/command-execution-preg-replace-php-function-exploit-62d6f746bda4)
 
@@ -130,8 +132,6 @@ link dump (probably useless):
 very general explanation of regex function, also the used one  
 [6] [https://www.guru99.com/php-regular-expressions.html](https://www.guru99.com/php-regular-expressions.html)
 
-good for explaining /e  
-[8] [https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier](https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier)
 
 To understand used regex (especially the backreferencing):  
 
@@ -156,19 +156,6 @@ php man page for preg_replace
 variable usage in preg_replace (very good explanation of /e and backreferencing usage):
 
 [20] [http://www.madirish.net/402](http://www.madirish.net/402)
-
-
-general preg_replace e modifier vulnerability:
-
-best link on that topic -> https://stackoverflow.com/questions/16986331/can-someone-explain-the-e-regex-modifier
-
-https://stackoverflow.com/questions/44029491/how-to-abuse-the-preg-replace-code-execution-vulnerability-in-bt-pentesting-lab
-
-https://stackoverflow.com/questions/33093133/exploiting-preg-replace-e-modifier-in-php
-
-regex in php with trailing slashes:
-
-https://stackoverflow.com/questions/18365528/php-regex-with-or-without-trailing-slashes
 
 another link dump with pretty useless stuff:
 
